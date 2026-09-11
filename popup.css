@@ -7,11 +7,11 @@ body {
 
     margin: 0;
 
-    width: 300px;
+    width: 330px;
 
     background: #18181b;
 
-    color: white;
+    color: #ffffff;
 
     font-family:
         Arial,
@@ -27,9 +27,9 @@ body {
 }
 
 
-/* ==============================
+/* =====================================================
    BRAND
-============================== */
+===================================================== */
 
 .brand {
 
@@ -67,7 +67,7 @@ body {
 }
 
 
-h2 {
+.brand h2 {
 
     margin: 0;
 
@@ -87,9 +87,9 @@ h2 {
 }
 
 
-/* ==============================
+/* =====================================================
    INSPECT BUTTON
-============================== */
+===================================================== */
 
 #inspectBtn {
 
@@ -101,7 +101,10 @@ h2 {
 
     width: 100%;
 
-    padding: 11px 12px;
+    min-height: 42px;
+
+    padding:
+        0 11px;
 
     border: none;
 
@@ -113,7 +116,7 @@ h2 {
 
     cursor: pointer;
 
-    font-size: 13px;
+    font-size: 12px;
 
     font-weight: 600;
 
@@ -127,9 +130,14 @@ h2 {
 }
 
 
+/* =====================================================
+   GENERIC SHORTCUT BADGE
+===================================================== */
+
 .shortcut {
 
-    padding: 3px 6px;
+    padding:
+        4px 7px;
 
     border-radius: 5px;
 
@@ -137,46 +145,130 @@ h2 {
 
     color: #52525b;
 
-    font-size: 10px;
+    font-size: 9px;
 
-    font-weight: 500;
+    font-weight: 600;
 
 }
 
 
-/* ==============================
+/* =====================================================
    DIVIDER
-============================== */
+===================================================== */
 
 .popup-divider {
 
     height: 1px;
 
-    margin: 16px 0;
+    margin:
+        16px 0;
 
     background: #27272a;
 
 }
 
 
-/* ==============================
+/* =====================================================
+   SECTION TITLE
+===================================================== */
+
+.section-title {
+
+    margin-bottom: 9px;
+
+    color: #a1a1aa;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.04em;
+
+    text-transform: uppercase;
+
+}
+
+
+/* =====================================================
+   SHORTCUT LIST
+===================================================== */
+
+.shortcut-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+
+}
+
+
+/* =====================================================
+   SHORTCUT ROW
+===================================================== */
+
+.shortcut-row {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    min-height: 52px;
+
+    padding:
+        8px 9px;
+
+    border:
+        1px solid #27272a;
+
+    border-radius: 8px;
+
+    background: #202023;
+
+}
+
+
+/* =====================================================
    SHORTCUT INFO
-============================== */
+===================================================== */
 
 .shortcut-info {
 
     display: flex;
 
-    gap: 10px;
+    align-items: center;
 
-    color: #a1a1aa;
+    gap: 9px;
+
+    min-width: 0;
 
 }
 
 
-.shortcut-info > span {
+.shortcut-icon {
 
-    font-size: 17px;
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 28px;
+
+    height: 28px;
+
+    flex-shrink: 0;
+
+    border-radius: 6px;
+
+    background: #27272a;
+
+    color: #d4d4d8;
+
+    font-size: 13px;
 
 }
 
@@ -185,21 +277,108 @@ h2 {
 
     display: block;
 
-    color: #d4d4d8;
+    color: #e4e4e7;
 
-    font-size: 12px;
+    font-size: 11px;
 
 }
 
 
-.shortcut-info p {
+.shortcut-info span {
 
-    margin: 4px 0 0;
+    display: block;
+
+    margin-top: 2px;
+
+    overflow: hidden;
 
     color: #71717a;
 
-    font-size: 11px;
+    font-size: 9px;
 
-    line-height: 1.5;
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+}
+
+
+/* =====================================================
+   KEY
+===================================================== */
+
+kbd {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 27px;
+
+    height: 25px;
+
+    padding:
+        0 6px;
+
+    border:
+        1px solid #3f3f46;
+
+    border-radius: 5px;
+
+    background: #18181b;
+
+    color: #d4d4d8;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 1px 0 #111113;
+
+}
+
+
+.key-group {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 4px;
+
+}
+
+
+.key-group span {
+
+    color: #71717a;
+
+    font-size: 9px;
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.popup-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    color: #52525b;
+
+    font-size: 9px;
 
 }
