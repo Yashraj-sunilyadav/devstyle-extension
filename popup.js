@@ -1,40 +1,37 @@
-const inspectButton =
-    document.getElementById("inspectBtn");
+const inspectButton = document.getElementById("inspectBtn");
 
+const popupMessage = document.getElementById("popupMessage");
 
-inspectButton.addEventListener(
-    "click",
-    async () => {
+function showMessage(text) {
+    popupMessage.textContent = text;
+    popupMessage.hidden = false;
+}
 
-        const [tab] =
-            await chrome.tabs.query({
-                active: true,
-                currentWindow: true
-            });
+inspectButton.addEventListener("click", async () => {
+    const [tab] = await chrome.tabs.query({
+        active: true,
+        currentWindow: true,
+    });
 
-        if (!tab || !tab.id) {
-            return;
-        }
-
-        try {
-
-            await chrome.tabs.sendMessage(
-                tab.id,
-                {
-                    type: "START_INSPECT"
-                }
-            );
-
-            window.close();
-
-        } catch (error) {
-
-            console.error(
-                "Could not start inspector:",
-                error
-            );
-
-        }
-
+    if (!tab || !tab.id) {
+        showMessage("No active tab found.");
+        return;
     }
-);
+
+    inspectButton.disabled = true;
+
+    const result = await chrome.runtime.sendMessage({
+        type: "DEVSTYLE_START",
+        tabId: tab.id,
+        url: tab.url,
+    });
+
+    if (result?.ok) {
+        window.close();
+        return;
+    }
+
+    inspectButton.disabled = false;
+
+    showMessage(result?.message || "DevStyle couldn't start on this page.");
+});
