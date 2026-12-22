@@ -6,7 +6,7 @@
     }
     window.__devstyleLoaded = true;
 
-    const DEVSTYLE_CSS = "/* =====================================================\n   DEVSTYLE - CONTENT CSS\n   Responsive Inspector UI\n===================================================== */\n\n/* =====================================================\n   HIGHLIGHT\n===================================================== */\n\n#devstyle-highlight {\n    position: fixed;\n\n    pointer-events: none;\n\n    z-index: 2147483646;\n\n    box-sizing: border-box;\n\n    border: 2px solid #3b82f6;\n\n    background: rgba(59, 130, 246, 0.08);\n}\n\n/* =====================================================\n   MAIN PANEL\n===================================================== */\n\n#devstyle-panel {\n    position: fixed;\n\n    top: 20px;\n\n    right: 20px;\n\n    z-index: 2147483647;\n\n    display: flex;\n\n    flex-direction: column;\n\n    width: 360px;\n\n    height: 650px;\n\n    min-width: 260px;\n\n    min-height: 220px;\n\n    max-width: 85vw;\n\n    max-height: 90vh;\n\n    overflow: hidden;\n\n    box-sizing: border-box;\n\n    resize: both;\n\n    background: #18181b;\n\n    color: #ffffff;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 14px;\n\n    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);\n\n    font-family: Arial, sans-serif;\n\n    /*\n        Allows the CSS below to respond\n        to the actual panel width.\n    */\n    container-type: inline-size;\n}\n\n/* =====================================================\n   PANEL SCROLLBAR\n===================================================== */\n\n#devstyle-panel::-webkit-scrollbar {\n    width: 6px;\n}\n\n/* =====================================================\n   HEADER\n===================================================== */\n\n.devstyle-header {\n    position: relative;\n\n    z-index: 30;\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: space-between;\n\n    flex-shrink: 0;\n\n    min-height: 56px;\n\n    padding: 10px 12px;\n\n    border-bottom: 1px solid #27272a;\n\n    background: #18181b;\n\n    cursor: move;\n\n    user-select: none;\n}\n\n/* =====================================================\n   HEADER MAIN\n===================================================== */\n\n.devstyle-header-main {\n    min-width: 0;\n\n    overflow: hidden;\n}\n\n.devstyle-brand {\n    margin: 0;\n\n    font-size: 19px;\n\n    font-weight: 700;\n\n    line-height: 1.2;\n}\n\n/* =====================================================\n   SELECTED ELEMENT\n===================================================== */\n\n.devstyle-selected-element {\n    max-width: 230px;\n\n    margin-top: 3px;\n\n    overflow: hidden;\n\n    color: #71717a;\n\n    font-size: 10px;\n\n    white-space: nowrap;\n\n    text-overflow: ellipsis;\n}\n\n/* =====================================================\n   HEADER ACTIONS\n===================================================== */\n\n.devstyle-header-actions {\n    display: flex;\n\n    align-items: center;\n\n    gap: 5px;\n\n    flex-shrink: 0;\n}\n\n/* =====================================================\n   HEADER BUTTONS\n===================================================== */\n\n.devstyle-header-button {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    width: 32px;\n\n    height: 32px;\n\n    padding: 0;\n\n    border: none;\n\n    border-radius: 7px;\n\n    background: #27272a;\n\n    color: #ffffff;\n\n    cursor: pointer;\n\n    font-size: 17px;\n\n    line-height: 1;\n}\n\n.devstyle-header-button:hover {\n    background: #3f3f46;\n}\n\n/* =====================================================\n   SEARCH\n===================================================== */\n\n.devstyle-search-wrap {\n    position: relative;\n\n    z-index: 25;\n\n    display: flex;\n\n    align-items: center;\n\n    gap: 7px;\n\n    flex-shrink: 0;\n\n    width: calc(100% - 20px);\n\n    height: 42px;\n\n    margin: 7px auto;\n\n    padding: 0 10px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 9px;\n\n    background: #27272a;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   SEARCH ICON\n===================================================== */\n\n.devstyle-search-icon {\n    flex-shrink: 0;\n\n    color: #a1a1aa;\n\n    font-size: 15px;\n}\n\n/* =====================================================\n   SEARCH INPUT\n===================================================== */\n\n.devstyle-search-wrap input {\n    width: 100%;\n\n    min-width: 0;\n\n    height: 100%;\n\n    padding: 0;\n\n    border: none;\n\n    outline: none;\n\n    background: transparent;\n\n    color: #ffffff;\n\n    font-size: 11px;\n}\n\n.devstyle-search-wrap input::placeholder {\n    color: #71717a;\n}\n\n/* =====================================================\n   MAIN SCROLLING CONTENT\n===================================================== */\n\n.devstyle-content {\n    flex: 1;\n\n    min-height: 0;\n\n    overflow-y: auto;\n\n    overflow-x: hidden;\n\n    padding: 0 10px 10px;\n\n    scroll-behavior: smooth;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   CONTENT SCROLLBAR\n===================================================== */\n\n.devstyle-content::-webkit-scrollbar {\n    width: 6px;\n}\n\n.devstyle-content::-webkit-scrollbar-track {\n    background: transparent;\n}\n\n.devstyle-content::-webkit-scrollbar-thumb {\n    background: #3f3f46;\n\n    border-radius: 10px;\n}\n\n.devstyle-content::-webkit-scrollbar-thumb:hover {\n    background: #52525b;\n}\n\n/* =====================================================\n   CATEGORY\n===================================================== */\n\n.devstyle-category {\n    position: relative;\n\n    margin-bottom: 7px;\n\n    overflow: visible;\n\n    border: 1px solid #27272a;\n\n    border-radius: 9px;\n\n    background: #18181b;\n}\n\n/* =====================================================\n   CATEGORY HEADER\n   Normal size\n===================================================== */\n\n.devstyle-category-header {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: space-between;\n\n    width: 100%;\n\n    height: 44px;\n\n    padding: 0 10px;\n\n    border: none;\n\n    border-radius: 8px;\n\n    background: #202023;\n\n    color: #ffffff;\n\n    cursor: pointer;\n\n    text-align: left;\n\n    font-size: 12px;\n\n    font-weight: 600;\n\n    transition:\n        height 0.15s ease,\n        padding 0.15s ease,\n        font-size 0.15s ease;\n}\n\n.devstyle-category-header:hover {\n    background: #27272a;\n}\n\n/* =====================================================\n   CATEGORY LEFT\n===================================================== */\n\n.devstyle-category-left {\n    display: flex;\n\n    align-items: center;\n\n    gap: 8px;\n\n    min-width: 0;\n}\n\n/* =====================================================\n   CATEGORY ICON\n===================================================== */\n\n.devstyle-category-icon {\n    display: inline-flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    width: 20px;\n\n    flex-shrink: 0;\n\n    font-size: 13px;\n}\n\n/* =====================================================\n   CATEGORY ARROW\n===================================================== */\n\n.devstyle-arrow {\n    flex-shrink: 0;\n\n    color: #a1a1aa;\n\n    font-size: 11px;\n}\n\n/* =====================================================\n   OPEN CATEGORY - STICKY\n===================================================== */\n\n.devstyle-category.is-open .devstyle-category-header {\n    position: sticky;\n\n    top: 0;\n\n    z-index: 15;\n\n    background: #202023;\n\n    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);\n}\n\n/* =====================================================\n   OPEN CATEGORY CONTENT\n===================================================== */\n\n.devstyle-category-content {\n    display: none;\n\n    padding: 10px;\n\n    border-top: 1px solid #27272a;\n}\n\n.devstyle-category.is-open .devstyle-category-content {\n    display: block;\n}\n\n/* =====================================================\n   FIELD\n===================================================== */\n\n.devstyle-field {\n    margin-bottom: 11px;\n}\n\n.devstyle-field:last-child {\n    margin-bottom: 0;\n}\n\n/* =====================================================\n   FIELD LABEL\n===================================================== */\n\n.devstyle-field label {\n    display: block;\n\n    margin-bottom: 4px;\n\n    color: #d4d4d8;\n\n    font-size: 10px;\n}\n\n/* =====================================================\n   INPUT ROW\n===================================================== */\n\n.devstyle-input-row {\n    display: flex;\n\n    align-items: center;\n\n    gap: 6px;\n\n    width: 100%;\n}\n\n/* =====================================================\n   TEXT + NUMBER INPUT\n===================================================== */\n\n.devstyle-field input[type=\"text\"],\n.devstyle-field input[type=\"number\"] {\n    width: 100%;\n\n    min-width: 0;\n\n    height: 36px;\n\n    padding: 0 9px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 7px;\n\n    outline: none;\n\n    background: #27272a;\n\n    color: #ffffff;\n\n    font-size: 11px;\n\n    box-sizing: border-box;\n}\n\n.devstyle-field input[type=\"text\"]:focus,\n.devstyle-field input[type=\"number\"]:focus {\n    border-color: #3b82f6;\n}\n\n/* =====================================================\n   SELECT\n===================================================== */\n\n.devstyle-field select {\n    width: 100%;\n\n    min-width: 0;\n\n    height: 37px;\n\n    padding: 0 9px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 7px;\n\n    outline: none;\n\n    background: #27272a;\n\n    color: #ffffff;\n\n    cursor: pointer;\n\n    font-size: 11px;\n\n    box-sizing: border-box;\n}\n\n.devstyle-field select:focus {\n    border-color: #3b82f6;\n}\n\n/* =====================================================\n   COLOR INPUT\n===================================================== */\n\n.devstyle-field input[type=\"color\"] {\n    width: 45px;\n\n    height: 36px;\n\n    flex-shrink: 0;\n\n    padding: 3px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 7px;\n\n    background: #27272a;\n\n    cursor: pointer;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   UNIT\n===================================================== */\n\n.devstyle-unit {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    width: 38px;\n\n    min-width: 38px;\n\n    height: 36px;\n\n    flex-shrink: 0;\n\n    border-radius: 7px;\n\n    background: #27272a;\n\n    color: #71717a;\n\n    font-size: 10px;\n}\n\n/* =====================================================\n   FOOTER\n===================================================== */\n\n.devstyle-footer {\n    flex-shrink: 0;\n\n    padding: 9px 10px 10px;\n\n    border-top: 1px solid #27272a;\n\n    background: #18181b;\n}\n\n/* =====================================================\n   COPY BUTTON\n===================================================== */\n\n.devstyle-copy {\n    width: 100%;\n\n    height: 38px;\n\n    border: none;\n\n    border-radius: 8px;\n\n    background: #ffffff;\n\n    color: #18181b;\n\n    cursor: pointer;\n\n    font-size: 12px;\n\n    font-weight: 700;\n}\n\n.devstyle-copy:hover {\n    background: #e4e4e7;\n}\n\n/* =====================================================\n   STATUS\n===================================================== */\n\n.devstyle-status {\n    margin-top: 6px;\n\n    color: #71717a;\n\n    text-align: center;\n\n    font-size: 9px;\n}\n\n/* =====================================================\n   COMPACT / MINIMIZED MODE\n===================================================== */\n\n#devstyle-panel.devstyle-compact {\n    width: 280px;\n\n    height: 420px;\n\n    min-width: 260px;\n\n    min-height: 220px;\n}\n\n/*\n   In compact mode:\n   Categories are still available.\n   Nothing becomes permanently open.\n*/\n\n#devstyle-panel.devstyle-compact .devstyle-category-content {\n    display: none;\n}\n\n#devstyle-panel.devstyle-compact .devstyle-category.is-open .devstyle-category-content {\n    display: block;\n}\n\n/* =====================================================\n   COMPACT HEADER\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-header {\n    min-height: 48px;\n\n    padding: 7px 9px;\n}\n\n#devstyle-panel.devstyle-compact .devstyle-brand {\n    font-size: 16px;\n}\n\n#devstyle-panel.devstyle-compact .devstyle-selected-element {\n    max-width: 130px;\n\n    font-size: 9px;\n}\n\n#devstyle-panel.devstyle-compact .devstyle-header-button {\n    width: 28px;\n\n    height: 28px;\n\n    font-size: 14px;\n}\n\n/* =====================================================\n   COMPACT SEARCH\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-search-wrap {\n    width: calc(100% - 14px);\n\n    height: 36px;\n\n    margin: 6px auto;\n}\n\n#devstyle-panel.devstyle-compact .devstyle-search-wrap input {\n    font-size: 10px;\n}\n\n/* =====================================================\n   COMPACT CONTENT\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-content {\n    padding: 0 7px 7px;\n}\n\n/* =====================================================\n   COMPACT CATEGORY\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-category-header {\n    height: 37px;\n\n    padding: 0 8px;\n\n    font-size: 10px;\n}\n\n/* =====================================================\n   COMPACT CATEGORY CONTENT\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-category-content {\n    padding: 8px;\n}\n\n/* =====================================================\n   COMPACT FOOTER\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-footer {\n    padding: 7px 8px 8px;\n}\n\n/* =====================================================\n   REMOVE NUMBER SPINNERS\n===================================================== */\n\n#devstyle-panel input[type=\"number\"]::-webkit-inner-spin-button,\n#devstyle-panel input[type=\"number\"]::-webkit-outer-spin-button {\n    margin: 0;\n\n    appearance: none;\n\n    -webkit-appearance: none;\n}\n\n/* =====================================================\n   PANEL RESPONSIVE CONTAINER QUERIES\n\n   LARGE PANEL\n   340px+\n===================================================== */\n\n@container (min-width: 340px) {\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-header {\n        height: 36px;\n\n        padding: 0 9px;\n\n        font-size: 11px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-icon {\n        width: 18px;\n\n        font-size: 11px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-left {\n        gap: 6px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-arrow {\n        font-size: 10px;\n    }\n}\n\n/* =====================================================\n   MEDIUM PANEL\n   290px - 339px\n\n   Sticky category gets smaller.\n===================================================== */\n\n@container (min-width: 290px) and (max-width: 339px) {\n    #devstyle-panel .devstyle-header {\n        min-height: 50px;\n\n        padding: 8px 9px;\n    }\n\n    #devstyle-panel .devstyle-brand {\n        font-size: 17px;\n    }\n\n    #devstyle-panel .devstyle-selected-element {\n        max-width: 150px;\n\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-header-button {\n        width: 29px;\n\n        height: 29px;\n\n        font-size: 15px;\n    }\n\n    #devstyle-panel .devstyle-search-wrap {\n        width: calc(100% - 14px);\n\n        height: 36px;\n\n        margin: 6px auto;\n    }\n\n    #devstyle-panel .devstyle-search-wrap input {\n        font-size: 10px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-header {\n        height: 32px;\n\n        padding: 0 8px;\n\n        border-radius: 6px;\n\n        font-size: 10px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-icon {\n        width: 17px;\n\n        font-size: 10px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-left {\n        gap: 5px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-arrow {\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-category-content {\n        padding: 8px;\n    }\n\n    #devstyle-panel .devstyle-field {\n        margin-bottom: 8px;\n    }\n\n    #devstyle-panel .devstyle-field label {\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-field input[type=\"text\"],\n    #devstyle-panel .devstyle-field input[type=\"number\"],\n    #devstyle-panel .devstyle-field select {\n        height: 33px;\n\n        font-size: 10px;\n    }\n\n    #devstyle-panel .devstyle-unit {\n        width: 34px;\n\n        min-width: 34px;\n\n        height: 33px;\n\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-field input[type=\"color\"] {\n        width: 40px;\n\n        height: 33px;\n    }\n}\n\n/* =====================================================\n   SMALL PANEL\n   Below 290px\n\n   Sticky behavior is DISABLED.\n   This gives the user more useful space.\n===================================================== */\n\n@container (max-width: 289px) {\n    #devstyle-panel .devstyle-header {\n        min-height: 44px;\n\n        padding: 6px 7px;\n    }\n\n    #devstyle-panel .devstyle-brand {\n        font-size: 15px;\n    }\n\n    #devstyle-panel .devstyle-selected-element {\n        max-width: 95px;\n\n        font-size: 8px;\n    }\n\n    #devstyle-panel .devstyle-header-button {\n        width: 26px;\n\n        height: 26px;\n\n        font-size: 13px;\n    }\n\n    /* -------------------------\n       Search\n    ------------------------- */\n\n    #devstyle-panel .devstyle-search-wrap {\n        width: calc(100% - 10px);\n\n        height: 32px;\n\n        margin: 5px auto;\n\n        padding: 0 7px;\n    }\n\n    #devstyle-panel .devstyle-search-icon {\n        font-size: 12px;\n    }\n\n    #devstyle-panel .devstyle-search-wrap input {\n        font-size: 9px;\n    }\n\n    /* -------------------------\n       Disable sticky category\n    ------------------------- */\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-header {\n        position: relative;\n\n        top: auto;\n\n        z-index: 1;\n\n        height: 32px;\n\n        padding: 0 7px;\n\n        border-radius: 6px;\n\n        box-shadow: none;\n\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-icon {\n        width: 16px;\n\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-left {\n        gap: 4px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-arrow {\n        font-size: 8px;\n    }\n\n    /* -------------------------\n       Category content\n    ------------------------- */\n\n    #devstyle-panel .devstyle-category-content {\n        padding: 6px;\n    }\n\n    /* -------------------------\n       Fields\n    ------------------------- */\n\n    #devstyle-panel .devstyle-field {\n        margin-bottom: 6px;\n    }\n\n    #devstyle-panel .devstyle-field label {\n        margin-bottom: 2px;\n\n        font-size: 8px;\n    }\n\n    #devstyle-panel .devstyle-field input[type=\"text\"],\n    #devstyle-panel .devstyle-field input[type=\"number\"],\n    #devstyle-panel .devstyle-field select {\n        height: 29px;\n\n        padding: 0 7px;\n\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-field input[type=\"color\"] {\n        width: 36px;\n\n        height: 29px;\n    }\n\n    #devstyle-panel .devstyle-unit {\n        width: 30px;\n\n        min-width: 30px;\n\n        height: 29px;\n\n        font-size: 8px;\n    }\n\n    /* -------------------------\n       Footer\n    ------------------------- */\n\n    #devstyle-panel .devstyle-footer {\n        padding: 6px 7px 7px;\n    }\n\n    #devstyle-panel .devstyle-copy {\n        height: 34px;\n\n        font-size: 10px;\n    }\n\n    #devstyle-panel .devstyle-status {\n        font-size: 8px;\n    }\n}\n/* =====================================================\n   VISUAL BOX MODEL\n===================================================== */\n\n.devstyle-box-model {\n    width: 100%;\n\n    padding: 10px 4px;\n}\n\n/* =====================================================\n   BOX LAYERS\n===================================================== */\n\n.devstyle-box-layer {\n    position: relative;\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   MARGIN\n===================================================== */\n\n.devstyle-margin-layer {\n    min-height: 260px;\n\n    padding: 42px;\n\n    border: 2px dashed #52525b;\n\n    background: rgba(234, 179, 8, 0.08);\n}\n\n/* =====================================================\n   BORDER\n===================================================== */\n\n.devstyle-border-layer {\n    min-height: 175px;\n\n    padding: 32px;\n\n    border: 2px solid #71717a;\n\n    background: rgba(96, 165, 250, 0.08);\n}\n\n/* =====================================================\n   PADDING\n===================================================== */\n\n.devstyle-padding-layer {\n    min-height: 105px;\n\n    padding: 25px;\n\n    border: 2px solid #52525b;\n\n    background: rgba(74, 222, 128, 0.08);\n}\n\n/* =====================================================\n   CONTENT\n===================================================== */\n\n.devstyle-box-content {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    width: 100%;\n\n    min-height: 45px;\n\n    padding: 6px;\n\n    border-radius: 5px;\n\n    background: rgba(168, 85, 247, 0.18);\n\n    color: #e4e4e7;\n\n    text-align: center;\n\n    font-size: 9px;\n}\n\n/* =====================================================\n   LAYER LABEL\n===================================================== */\n\n.devstyle-layer-label {\n    position: absolute;\n\n    top: 4px;\n\n    left: 7px;\n\n    color: #a1a1aa;\n\n    font-size: 8px;\n\n    font-weight: 700;\n\n    text-transform: uppercase;\n}\n\n/* =====================================================\n   BOX INPUTS\n===================================================== */\n\n.box-input {\n    position: absolute;\n\n    width: 34px;\n\n    height: 25px;\n\n    padding: 0 3px;\n\n    border: 1px solid #52525b;\n\n    border-radius: 4px;\n\n    outline: none;\n\n    background: #18181b;\n\n    color: #ffffff;\n\n    text-align: center;\n\n    font-size: 9px;\n}\n\n/* =====================================================\n   MARGIN POSITIONS\n===================================================== */\n\n.box-margin-top {\n    top: 9px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-margin-right {\n    right: 7px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n.box-margin-bottom {\n    bottom: 9px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-margin-left {\n    left: 7px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n/* =====================================================\n   BORDER POSITIONS\n===================================================== */\n\n.box-border-top {\n    top: 5px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-border-right {\n    right: 4px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n.box-border-bottom {\n    bottom: 5px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-border-left {\n    left: 4px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n/* =====================================================\n   PADDING POSITIONS\n===================================================== */\n\n.box-padding-top {\n    top: 3px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-padding-right {\n    right: 3px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n.box-padding-bottom {\n    bottom: 3px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-padding-left {\n    left: 3px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n/* =====================================================\n   BOX MODEL INFO\n===================================================== */\n\n.devstyle-box-model-info {\n    display: grid;\n\n    grid-template-columns: repeat(3, 1fr);\n\n    gap: 5px;\n\n    margin-top: 9px;\n}\n\n.devstyle-box-model-info > div {\n    padding: 7px;\n\n    border-radius: 6px;\n\n    background: #202023;\n}\n\n.devstyle-box-model-info span {\n    display: block;\n\n    color: #71717a;\n\n    font-size: 8px;\n}\n\n.devstyle-box-model-info strong {\n    display: block;\n\n    margin-top: 3px;\n\n    color: #e4e4e7;\n\n    font-size: 9px;\n}\n\n/* =====================================================\n   FOCUS\n===================================================== */\n\n.box-input:focus {\n    border-color: #3b82f6;\n}\n/* =====================================================\n   MOVE ELEMENT\n===================================================== */\n\n.devstyle-move-section {\n    margin-bottom: 12px;\n\n    padding: 10px;\n\n    border: 1px solid #27272a;\n\n    border-radius: 8px;\n\n    background: #202023;\n}\n\n.devstyle-move-title {\n    color: #ffffff;\n\n    font-size: 11px;\n\n    font-weight: 700;\n}\n\n.devstyle-move-description {\n    margin-top: 3px;\n\n    color: #71717a;\n\n    font-size: 9px;\n\n    line-height: 1.4;\n}\n\n.devstyle-move-button {\n    width: 100%;\n\n    height: 34px;\n\n    margin-top: 9px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 7px;\n\n    background: #27272a;\n\n    color: white;\n\n    cursor: pointer;\n\n    font-size: 10px;\n\n    font-weight: 600;\n}\n\n.devstyle-move-button:hover {\n    background: #3f3f46;\n}\n\n.devstyle-move-button.is-moving {\n    background: #3b82f6;\n\n    border-color: #3b82f6;\n\n    color: white;\n}\n\n.devstyle-move-button:disabled {\n    opacity: 0.45;\n\n    cursor: not-allowed;\n}\n\n.devstyle-move-status {\n    margin-top: 6px;\n\n    color: #71717a;\n\n    text-align: center;\n\n    font-size: 9px;\n}\n\n/* =====================================================\n   MOVE OVERLAY\n===================================================== */\n\n#devstyle-move-overlay {\n    position: fixed;\n\n    z-index: 2147483645;\n\n    box-sizing: border-box;\n\n    border: 2px dashed #3b82f6;\n\n    background: rgba(59, 130, 246, 0.08);\n\n    cursor: move;\n\n    pointer-events: auto;\n}\n/* =====================================================\n   RESIZE OVERLAY\n===================================================== */\n\n#devstyle-resize-overlay {\n    position: fixed;\n\n    z-index: 2147483645;\n\n    box-sizing: border-box;\n\n    border: 1px dashed #3b82f6;\n\n    pointer-events: none;\n}\n\n/* =====================================================\n   RESIZE HANDLES\n===================================================== */\n\n.devstyle-resize-handle {\n    position: absolute;\n\n    width: 10px;\n\n    height: 10px;\n\n    border: 2px solid #ffffff;\n\n    border-radius: 50%;\n\n    background: #3b82f6;\n\n    pointer-events: auto;\n\n    touch-action: none;\n}\n\n/* =====================================================\n   CORNERS\n===================================================== */\n\n.handle-nw {\n    top: -5px;\n\n    left: -5px;\n\n    cursor: nwse-resize;\n}\n\n.handle-ne {\n    top: -5px;\n\n    right: -5px;\n\n    cursor: nesw-resize;\n}\n\n.handle-sw {\n    bottom: -5px;\n\n    left: -5px;\n\n    cursor: nesw-resize;\n}\n\n.handle-se {\n    right: -5px;\n\n    bottom: -5px;\n\n    cursor: nwse-resize;\n}\n\n/* =====================================================\n   RESIZE BUTTON\n===================================================== */\n\n.devstyle-resize-button {\n    width: 100%;\n\n    height: 34px;\n\n    margin-top: 7px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 7px;\n\n    background: #27272a;\n\n    color: #ffffff;\n\n    cursor: pointer;\n\n    font-size: 10px;\n\n    font-weight: 600;\n}\n\n.devstyle-resize-button:hover {\n    background: #3f3f46;\n}\n\n.devstyle-resize-button.is-resizing {\n    background: #3b82f6;\n\n    border-color: #3b82f6;\n}\n/* =====================================================\n   DEVSTYLE - UNIVERSAL LAYOUT INSPECTOR\n   Visual DOM / Component Structure\n===================================================== */\n\n/* =====================================================\n   LAYOUT TOOLBAR\n===================================================== */\n\n.devstyle-layout-toolbar {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: space-between;\n\n    gap: 8px;\n\n    width: 100%;\n\n    margin-bottom: 8px;\n\n    box-sizing: border-box;\n}\n\n.devstyle-layout-toolbar-info {\n    min-width: 0;\n\n    flex: 1;\n}\n\n.devstyle-layout-title {\n    color: #ffffff;\n\n    font-size: 10px;\n\n    font-weight: 600;\n\n    line-height: 1.2;\n}\n\n.devstyle-layout-subtitle {\n    margin-top: 3px;\n\n    color: #71717a;\n\n    font-size: 8px;\n\n    line-height: 1.2;\n}\n\n/* =====================================================\n   SHOW / HIDE BUTTON\n===================================================== */\n\n.devstyle-layout-show-button {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    flex-shrink: 0;\n\n    width: 58px;\n\n    height: 28px;\n\n    padding: 0;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 6px;\n\n    outline: none;\n\n    background: #27272a;\n\n    color: #ffffff;\n\n    cursor: pointer;\n\n    font-size: 9px;\n\n    font-weight: 600;\n\n    box-sizing: border-box;\n}\n\n.devstyle-layout-show-button:hover {\n    background: #3f3f46;\n}\n\n.devstyle-layout-show-button.is-active {\n    background: #ffffff;\n\n    border-color: #ffffff;\n\n    color: #18181b;\n}\n\n/* =====================================================\n   LAYOUT TREE CONTAINER\n===================================================== */\n\n.devstyle-layout-tree {\n    width: 100%;\n\n    max-height: 330px;\n\n    overflow-x: auto;\n\n    overflow-y: auto;\n\n    padding: 6px;\n\n    border: 1px solid #27272a;\n\n    border-radius: 8px;\n\n    background: #141416;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   TREE SCROLLBAR\n===================================================== */\n\n.devstyle-layout-tree::-webkit-scrollbar {\n    width: 5px;\n\n    height: 5px;\n}\n\n.devstyle-layout-tree::-webkit-scrollbar-track {\n    background: transparent;\n}\n\n.devstyle-layout-tree::-webkit-scrollbar-thumb {\n    background: #3f3f46;\n\n    border-radius: 10px;\n}\n\n.devstyle-layout-tree::-webkit-scrollbar-thumb:hover {\n    background: #52525b;\n}\n\n/* =====================================================\n   TREE NODE\n===================================================== */\n\n.devstyle-layout-tree-node {\n    position: relative;\n\n    min-width: 0;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   TREE ROW\n===================================================== */\n\n.devstyle-layout-tree-row {\n    position: relative;\n\n    display: flex;\n\n    align-items: center;\n\n    gap: 5px;\n\n    width: 100%;\n\n    min-width: 0;\n\n    min-height: 27px;\n\n    padding: 4px 6px;\n\n    border: 1px solid transparent;\n\n    border-radius: 5px;\n\n    background: transparent;\n\n    cursor: pointer;\n\n    box-sizing: border-box;\n\n    transition:\n        background 0.12s ease,\n        border-color 0.12s ease;\n}\n\n.devstyle-layout-tree-row:hover {\n    background: #202023;\n\n    border-color: #3f3f46;\n}\n\n/* =====================================================\n   ROOT NODE\n===================================================== */\n\n.devstyle-layout-tree-node[data-layout-depth=\"0\"] .devstyle-layout-tree-row {\n    min-height: 31px;\n\n    background: #202023;\n\n    border-color: #3f3f46;\n}\n\n.devstyle-layout-tree-node[data-layout-depth=\"0\"] .devstyle-layout-tree-row:hover {\n    background: #27272a;\n}\n\n/* =====================================================\n   TREE CONNECTOR\n===================================================== */\n\n.devstyle-layout-tree-children {\n    position: relative;\n\n    margin-left: 8px;\n}\n\n.devstyle-layout-tree-children::before {\n    content: \"\";\n\n    position: absolute;\n\n    top: 0;\n\n    bottom: 5px;\n\n    left: 7px;\n\n    width: 1px;\n\n    background: #2f2f33;\n}\n\n/* =====================================================\n   TREE ARROW\n===================================================== */\n\n.devstyle-layout-tree-arrow {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    flex-shrink: 0;\n\n    width: 10px;\n\n    height: 14px;\n\n    color: #71717a;\n\n    font-size: 8px;\n\n    line-height: 1;\n}\n\n/* =====================================================\n   HTML TAG\n===================================================== */\n\n.devstyle-layout-tree-tag {\n    flex-shrink: 0;\n\n    color: #a1a1aa;\n\n    font-family: monospace;\n\n    font-size: 8px;\n\n    font-weight: 600;\n\n    line-height: 1;\n}\n\n/* =====================================================\n   ID / CLASS NAME\n===================================================== */\n\n.devstyle-layout-tree-name {\n    min-width: 0;\n\n    overflow: hidden;\n\n    color: #e4e4e7;\n\n    font-family: monospace;\n\n    font-size: 8px;\n\n    line-height: 1;\n\n    white-space: nowrap;\n\n    text-overflow: ellipsis;\n}\n\n/* =====================================================\n   LAYOUT TYPE\n===================================================== */\n\n.devstyle-layout-tree-type {\n    flex-shrink: 0;\n\n    margin-left: auto;\n\n    padding: 2px 5px;\n\n    border: 1px solid #2f2f33;\n\n    border-radius: 4px;\n\n    background: #1c1c1f;\n\n    color: #71717a;\n\n    font-size: 7px;\n\n    line-height: 1;\n}\n\n/* =====================================================\n   ELEMENT SIZE\n===================================================== */\n\n.devstyle-layout-tree-size {\n    flex-shrink: 0;\n\n    min-width: 48px;\n\n    color: #52525b;\n\n    font-family: monospace;\n\n    font-size: 7px;\n\n    line-height: 1;\n\n    text-align: right;\n}\n\n/* =====================================================\n   FLEX ELEMENT\n===================================================== */\n\n.devstyle-layout-tree-node[data-layout-depth] .devstyle-layout-tree-type {\n    white-space: nowrap;\n}\n\n/* =====================================================\n   DEEP ELEMENTS\n   Make smaller / quieter as hierarchy increases\n===================================================== */\n\n.devstyle-layout-tree-node[data-layout-depth=\"3\"] .devstyle-layout-tree-row,\n.devstyle-layout-tree-node[data-layout-depth=\"4\"] .devstyle-layout-tree-row,\n.devstyle-layout-tree-node[data-layout-depth=\"5\"] .devstyle-layout-tree-row,\n.devstyle-layout-tree-node[data-layout-depth=\"6\"] .devstyle-layout-tree-row {\n    min-height: 23px;\n\n    padding-top: 3px;\n\n    padding-bottom: 3px;\n}\n\n.devstyle-layout-tree-node[data-layout-depth=\"4\"] .devstyle-layout-tree-type,\n.devstyle-layout-tree-node[data-layout-depth=\"5\"] .devstyle-layout-tree-type,\n.devstyle-layout-tree-node[data-layout-depth=\"6\"] .devstyle-layout-tree-type {\n    display: none;\n}\n\n.devstyle-layout-tree-node[data-layout-depth=\"4\"] .devstyle-layout-tree-size,\n.devstyle-layout-tree-node[data-layout-depth=\"5\"] .devstyle-layout-tree-size,\n.devstyle-layout-tree-node[data-layout-depth=\"6\"] .devstyle-layout-tree-size {\n    display: none;\n}\n\n.devstyle-layout-tree-node[data-layout-depth=\"4\"] .devstyle-layout-tree-tag,\n.devstyle-layout-tree-node[data-layout-depth=\"5\"] .devstyle-layout-tree-tag,\n.devstyle-layout-tree-node[data-layout-depth=\"6\"] .devstyle-layout-tree-tag {\n    color: #71717a;\n}\n\n/* =====================================================\n   FLEX CHILDREN\n===================================================== */\n\n.devstyle-layout-children-flex {\n    display: block;\n}\n\n/* =====================================================\n   GRID CHILDREN\n===================================================== */\n\n.devstyle-layout-children-grid {\n    display: block;\n}\n\n/* =====================================================\n   NORMAL / BLOCK CHILDREN\n===================================================== */\n\n.devstyle-layout-children-normal {\n    display: block;\n}\n\n/* =====================================================\n   FOOTER\n===================================================== */\n\n.devstyle-layout-footer {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: space-between;\n\n    gap: 8px;\n\n    width: 100%;\n\n    margin-top: 6px;\n\n    padding: 0 2px;\n\n    color: #52525b;\n\n    font-size: 7px;\n\n    line-height: 1.3;\n\n    box-sizing: border-box;\n}\n\n.devstyle-layout-footer span {\n    min-width: 0;\n}\n\n/* =====================================================\n   LAYOUT PAGE OVERLAY\n   Actual webpage visualization\n===================================================== */\n\n#devstyle-layout-overlay {\n    position: fixed;\n\n    top: 0;\n\n    left: 0;\n\n    width: 100vw;\n\n    height: 100vh;\n\n    z-index: 2147483644;\n\n    pointer-events: none;\n\n    overflow: hidden;\n}\n\n/* =====================================================\n   LAYOUT OVERLAY ELEMENT\n===================================================== */\n\n.devstyle-layout-overlay-element {\n    position: fixed;\n\n    box-sizing: border-box;\n\n    pointer-events: none;\n\n    border: 1px solid rgba(59, 130, 246, 0.55);\n\n    background: rgba(59, 130, 246, 0.025);\n}\n\n/* =====================================================\n   ROOT OVERLAY\n===================================================== */\n\n.devstyle-layout-overlay-element[data-depth=\"0\"] {\n    border-width: 3px;\n\n    border-color: rgba(59, 130, 246, 0.9);\n\n    background: rgba(59, 130, 246, 0.035);\n}\n\n/* =====================================================\n   SECOND LEVEL\n===================================================== */\n\n.devstyle-layout-overlay-element[data-depth=\"1\"] {\n    border-width: 2px;\n\n    border-color: rgba(59, 130, 246, 0.72);\n}\n\n/* =====================================================\n   THIRD LEVEL\n===================================================== */\n\n.devstyle-layout-overlay-element[data-depth=\"2\"] {\n    border-width: 1px;\n\n    border-color: rgba(59, 130, 246, 0.55);\n}\n\n/* =====================================================\n   DEEP ELEMENTS\n===================================================== */\n\n.devstyle-layout-overlay-element[data-depth=\"3\"],\n.devstyle-layout-overlay-element[data-depth=\"4\"],\n.devstyle-layout-overlay-element[data-depth=\"5\"],\n.devstyle-layout-overlay-element[data-depth=\"6\"] {\n    border-width: 1px;\n\n    border-color: rgba(59, 130, 246, 0.3);\n\n    background: transparent;\n}\n\n/* =====================================================\n   LAYOUT OVERLAY LABEL\n===================================================== */\n\n.devstyle-layout-overlay-label {\n    position: absolute;\n\n    top: -1px;\n\n    left: -1px;\n\n    display: flex;\n\n    align-items: center;\n\n    gap: 4px;\n\n    max-width: 100%;\n\n    height: 18px;\n\n    padding: 0 5px;\n\n    overflow: hidden;\n\n    border-radius: 3px 3px 3px 0;\n\n    background: rgba(24, 24, 27, 0.92);\n\n    color: #ffffff;\n\n    font-family: monospace;\n\n    font-size: 8px;\n\n    line-height: 18px;\n\n    white-space: nowrap;\n\n    text-overflow: ellipsis;\n}\n\n/* =====================================================\n   HIDE LABELS FOR DEEP ELEMENTS\n===================================================== */\n\n.devstyle-layout-overlay-element[data-depth=\"3\"] .devstyle-layout-overlay-label,\n.devstyle-layout-overlay-element[data-depth=\"4\"] .devstyle-layout-overlay-label,\n.devstyle-layout-overlay-element[data-depth=\"5\"] .devstyle-layout-overlay-label,\n.devstyle-layout-overlay-element[data-depth=\"6\"] .devstyle-layout-overlay-label {\n    display: none;\n}\n\n/* =====================================================\n   DIMENSION LABEL\n===================================================== */\n\n.devstyle-layout-overlay-size {\n    color: #a1a1aa;\n\n    font-size: 7px;\n}\n\n/* =====================================================\n   HOVERED LAYOUT ELEMENT\n===================================================== */\n\n.devstyle-layout-overlay-element.is-layout-hovered {\n    border: 2px solid #ffffff;\n\n    background: rgba(255, 255, 255, 0.04);\n}\n\n/* =====================================================\n   SMALL ELEMENTS\n===================================================== */\n\n.devstyle-layout-overlay-element.is-layout-small {\n    background: transparent;\n}\n\n.devstyle-layout-overlay-element.is-layout-small .devstyle-layout-overlay-label {\n    display: none;\n}\n\n/* =====================================================\n   LAYOUT HIGHLIGHT\n===================================================== */\n\n#devstyle-layout-highlight {\n    position: fixed;\n\n    z-index: 2147483646;\n\n    pointer-events: none;\n\n    box-sizing: border-box;\n\n    border: 2px solid #ffffff;\n\n    background: rgba(255, 255, 255, 0.06);\n}\n\n/* =====================================================\n   RESPONSIVE LAYOUT INSPECTOR\n===================================================== */\n\n@container (max-width: 339px) {\n    #devstyle-panel .devstyle-layout-tree {\n        max-height: 280px;\n\n        padding: 4px;\n    }\n\n    #devstyle-panel .devstyle-layout-tree-row {\n        min-height: 24px;\n\n        padding: 3px 5px;\n\n        gap: 4px;\n    }\n\n    #devstyle-panel .devstyle-layout-tree-tag,\n    #devstyle-panel .devstyle-layout-tree-name {\n        font-size: 7px;\n    }\n\n    #devstyle-panel .devstyle-layout-tree-type {\n        font-size: 6px;\n    }\n\n    #devstyle-panel .devstyle-layout-tree-size {\n        min-width: 40px;\n\n        font-size: 6px;\n    }\n\n    #devstyle-panel .devstyle-layout-title {\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-layout-subtitle {\n        font-size: 7px;\n    }\n\n    #devstyle-panel .devstyle-layout-show-button {\n        width: 50px;\n\n        height: 25px;\n\n        font-size: 8px;\n    }\n\n    #devstyle-panel .devstyle-layout-footer {\n        font-size: 6px;\n    }\n}\n\n/* =====================================================\n   VERY SMALL PANEL\n===================================================== */\n\n@container (max-width: 289px) {\n    #devstyle-panel .devstyle-layout-tree {\n        max-height: 240px;\n    }\n\n    #devstyle-panel .devstyle-layout-tree-type,\n    #devstyle-panel .devstyle-layout-tree-size {\n        display: none;\n    }\n\n    #devstyle-panel .devstyle-layout-show-button {\n        width: 46px;\n\n        height: 23px;\n    }\n}\n\n/* =====================================================\n   HISTORY BAR (undo / redo / reset)\n===================================================== */\n\n.devstyle-history-bar {\n    display: flex;\n    align-items: center;\n    gap: 6px;\n    margin-bottom: 8px;\n}\n\n.devstyle-icon-button,\n.devstyle-text-button,\n.devstyle-copy-secondary {\n    height: 28px;\n    border: 1px solid #3f3f46;\n    border-radius: 7px;\n    background: #27272a;\n    color: #e4e4e7;\n    cursor: pointer;\n    font: inherit;\n    font-size: 11px;\n    line-height: 1;\n}\n\n.devstyle-icon-button {\n    width: 30px;\n    flex-shrink: 0;\n    font-size: 15px;\n}\n\n.devstyle-text-button {\n    flex-shrink: 0;\n    padding: 0 9px;\n}\n\n.devstyle-icon-button:hover:not(:disabled),\n.devstyle-text-button:hover:not(:disabled),\n.devstyle-copy-secondary:hover:not(:disabled) {\n    background: #3f3f46;\n}\n\n.devstyle-icon-button:disabled,\n.devstyle-text-button:disabled,\n.devstyle-copy-secondary:disabled {\n    opacity: 0.4;\n    cursor: default;\n}\n\n.devstyle-change-count {\n    flex: 1;\n    min-width: 0;\n    overflow: hidden;\n    color: #a1a1aa;\n    font-size: 10px;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n/* =====================================================\n   COPY ROW\n===================================================== */\n\n.devstyle-copy-row {\n    display: flex;\n    gap: 6px;\n}\n\n.devstyle-copy-row .devstyle-copy {\n    flex: 1;\n}\n\n.devstyle-copy-secondary {\n    height: 38px;\n    padding: 0 12px;\n    font-weight: 600;\n}\n\n/* =====================================================\n   CHANGES SECTION\n===================================================== */\n\n.devstyle-changes-badge:not(:empty) {\n    min-width: 16px;\n    padding: 1px 5px;\n    border-radius: 999px;\n    background: #3b82f6;\n    color: #ffffff;\n    font-size: 9px;\n    font-weight: 700;\n    text-align: center;\n}\n\n.devstyle-changes-list {\n    display: flex;\n    flex-direction: column;\n    gap: 4px;\n}\n\n.devstyle-change-row {\n    display: grid;\n    grid-template-columns: auto 1fr auto;\n    align-items: center;\n    gap: 8px;\n    padding: 6px 8px;\n    border-radius: 7px;\n    background: #27272a;\n    font-size: 11px;\n}\n\n.devstyle-change-prop {\n    color: #93c5fd;\n    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;\n    font-size: 10px;\n}\n\n.devstyle-change-values {\n    min-width: 0;\n    overflow: hidden;\n    color: #71717a;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n.devstyle-change-old {\n    text-decoration: line-through;\n}\n\n.devstyle-change-new {\n    color: #e4e4e7;\n}\n\n.devstyle-change-reset {\n    width: 24px;\n    height: 24px;\n    border: none;\n    border-radius: 6px;\n    background: transparent;\n    color: #a1a1aa;\n    cursor: pointer;\n    font-size: 13px;\n}\n\n.devstyle-change-reset:hover {\n    background: #3f3f46;\n    color: #ffffff;\n}\n\n.devstyle-changes-empty {\n    padding: 8px;\n    color: #71717a;\n    font-size: 11px;\n}\n\n.devstyle-changes-subtitle {\n    margin-top: 8px;\n    padding: 0 2px;\n    color: #71717a;\n    font-size: 9px;\n    font-weight: 600;\n    letter-spacing: 0.06em;\n    text-transform: uppercase;\n}\n\n.devstyle-changed-element {\n    display: flex;\n    justify-content: space-between;\n    gap: 8px;\n    padding: 6px 8px;\n    border: 1px solid #27272a;\n    border-radius: 7px;\n    background: transparent;\n    color: #d4d4d8;\n    cursor: pointer;\n    font: inherit;\n    font-size: 11px;\n    text-align: left;\n}\n\n.devstyle-changed-element:hover {\n    border-color: #3f3f46;\n    background: #27272a;\n}\n\n.devstyle-reset-all {\n    margin-top: 8px;\n    height: 30px;\n    border: 1px solid #7f1d1d;\n    border-radius: 7px;\n    background: transparent;\n    color: #fca5a5;\n    cursor: pointer;\n    font: inherit;\n    font-size: 11px;\n}\n\n.devstyle-reset-all:hover {\n    background: #450a0a;\n}\n";
+    const DEVSTYLE_CSS = "/* =====================================================\n   DEVSTYLE - CONTENT CSS\n   Responsive Inspector UI\n===================================================== */\n\n/* =====================================================\n   HIGHLIGHT\n===================================================== */\n\n#devstyle-highlight {\n    position: fixed;\n\n    pointer-events: none;\n\n    z-index: 2147483646;\n\n    box-sizing: border-box;\n\n    border: 2px solid #3b82f6;\n\n    background: rgba(59, 130, 246, 0.08);\n}\n\n/* =====================================================\n   MAIN PANEL\n===================================================== */\n\n#devstyle-panel {\n    position: fixed;\n\n    top: 20px;\n\n    right: 20px;\n\n    z-index: 2147483647;\n\n    display: flex;\n\n    flex-direction: column;\n\n    width: 360px;\n\n    height: 650px;\n\n    min-width: 260px;\n\n    min-height: 220px;\n\n    max-width: 85vw;\n\n    max-height: 90vh;\n\n    overflow: hidden;\n\n    box-sizing: border-box;\n\n    resize: both;\n\n    background: #18181b;\n\n    color: #ffffff;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 14px;\n\n    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);\n\n    font-family: Arial, sans-serif;\n\n    /*\n        Allows the CSS below to respond\n        to the actual panel width.\n    */\n    container-type: inline-size;\n}\n\n/* =====================================================\n   PANEL SCROLLBAR\n===================================================== */\n\n#devstyle-panel::-webkit-scrollbar {\n    width: 6px;\n}\n\n/* =====================================================\n   HEADER\n===================================================== */\n\n.devstyle-header {\n    position: relative;\n\n    z-index: 30;\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: space-between;\n\n    flex-shrink: 0;\n\n    min-height: 56px;\n\n    padding: 10px 12px;\n\n    border-bottom: 1px solid #27272a;\n\n    background: #18181b;\n\n    cursor: move;\n\n    user-select: none;\n}\n\n/* =====================================================\n   HEADER MAIN\n===================================================== */\n\n.devstyle-header-main {\n    min-width: 0;\n\n    overflow: hidden;\n}\n\n.devstyle-brand {\n    margin: 0;\n\n    font-size: 19px;\n\n    font-weight: 700;\n\n    line-height: 1.2;\n}\n\n/* =====================================================\n   SELECTED ELEMENT\n===================================================== */\n\n.devstyle-selected-element {\n    max-width: 230px;\n\n    margin-top: 3px;\n\n    overflow: hidden;\n\n    color: #71717a;\n\n    font-size: 10px;\n\n    white-space: nowrap;\n\n    text-overflow: ellipsis;\n}\n\n/* =====================================================\n   HEADER ACTIONS\n===================================================== */\n\n.devstyle-header-actions {\n    display: flex;\n\n    align-items: center;\n\n    gap: 5px;\n\n    flex-shrink: 0;\n}\n\n/* =====================================================\n   HEADER BUTTONS\n===================================================== */\n\n.devstyle-header-button {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    width: 32px;\n\n    height: 32px;\n\n    padding: 0;\n\n    border: none;\n\n    border-radius: 7px;\n\n    background: #27272a;\n\n    color: #ffffff;\n\n    cursor: pointer;\n\n    font-size: 17px;\n\n    line-height: 1;\n}\n\n.devstyle-header-button:hover {\n    background: #3f3f46;\n}\n\n/* =====================================================\n   SEARCH\n===================================================== */\n\n.devstyle-search-wrap {\n    position: relative;\n\n    z-index: 25;\n\n    display: flex;\n\n    align-items: center;\n\n    gap: 7px;\n\n    flex-shrink: 0;\n\n    width: calc(100% - 20px);\n\n    height: 42px;\n\n    margin: 7px auto;\n\n    padding: 0 10px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 9px;\n\n    background: #27272a;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   SEARCH ICON\n===================================================== */\n\n.devstyle-search-icon {\n    flex-shrink: 0;\n\n    color: #a1a1aa;\n\n    font-size: 15px;\n}\n\n/* =====================================================\n   SEARCH INPUT\n===================================================== */\n\n.devstyle-search-wrap input {\n    width: 100%;\n\n    min-width: 0;\n\n    height: 100%;\n\n    padding: 0;\n\n    border: none;\n\n    outline: none;\n\n    background: transparent;\n\n    color: #ffffff;\n\n    font-size: 11px;\n}\n\n.devstyle-search-wrap input::placeholder {\n    color: #71717a;\n}\n\n/* =====================================================\n   MAIN SCROLLING CONTENT\n===================================================== */\n\n.devstyle-content {\n    flex: 1;\n\n    min-height: 0;\n\n    overflow-y: auto;\n\n    overflow-x: hidden;\n\n    padding: 0 10px 10px;\n\n    scroll-behavior: smooth;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   CONTENT SCROLLBAR\n===================================================== */\n\n.devstyle-content::-webkit-scrollbar {\n    width: 6px;\n}\n\n.devstyle-content::-webkit-scrollbar-track {\n    background: transparent;\n}\n\n.devstyle-content::-webkit-scrollbar-thumb {\n    background: #3f3f46;\n\n    border-radius: 10px;\n}\n\n.devstyle-content::-webkit-scrollbar-thumb:hover {\n    background: #52525b;\n}\n\n/* =====================================================\n   CATEGORY\n===================================================== */\n\n.devstyle-category {\n    position: relative;\n\n    margin-bottom: 7px;\n\n    overflow: visible;\n\n    border: 1px solid #27272a;\n\n    border-radius: 9px;\n\n    background: #18181b;\n}\n\n/* =====================================================\n   CATEGORY HEADER\n   Normal size\n===================================================== */\n\n.devstyle-category-header {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: space-between;\n\n    width: 100%;\n\n    height: 44px;\n\n    padding: 0 10px;\n\n    border: none;\n\n    border-radius: 8px;\n\n    background: #202023;\n\n    color: #ffffff;\n\n    cursor: pointer;\n\n    text-align: left;\n\n    font-size: 12px;\n\n    font-weight: 600;\n\n    transition:\n        height 0.15s ease,\n        padding 0.15s ease,\n        font-size 0.15s ease;\n}\n\n.devstyle-category-header:hover {\n    background: #27272a;\n}\n\n/* =====================================================\n   CATEGORY LEFT\n===================================================== */\n\n.devstyle-category-left {\n    display: flex;\n\n    align-items: center;\n\n    gap: 8px;\n\n    min-width: 0;\n}\n\n/* =====================================================\n   CATEGORY ICON\n===================================================== */\n\n.devstyle-category-icon {\n    display: inline-flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    width: 20px;\n\n    flex-shrink: 0;\n\n    font-size: 13px;\n}\n\n/* =====================================================\n   CATEGORY ARROW\n===================================================== */\n\n.devstyle-arrow {\n    flex-shrink: 0;\n\n    color: #a1a1aa;\n\n    font-size: 11px;\n}\n\n/* =====================================================\n   OPEN CATEGORY - STICKY\n===================================================== */\n\n.devstyle-category.is-open .devstyle-category-header {\n    position: sticky;\n\n    top: 0;\n\n    z-index: 15;\n\n    background: #202023;\n\n    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);\n}\n\n/* =====================================================\n   OPEN CATEGORY CONTENT\n===================================================== */\n\n.devstyle-category-content {\n    display: none;\n\n    padding: 10px;\n\n    border-top: 1px solid #27272a;\n}\n\n.devstyle-category.is-open .devstyle-category-content {\n    display: block;\n}\n\n/* =====================================================\n   FIELD\n===================================================== */\n\n.devstyle-field {\n    margin-bottom: 11px;\n}\n\n.devstyle-field:last-child {\n    margin-bottom: 0;\n}\n\n/* =====================================================\n   FIELD LABEL\n===================================================== */\n\n.devstyle-field label {\n    display: block;\n\n    margin-bottom: 4px;\n\n    color: #d4d4d8;\n\n    font-size: 10px;\n}\n\n/* =====================================================\n   INPUT ROW\n===================================================== */\n\n.devstyle-input-row {\n    display: flex;\n\n    align-items: center;\n\n    gap: 6px;\n\n    width: 100%;\n}\n\n/* =====================================================\n   TEXT + NUMBER INPUT\n===================================================== */\n\n.devstyle-field input[type=\"text\"],\n.devstyle-field input[type=\"number\"] {\n    width: 100%;\n\n    min-width: 0;\n\n    height: 36px;\n\n    padding: 0 9px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 7px;\n\n    outline: none;\n\n    background: #27272a;\n\n    color: #ffffff;\n\n    font-size: 11px;\n\n    box-sizing: border-box;\n}\n\n.devstyle-field input[type=\"text\"]:focus,\n.devstyle-field input[type=\"number\"]:focus {\n    border-color: #3b82f6;\n}\n\n/* =====================================================\n   SELECT\n===================================================== */\n\n.devstyle-field select {\n    width: 100%;\n\n    min-width: 0;\n\n    height: 37px;\n\n    padding: 0 9px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 7px;\n\n    outline: none;\n\n    background: #27272a;\n\n    color: #ffffff;\n\n    cursor: pointer;\n\n    font-size: 11px;\n\n    box-sizing: border-box;\n}\n\n.devstyle-field select:focus {\n    border-color: #3b82f6;\n}\n\n/* =====================================================\n   COLOR INPUT\n===================================================== */\n\n.devstyle-field input[type=\"color\"] {\n    width: 45px;\n\n    height: 36px;\n\n    flex-shrink: 0;\n\n    padding: 3px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 7px;\n\n    background: #27272a;\n\n    cursor: pointer;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   UNIT\n===================================================== */\n\n.devstyle-unit {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    width: 38px;\n\n    min-width: 38px;\n\n    height: 36px;\n\n    flex-shrink: 0;\n\n    border-radius: 7px;\n\n    background: #27272a;\n\n    color: #71717a;\n\n    font-size: 10px;\n}\n\n/* =====================================================\n   FOOTER\n===================================================== */\n\n.devstyle-footer {\n    flex-shrink: 0;\n\n    padding: 9px 10px 10px;\n\n    border-top: 1px solid #27272a;\n\n    background: #18181b;\n}\n\n/* =====================================================\n   COPY BUTTON\n===================================================== */\n\n.devstyle-copy {\n    width: 100%;\n\n    height: 38px;\n\n    border: none;\n\n    border-radius: 8px;\n\n    background: #ffffff;\n\n    color: #18181b;\n\n    cursor: pointer;\n\n    font-size: 12px;\n\n    font-weight: 700;\n}\n\n.devstyle-copy:hover {\n    background: #e4e4e7;\n}\n\n/* =====================================================\n   STATUS\n===================================================== */\n\n.devstyle-status {\n    margin-top: 6px;\n\n    color: #71717a;\n\n    text-align: center;\n\n    font-size: 9px;\n}\n\n/* =====================================================\n   COMPACT / MINIMIZED MODE\n===================================================== */\n\n#devstyle-panel.devstyle-compact {\n    width: 280px;\n\n    height: 420px;\n\n    min-width: 260px;\n\n    min-height: 220px;\n}\n\n/*\n   In compact mode:\n   Categories are still available.\n   Nothing becomes permanently open.\n*/\n\n#devstyle-panel.devstyle-compact .devstyle-category-content {\n    display: none;\n}\n\n#devstyle-panel.devstyle-compact .devstyle-category.is-open .devstyle-category-content {\n    display: block;\n}\n\n/* =====================================================\n   COMPACT HEADER\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-header {\n    min-height: 48px;\n\n    padding: 7px 9px;\n}\n\n#devstyle-panel.devstyle-compact .devstyle-brand {\n    font-size: 16px;\n}\n\n#devstyle-panel.devstyle-compact .devstyle-selected-element {\n    max-width: 130px;\n\n    font-size: 9px;\n}\n\n#devstyle-panel.devstyle-compact .devstyle-header-button {\n    width: 28px;\n\n    height: 28px;\n\n    font-size: 14px;\n}\n\n/* =====================================================\n   COMPACT SEARCH\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-search-wrap {\n    width: calc(100% - 14px);\n\n    height: 36px;\n\n    margin: 6px auto;\n}\n\n#devstyle-panel.devstyle-compact .devstyle-search-wrap input {\n    font-size: 10px;\n}\n\n/* =====================================================\n   COMPACT CONTENT\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-content {\n    padding: 0 7px 7px;\n}\n\n/* =====================================================\n   COMPACT CATEGORY\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-category-header {\n    height: 37px;\n\n    padding: 0 8px;\n\n    font-size: 10px;\n}\n\n/* =====================================================\n   COMPACT CATEGORY CONTENT\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-category-content {\n    padding: 8px;\n}\n\n/* =====================================================\n   COMPACT FOOTER\n===================================================== */\n\n#devstyle-panel.devstyle-compact .devstyle-footer {\n    padding: 7px 8px 8px;\n}\n\n/* =====================================================\n   REMOVE NUMBER SPINNERS\n===================================================== */\n\n#devstyle-panel input[type=\"number\"]::-webkit-inner-spin-button,\n#devstyle-panel input[type=\"number\"]::-webkit-outer-spin-button {\n    margin: 0;\n\n    appearance: none;\n\n    -webkit-appearance: none;\n}\n\n/* =====================================================\n   PANEL RESPONSIVE CONTAINER QUERIES\n\n   LARGE PANEL\n   340px+\n===================================================== */\n\n@container (min-width: 340px) {\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-header {\n        height: 36px;\n\n        padding: 0 9px;\n\n        font-size: 11px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-icon {\n        width: 18px;\n\n        font-size: 11px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-left {\n        gap: 6px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-arrow {\n        font-size: 10px;\n    }\n}\n\n/* =====================================================\n   MEDIUM PANEL\n   290px - 339px\n\n   Sticky category gets smaller.\n===================================================== */\n\n@container (min-width: 290px) and (max-width: 339px) {\n    #devstyle-panel .devstyle-header {\n        min-height: 50px;\n\n        padding: 8px 9px;\n    }\n\n    #devstyle-panel .devstyle-brand {\n        font-size: 17px;\n    }\n\n    #devstyle-panel .devstyle-selected-element {\n        max-width: 150px;\n\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-header-button {\n        width: 29px;\n\n        height: 29px;\n\n        font-size: 15px;\n    }\n\n    #devstyle-panel .devstyle-search-wrap {\n        width: calc(100% - 14px);\n\n        height: 36px;\n\n        margin: 6px auto;\n    }\n\n    #devstyle-panel .devstyle-search-wrap input {\n        font-size: 10px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-header {\n        height: 32px;\n\n        padding: 0 8px;\n\n        border-radius: 6px;\n\n        font-size: 10px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-icon {\n        width: 17px;\n\n        font-size: 10px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-left {\n        gap: 5px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-arrow {\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-category-content {\n        padding: 8px;\n    }\n\n    #devstyle-panel .devstyle-field {\n        margin-bottom: 8px;\n    }\n\n    #devstyle-panel .devstyle-field label {\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-field input[type=\"text\"],\n    #devstyle-panel .devstyle-field input[type=\"number\"],\n    #devstyle-panel .devstyle-field select {\n        height: 33px;\n\n        font-size: 10px;\n    }\n\n    #devstyle-panel .devstyle-unit {\n        width: 34px;\n\n        min-width: 34px;\n\n        height: 33px;\n\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-field input[type=\"color\"] {\n        width: 40px;\n\n        height: 33px;\n    }\n}\n\n/* =====================================================\n   SMALL PANEL\n   Below 290px\n\n   Sticky behavior is DISABLED.\n   This gives the user more useful space.\n===================================================== */\n\n@container (max-width: 289px) {\n    #devstyle-panel .devstyle-header {\n        min-height: 44px;\n\n        padding: 6px 7px;\n    }\n\n    #devstyle-panel .devstyle-brand {\n        font-size: 15px;\n    }\n\n    #devstyle-panel .devstyle-selected-element {\n        max-width: 95px;\n\n        font-size: 8px;\n    }\n\n    #devstyle-panel .devstyle-header-button {\n        width: 26px;\n\n        height: 26px;\n\n        font-size: 13px;\n    }\n\n    /* -------------------------\n       Search\n    ------------------------- */\n\n    #devstyle-panel .devstyle-search-wrap {\n        width: calc(100% - 10px);\n\n        height: 32px;\n\n        margin: 5px auto;\n\n        padding: 0 7px;\n    }\n\n    #devstyle-panel .devstyle-search-icon {\n        font-size: 12px;\n    }\n\n    #devstyle-panel .devstyle-search-wrap input {\n        font-size: 9px;\n    }\n\n    /* -------------------------\n       Disable sticky category\n    ------------------------- */\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-header {\n        position: relative;\n\n        top: auto;\n\n        z-index: 1;\n\n        height: 32px;\n\n        padding: 0 7px;\n\n        border-radius: 6px;\n\n        box-shadow: none;\n\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-icon {\n        width: 16px;\n\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-category-left {\n        gap: 4px;\n    }\n\n    #devstyle-panel .devstyle-category.is-open .devstyle-arrow {\n        font-size: 8px;\n    }\n\n    /* -------------------------\n       Category content\n    ------------------------- */\n\n    #devstyle-panel .devstyle-category-content {\n        padding: 6px;\n    }\n\n    /* -------------------------\n       Fields\n    ------------------------- */\n\n    #devstyle-panel .devstyle-field {\n        margin-bottom: 6px;\n    }\n\n    #devstyle-panel .devstyle-field label {\n        margin-bottom: 2px;\n\n        font-size: 8px;\n    }\n\n    #devstyle-panel .devstyle-field input[type=\"text\"],\n    #devstyle-panel .devstyle-field input[type=\"number\"],\n    #devstyle-panel .devstyle-field select {\n        height: 29px;\n\n        padding: 0 7px;\n\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-field input[type=\"color\"] {\n        width: 36px;\n\n        height: 29px;\n    }\n\n    #devstyle-panel .devstyle-unit {\n        width: 30px;\n\n        min-width: 30px;\n\n        height: 29px;\n\n        font-size: 8px;\n    }\n\n    /* -------------------------\n       Footer\n    ------------------------- */\n\n    #devstyle-panel .devstyle-footer {\n        padding: 6px 7px 7px;\n    }\n\n    #devstyle-panel .devstyle-copy {\n        height: 34px;\n\n        font-size: 10px;\n    }\n\n    #devstyle-panel .devstyle-status {\n        font-size: 8px;\n    }\n}\n/* =====================================================\n   VISUAL BOX MODEL\n===================================================== */\n\n.devstyle-box-model {\n    width: 100%;\n\n    padding: 10px 4px;\n}\n\n/* =====================================================\n   BOX LAYERS\n===================================================== */\n\n.devstyle-box-layer {\n    position: relative;\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   MARGIN\n===================================================== */\n\n.devstyle-margin-layer {\n    min-height: 260px;\n\n    padding: 42px;\n\n    border: 2px dashed #52525b;\n\n    background: rgba(234, 179, 8, 0.08);\n}\n\n/* =====================================================\n   BORDER\n===================================================== */\n\n.devstyle-border-layer {\n    min-height: 175px;\n\n    padding: 32px;\n\n    border: 2px solid #71717a;\n\n    background: rgba(96, 165, 250, 0.08);\n}\n\n/* =====================================================\n   PADDING\n===================================================== */\n\n.devstyle-padding-layer {\n    min-height: 105px;\n\n    padding: 25px;\n\n    border: 2px solid #52525b;\n\n    background: rgba(74, 222, 128, 0.08);\n}\n\n/* =====================================================\n   CONTENT\n===================================================== */\n\n.devstyle-box-content {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    width: 100%;\n\n    min-height: 45px;\n\n    padding: 6px;\n\n    border-radius: 5px;\n\n    background: rgba(168, 85, 247, 0.18);\n\n    color: #e4e4e7;\n\n    text-align: center;\n\n    font-size: 9px;\n}\n\n/* =====================================================\n   LAYER LABEL\n===================================================== */\n\n.devstyle-layer-label {\n    position: absolute;\n\n    top: 4px;\n\n    left: 7px;\n\n    color: #a1a1aa;\n\n    font-size: 8px;\n\n    font-weight: 700;\n\n    text-transform: uppercase;\n}\n\n/* =====================================================\n   BOX INPUTS\n===================================================== */\n\n.box-input {\n    position: absolute;\n\n    width: 34px;\n\n    height: 25px;\n\n    padding: 0 3px;\n\n    border: 1px solid #52525b;\n\n    border-radius: 4px;\n\n    outline: none;\n\n    background: #18181b;\n\n    color: #ffffff;\n\n    text-align: center;\n\n    font-size: 9px;\n}\n\n/* =====================================================\n   MARGIN POSITIONS\n===================================================== */\n\n.box-margin-top {\n    top: 9px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-margin-right {\n    right: 7px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n.box-margin-bottom {\n    bottom: 9px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-margin-left {\n    left: 7px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n/* =====================================================\n   BORDER POSITIONS\n===================================================== */\n\n.box-border-top {\n    top: 5px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-border-right {\n    right: 4px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n.box-border-bottom {\n    bottom: 5px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-border-left {\n    left: 4px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n/* =====================================================\n   PADDING POSITIONS\n===================================================== */\n\n.box-padding-top {\n    top: 3px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-padding-right {\n    right: 3px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n.box-padding-bottom {\n    bottom: 3px;\n\n    left: 50%;\n\n    transform: translateX(-50%);\n}\n\n.box-padding-left {\n    left: 3px;\n\n    top: 50%;\n\n    transform: translateY(-50%);\n}\n\n/* =====================================================\n   BOX MODEL INFO\n===================================================== */\n\n.devstyle-box-model-info {\n    display: grid;\n\n    grid-template-columns: repeat(3, 1fr);\n\n    gap: 5px;\n\n    margin-top: 9px;\n}\n\n.devstyle-box-model-info > div {\n    padding: 7px;\n\n    border-radius: 6px;\n\n    background: #202023;\n}\n\n.devstyle-box-model-info span {\n    display: block;\n\n    color: #71717a;\n\n    font-size: 8px;\n}\n\n.devstyle-box-model-info strong {\n    display: block;\n\n    margin-top: 3px;\n\n    color: #e4e4e7;\n\n    font-size: 9px;\n}\n\n/* =====================================================\n   FOCUS\n===================================================== */\n\n.box-input:focus {\n    border-color: #3b82f6;\n}\n/* =====================================================\n   MOVE ELEMENT\n===================================================== */\n\n.devstyle-move-section {\n    margin-bottom: 12px;\n\n    padding: 10px;\n\n    border: 1px solid #27272a;\n\n    border-radius: 8px;\n\n    background: #202023;\n}\n\n.devstyle-move-title {\n    color: #ffffff;\n\n    font-size: 11px;\n\n    font-weight: 700;\n}\n\n.devstyle-move-description {\n    margin-top: 3px;\n\n    color: #71717a;\n\n    font-size: 9px;\n\n    line-height: 1.4;\n}\n\n.devstyle-move-button {\n    width: 100%;\n\n    height: 34px;\n\n    margin-top: 9px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 7px;\n\n    background: #27272a;\n\n    color: white;\n\n    cursor: pointer;\n\n    font-size: 10px;\n\n    font-weight: 600;\n}\n\n.devstyle-move-button:hover {\n    background: #3f3f46;\n}\n\n.devstyle-move-button.is-moving {\n    background: #3b82f6;\n\n    border-color: #3b82f6;\n\n    color: white;\n}\n\n.devstyle-move-button:disabled {\n    opacity: 0.45;\n\n    cursor: not-allowed;\n}\n\n.devstyle-move-status {\n    margin-top: 6px;\n\n    color: #71717a;\n\n    text-align: center;\n\n    font-size: 9px;\n}\n\n/* =====================================================\n   MOVE OVERLAY\n===================================================== */\n\n#devstyle-move-overlay {\n    position: fixed;\n\n    z-index: 2147483645;\n\n    box-sizing: border-box;\n\n    border: 2px dashed #3b82f6;\n\n    background: rgba(59, 130, 246, 0.08);\n\n    cursor: move;\n\n    pointer-events: auto;\n}\n/* =====================================================\n   RESIZE OVERLAY\n===================================================== */\n\n#devstyle-resize-overlay {\n    position: fixed;\n\n    z-index: 2147483645;\n\n    box-sizing: border-box;\n\n    border: 1px dashed #3b82f6;\n\n    pointer-events: none;\n}\n\n/* =====================================================\n   RESIZE HANDLES\n===================================================== */\n\n.devstyle-resize-handle {\n    position: absolute;\n\n    width: 10px;\n\n    height: 10px;\n\n    border: 2px solid #ffffff;\n\n    border-radius: 50%;\n\n    background: #3b82f6;\n\n    pointer-events: auto;\n\n    touch-action: none;\n}\n\n/* =====================================================\n   CORNERS\n===================================================== */\n\n.handle-nw {\n    top: -5px;\n\n    left: -5px;\n\n    cursor: nwse-resize;\n}\n\n.handle-ne {\n    top: -5px;\n\n    right: -5px;\n\n    cursor: nesw-resize;\n}\n\n.handle-sw {\n    bottom: -5px;\n\n    left: -5px;\n\n    cursor: nesw-resize;\n}\n\n.handle-se {\n    right: -5px;\n\n    bottom: -5px;\n\n    cursor: nwse-resize;\n}\n\n/* =====================================================\n   RESIZE BUTTON\n===================================================== */\n\n.devstyle-resize-button {\n    width: 100%;\n\n    height: 34px;\n\n    margin-top: 7px;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 7px;\n\n    background: #27272a;\n\n    color: #ffffff;\n\n    cursor: pointer;\n\n    font-size: 10px;\n\n    font-weight: 600;\n}\n\n.devstyle-resize-button:hover {\n    background: #3f3f46;\n}\n\n.devstyle-resize-button.is-resizing {\n    background: #3b82f6;\n\n    border-color: #3b82f6;\n}\n/* =====================================================\n   DEVSTYLE - UNIVERSAL LAYOUT INSPECTOR\n   Visual DOM / Component Structure\n===================================================== */\n\n/* =====================================================\n   LAYOUT TOOLBAR\n===================================================== */\n\n.devstyle-layout-toolbar {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: space-between;\n\n    gap: 8px;\n\n    width: 100%;\n\n    margin-bottom: 8px;\n\n    box-sizing: border-box;\n}\n\n.devstyle-layout-toolbar-info {\n    min-width: 0;\n\n    flex: 1;\n}\n\n.devstyle-layout-title {\n    color: #ffffff;\n\n    font-size: 10px;\n\n    font-weight: 600;\n\n    line-height: 1.2;\n}\n\n.devstyle-layout-subtitle {\n    margin-top: 3px;\n\n    color: #71717a;\n\n    font-size: 8px;\n\n    line-height: 1.2;\n}\n\n/* =====================================================\n   SHOW / HIDE BUTTON\n===================================================== */\n\n.devstyle-layout-show-button {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    flex-shrink: 0;\n\n    width: 58px;\n\n    height: 28px;\n\n    padding: 0;\n\n    border: 1px solid #3f3f46;\n\n    border-radius: 6px;\n\n    outline: none;\n\n    background: #27272a;\n\n    color: #ffffff;\n\n    cursor: pointer;\n\n    font-size: 9px;\n\n    font-weight: 600;\n\n    box-sizing: border-box;\n}\n\n.devstyle-layout-show-button:hover {\n    background: #3f3f46;\n}\n\n.devstyle-layout-show-button.is-active {\n    background: #ffffff;\n\n    border-color: #ffffff;\n\n    color: #18181b;\n}\n\n/* =====================================================\n   LAYOUT TREE CONTAINER\n===================================================== */\n\n.devstyle-layout-tree {\n    width: 100%;\n\n    max-height: 330px;\n\n    overflow-x: auto;\n\n    overflow-y: auto;\n\n    padding: 6px;\n\n    border: 1px solid #27272a;\n\n    border-radius: 8px;\n\n    background: #141416;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   TREE SCROLLBAR\n===================================================== */\n\n.devstyle-layout-tree::-webkit-scrollbar {\n    width: 5px;\n\n    height: 5px;\n}\n\n.devstyle-layout-tree::-webkit-scrollbar-track {\n    background: transparent;\n}\n\n.devstyle-layout-tree::-webkit-scrollbar-thumb {\n    background: #3f3f46;\n\n    border-radius: 10px;\n}\n\n.devstyle-layout-tree::-webkit-scrollbar-thumb:hover {\n    background: #52525b;\n}\n\n/* =====================================================\n   TREE NODE\n===================================================== */\n\n.devstyle-layout-tree-node {\n    position: relative;\n\n    min-width: 0;\n\n    box-sizing: border-box;\n}\n\n/* =====================================================\n   TREE ROW\n===================================================== */\n\n.devstyle-layout-tree-row {\n    position: relative;\n\n    display: flex;\n\n    align-items: center;\n\n    gap: 5px;\n\n    width: 100%;\n\n    min-width: 0;\n\n    min-height: 27px;\n\n    padding: 4px 6px;\n\n    border: 1px solid transparent;\n\n    border-radius: 5px;\n\n    background: transparent;\n\n    cursor: pointer;\n\n    box-sizing: border-box;\n\n    transition:\n        background 0.12s ease,\n        border-color 0.12s ease;\n}\n\n.devstyle-layout-tree-row:hover {\n    background: #202023;\n\n    border-color: #3f3f46;\n}\n\n/* =====================================================\n   ROOT NODE\n===================================================== */\n\n.devstyle-layout-tree-node[data-layout-depth=\"0\"] .devstyle-layout-tree-row {\n    min-height: 31px;\n\n    background: #202023;\n\n    border-color: #3f3f46;\n}\n\n.devstyle-layout-tree-node[data-layout-depth=\"0\"] .devstyle-layout-tree-row:hover {\n    background: #27272a;\n}\n\n/* =====================================================\n   TREE CONNECTOR\n===================================================== */\n\n.devstyle-layout-tree-children {\n    position: relative;\n\n    margin-left: 8px;\n}\n\n.devstyle-layout-tree-children::before {\n    content: \"\";\n\n    position: absolute;\n\n    top: 0;\n\n    bottom: 5px;\n\n    left: 7px;\n\n    width: 1px;\n\n    background: #2f2f33;\n}\n\n/* =====================================================\n   TREE ARROW\n===================================================== */\n\n.devstyle-layout-tree-arrow {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    flex-shrink: 0;\n\n    width: 10px;\n\n    height: 14px;\n\n    color: #71717a;\n\n    font-size: 8px;\n\n    line-height: 1;\n}\n\n/* =====================================================\n   HTML TAG\n===================================================== */\n\n.devstyle-layout-tree-tag {\n    flex-shrink: 0;\n\n    color: #a1a1aa;\n\n    font-family: monospace;\n\n    font-size: 8px;\n\n    font-weight: 600;\n\n    line-height: 1;\n}\n\n/* =====================================================\n   ID / CLASS NAME\n===================================================== */\n\n.devstyle-layout-tree-name {\n    min-width: 0;\n\n    overflow: hidden;\n\n    color: #e4e4e7;\n\n    font-family: monospace;\n\n    font-size: 8px;\n\n    line-height: 1;\n\n    white-space: nowrap;\n\n    text-overflow: ellipsis;\n}\n\n/* =====================================================\n   LAYOUT TYPE\n===================================================== */\n\n.devstyle-layout-tree-type {\n    flex-shrink: 0;\n\n    margin-left: auto;\n\n    padding: 2px 5px;\n\n    border: 1px solid #2f2f33;\n\n    border-radius: 4px;\n\n    background: #1c1c1f;\n\n    color: #71717a;\n\n    font-size: 7px;\n\n    line-height: 1;\n}\n\n/* =====================================================\n   ELEMENT SIZE\n===================================================== */\n\n.devstyle-layout-tree-size {\n    flex-shrink: 0;\n\n    min-width: 48px;\n\n    color: #52525b;\n\n    font-family: monospace;\n\n    font-size: 7px;\n\n    line-height: 1;\n\n    text-align: right;\n}\n\n/* =====================================================\n   FLEX ELEMENT\n===================================================== */\n\n.devstyle-layout-tree-node[data-layout-depth] .devstyle-layout-tree-type {\n    white-space: nowrap;\n}\n\n/* =====================================================\n   DEEP ELEMENTS\n   Make smaller / quieter as hierarchy increases\n===================================================== */\n\n.devstyle-layout-tree-node[data-layout-depth=\"3\"] .devstyle-layout-tree-row,\n.devstyle-layout-tree-node[data-layout-depth=\"4\"] .devstyle-layout-tree-row,\n.devstyle-layout-tree-node[data-layout-depth=\"5\"] .devstyle-layout-tree-row,\n.devstyle-layout-tree-node[data-layout-depth=\"6\"] .devstyle-layout-tree-row {\n    min-height: 23px;\n\n    padding-top: 3px;\n\n    padding-bottom: 3px;\n}\n\n.devstyle-layout-tree-node[data-layout-depth=\"4\"] .devstyle-layout-tree-type,\n.devstyle-layout-tree-node[data-layout-depth=\"5\"] .devstyle-layout-tree-type,\n.devstyle-layout-tree-node[data-layout-depth=\"6\"] .devstyle-layout-tree-type {\n    display: none;\n}\n\n.devstyle-layout-tree-node[data-layout-depth=\"4\"] .devstyle-layout-tree-size,\n.devstyle-layout-tree-node[data-layout-depth=\"5\"] .devstyle-layout-tree-size,\n.devstyle-layout-tree-node[data-layout-depth=\"6\"] .devstyle-layout-tree-size {\n    display: none;\n}\n\n.devstyle-layout-tree-node[data-layout-depth=\"4\"] .devstyle-layout-tree-tag,\n.devstyle-layout-tree-node[data-layout-depth=\"5\"] .devstyle-layout-tree-tag,\n.devstyle-layout-tree-node[data-layout-depth=\"6\"] .devstyle-layout-tree-tag {\n    color: #71717a;\n}\n\n/* =====================================================\n   FLEX CHILDREN\n===================================================== */\n\n.devstyle-layout-children-flex {\n    display: block;\n}\n\n/* =====================================================\n   GRID CHILDREN\n===================================================== */\n\n.devstyle-layout-children-grid {\n    display: block;\n}\n\n/* =====================================================\n   NORMAL / BLOCK CHILDREN\n===================================================== */\n\n.devstyle-layout-children-normal {\n    display: block;\n}\n\n/* =====================================================\n   FOOTER\n===================================================== */\n\n.devstyle-layout-footer {\n    display: flex;\n\n    align-items: center;\n\n    justify-content: space-between;\n\n    gap: 8px;\n\n    width: 100%;\n\n    margin-top: 6px;\n\n    padding: 0 2px;\n\n    color: #52525b;\n\n    font-size: 7px;\n\n    line-height: 1.3;\n\n    box-sizing: border-box;\n}\n\n.devstyle-layout-footer span {\n    min-width: 0;\n}\n\n/* =====================================================\n   LAYOUT PAGE OVERLAY\n   Actual webpage visualization\n===================================================== */\n\n#devstyle-layout-overlay {\n    position: fixed;\n\n    top: 0;\n\n    left: 0;\n\n    width: 100vw;\n\n    height: 100vh;\n\n    z-index: 2147483644;\n\n    pointer-events: none;\n\n    overflow: hidden;\n}\n\n/* =====================================================\n   LAYOUT OVERLAY ELEMENT\n===================================================== */\n\n.devstyle-layout-overlay-element {\n    position: fixed;\n\n    box-sizing: border-box;\n\n    pointer-events: none;\n\n    border: 1px solid rgba(59, 130, 246, 0.55);\n\n    background: rgba(59, 130, 246, 0.025);\n}\n\n/* =====================================================\n   ROOT OVERLAY\n===================================================== */\n\n.devstyle-layout-overlay-element[data-depth=\"0\"] {\n    border-width: 3px;\n\n    border-color: rgba(59, 130, 246, 0.9);\n\n    background: rgba(59, 130, 246, 0.035);\n}\n\n/* =====================================================\n   SECOND LEVEL\n===================================================== */\n\n.devstyle-layout-overlay-element[data-depth=\"1\"] {\n    border-width: 2px;\n\n    border-color: rgba(59, 130, 246, 0.72);\n}\n\n/* =====================================================\n   THIRD LEVEL\n===================================================== */\n\n.devstyle-layout-overlay-element[data-depth=\"2\"] {\n    border-width: 1px;\n\n    border-color: rgba(59, 130, 246, 0.55);\n}\n\n/* =====================================================\n   DEEP ELEMENTS\n===================================================== */\n\n.devstyle-layout-overlay-element[data-depth=\"3\"],\n.devstyle-layout-overlay-element[data-depth=\"4\"],\n.devstyle-layout-overlay-element[data-depth=\"5\"],\n.devstyle-layout-overlay-element[data-depth=\"6\"] {\n    border-width: 1px;\n\n    border-color: rgba(59, 130, 246, 0.3);\n\n    background: transparent;\n}\n\n/* =====================================================\n   LAYOUT OVERLAY LABEL\n===================================================== */\n\n.devstyle-layout-overlay-label {\n    position: absolute;\n\n    top: -1px;\n\n    left: -1px;\n\n    display: flex;\n\n    align-items: center;\n\n    gap: 4px;\n\n    max-width: 100%;\n\n    height: 18px;\n\n    padding: 0 5px;\n\n    overflow: hidden;\n\n    border-radius: 3px 3px 3px 0;\n\n    background: rgba(24, 24, 27, 0.92);\n\n    color: #ffffff;\n\n    font-family: monospace;\n\n    font-size: 8px;\n\n    line-height: 18px;\n\n    white-space: nowrap;\n\n    text-overflow: ellipsis;\n}\n\n/* =====================================================\n   HIDE LABELS FOR DEEP ELEMENTS\n===================================================== */\n\n.devstyle-layout-overlay-element[data-depth=\"3\"] .devstyle-layout-overlay-label,\n.devstyle-layout-overlay-element[data-depth=\"4\"] .devstyle-layout-overlay-label,\n.devstyle-layout-overlay-element[data-depth=\"5\"] .devstyle-layout-overlay-label,\n.devstyle-layout-overlay-element[data-depth=\"6\"] .devstyle-layout-overlay-label {\n    display: none;\n}\n\n/* =====================================================\n   DIMENSION LABEL\n===================================================== */\n\n.devstyle-layout-overlay-size {\n    color: #a1a1aa;\n\n    font-size: 7px;\n}\n\n/* =====================================================\n   HOVERED LAYOUT ELEMENT\n===================================================== */\n\n.devstyle-layout-overlay-element.is-layout-hovered {\n    border: 2px solid #ffffff;\n\n    background: rgba(255, 255, 255, 0.04);\n}\n\n/* =====================================================\n   SMALL ELEMENTS\n===================================================== */\n\n.devstyle-layout-overlay-element.is-layout-small {\n    background: transparent;\n}\n\n.devstyle-layout-overlay-element.is-layout-small .devstyle-layout-overlay-label {\n    display: none;\n}\n\n/* =====================================================\n   LAYOUT HIGHLIGHT\n===================================================== */\n\n#devstyle-layout-highlight {\n    position: fixed;\n\n    z-index: 2147483646;\n\n    pointer-events: none;\n\n    box-sizing: border-box;\n\n    border: 2px solid #ffffff;\n\n    background: rgba(255, 255, 255, 0.06);\n}\n\n/* =====================================================\n   RESPONSIVE LAYOUT INSPECTOR\n===================================================== */\n\n@container (max-width: 339px) {\n    #devstyle-panel .devstyle-layout-tree {\n        max-height: 280px;\n\n        padding: 4px;\n    }\n\n    #devstyle-panel .devstyle-layout-tree-row {\n        min-height: 24px;\n\n        padding: 3px 5px;\n\n        gap: 4px;\n    }\n\n    #devstyle-panel .devstyle-layout-tree-tag,\n    #devstyle-panel .devstyle-layout-tree-name {\n        font-size: 7px;\n    }\n\n    #devstyle-panel .devstyle-layout-tree-type {\n        font-size: 6px;\n    }\n\n    #devstyle-panel .devstyle-layout-tree-size {\n        min-width: 40px;\n\n        font-size: 6px;\n    }\n\n    #devstyle-panel .devstyle-layout-title {\n        font-size: 9px;\n    }\n\n    #devstyle-panel .devstyle-layout-subtitle {\n        font-size: 7px;\n    }\n\n    #devstyle-panel .devstyle-layout-show-button {\n        width: 50px;\n\n        height: 25px;\n\n        font-size: 8px;\n    }\n\n    #devstyle-panel .devstyle-layout-footer {\n        font-size: 6px;\n    }\n}\n\n/* =====================================================\n   VERY SMALL PANEL\n===================================================== */\n\n@container (max-width: 289px) {\n    #devstyle-panel .devstyle-layout-tree {\n        max-height: 240px;\n    }\n\n    #devstyle-panel .devstyle-layout-tree-type,\n    #devstyle-panel .devstyle-layout-tree-size {\n        display: none;\n    }\n\n    #devstyle-panel .devstyle-layout-show-button {\n        width: 46px;\n\n        height: 23px;\n    }\n}\n\n/* =====================================================\n   HISTORY BAR (undo / redo / reset)\n===================================================== */\n\n.devstyle-history-bar {\n    display: flex;\n    align-items: center;\n    gap: 6px;\n    margin-bottom: 8px;\n}\n\n.devstyle-icon-button,\n.devstyle-text-button,\n.devstyle-copy-secondary {\n    height: 28px;\n    border: 1px solid #3f3f46;\n    border-radius: 7px;\n    background: #27272a;\n    color: #e4e4e7;\n    cursor: pointer;\n    font: inherit;\n    font-size: 11px;\n    line-height: 1;\n}\n\n.devstyle-icon-button {\n    width: 30px;\n    flex-shrink: 0;\n    font-size: 15px;\n}\n\n.devstyle-text-button {\n    flex-shrink: 0;\n    padding: 0 9px;\n}\n\n.devstyle-icon-button:hover:not(:disabled),\n.devstyle-text-button:hover:not(:disabled),\n.devstyle-copy-secondary:hover:not(:disabled) {\n    background: #3f3f46;\n}\n\n.devstyle-icon-button:disabled,\n.devstyle-text-button:disabled,\n.devstyle-copy-secondary:disabled {\n    opacity: 0.4;\n    cursor: default;\n}\n\n.devstyle-change-count {\n    flex: 1;\n    min-width: 0;\n    overflow: hidden;\n    color: #a1a1aa;\n    font-size: 10px;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n/* =====================================================\n   COPY ROW\n===================================================== */\n\n.devstyle-copy-row {\n    display: flex;\n    gap: 6px;\n}\n\n.devstyle-copy-row .devstyle-copy {\n    flex: 1;\n}\n\n.devstyle-copy-secondary {\n    height: 38px;\n    padding: 0 12px;\n    font-weight: 600;\n}\n\n/* =====================================================\n   CHANGES SECTION\n===================================================== */\n\n.devstyle-changes-badge:not(:empty) {\n    min-width: 16px;\n    padding: 1px 5px;\n    border-radius: 999px;\n    background: #3b82f6;\n    color: #ffffff;\n    font-size: 9px;\n    font-weight: 700;\n    text-align: center;\n}\n\n.devstyle-changes-list {\n    display: flex;\n    flex-direction: column;\n    gap: 4px;\n}\n\n.devstyle-change-row {\n    display: grid;\n    grid-template-columns: auto 1fr auto;\n    align-items: center;\n    gap: 8px;\n    padding: 6px 8px;\n    border-radius: 7px;\n    background: #27272a;\n    font-size: 11px;\n}\n\n.devstyle-change-prop {\n    color: #93c5fd;\n    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;\n    font-size: 10px;\n}\n\n.devstyle-change-values {\n    min-width: 0;\n    overflow: hidden;\n    color: #71717a;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n.devstyle-change-old {\n    text-decoration: line-through;\n}\n\n.devstyle-change-new {\n    color: #e4e4e7;\n}\n\n.devstyle-change-reset {\n    width: 24px;\n    height: 24px;\n    border: none;\n    border-radius: 6px;\n    background: transparent;\n    color: #a1a1aa;\n    cursor: pointer;\n    font-size: 13px;\n}\n\n.devstyle-change-reset:hover {\n    background: #3f3f46;\n    color: #ffffff;\n}\n\n.devstyle-changes-empty {\n    padding: 8px;\n    color: #71717a;\n    font-size: 11px;\n}\n\n.devstyle-changes-subtitle {\n    margin-top: 8px;\n    padding: 0 2px;\n    color: #71717a;\n    font-size: 9px;\n    font-weight: 600;\n    letter-spacing: 0.06em;\n    text-transform: uppercase;\n}\n\n.devstyle-changed-element {\n    display: flex;\n    justify-content: space-between;\n    gap: 8px;\n    padding: 6px 8px;\n    border: 1px solid #27272a;\n    border-radius: 7px;\n    background: transparent;\n    color: #d4d4d8;\n    cursor: pointer;\n    font: inherit;\n    font-size: 11px;\n    text-align: left;\n}\n\n.devstyle-changed-element:hover {\n    border-color: #3f3f46;\n    background: #27272a;\n}\n\n.devstyle-reset-all {\n    margin-top: 8px;\n    height: 30px;\n    border: 1px solid #7f1d1d;\n    border-radius: 7px;\n    background: transparent;\n    color: #fca5a5;\n    cursor: pointer;\n    font: inherit;\n    font-size: 11px;\n}\n\n.devstyle-reset-all:hover {\n    background: #450a0a;\n}\n\n/* =====================================================\n   LAYOUT TREE INDENT\n   (set here instead of inline style=\"\" so a strict\n   Content-Security-Policy can't block it)\n===================================================== */\n\n.devstyle-layout-tree-node[data-layout-depth=\"1\"] {\n    margin-left: 8px;\n}\n.devstyle-layout-tree-node[data-layout-depth=\"2\"] {\n    margin-left: 16px;\n}\n.devstyle-layout-tree-node[data-layout-depth=\"3\"] {\n    margin-left: 24px;\n}\n.devstyle-layout-tree-node[data-layout-depth=\"4\"] {\n    margin-left: 32px;\n}\n.devstyle-layout-tree-node[data-layout-depth=\"5\"] {\n    margin-left: 40px;\n}\n.devstyle-layout-tree-node[data-layout-depth=\"6\"] {\n    margin-left: 48px;\n}\n\n/* =====================================================\n   EXPORT FORMAT SWITCH\n===================================================== */\n\n.devstyle-export-formats {\n    display: flex;\n    gap: 2px;\n    margin-bottom: 6px;\n    padding: 2px;\n    border-radius: 8px;\n    background: #27272a;\n}\n\n.devstyle-export-formats button {\n    flex: 1;\n    height: 24px;\n    border: none;\n    border-radius: 6px;\n    background: transparent;\n    color: #a1a1aa;\n    cursor: pointer;\n    font: inherit;\n    font-size: 11px;\n    font-weight: 600;\n}\n\n.devstyle-export-formats button:hover {\n    color: #ffffff;\n}\n\n.devstyle-export-formats button.is-active {\n    background: #3f3f46;\n    color: #ffffff;\n}\n\n/* =====================================================\n   COLOR FIELD: EYEDROPPER, SWATCHES, INVALID\n===================================================== */\n\n.devstyle-eyedropper {\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    width: 36px;\n    height: 36px;\n    flex-shrink: 0;\n    border: 1px solid #3f3f46;\n    border-radius: 7px;\n    background: #27272a;\n    color: #d4d4d8;\n    cursor: pointer;\n}\n\n.devstyle-eyedropper:hover {\n    background: #3f3f46;\n    color: #ffffff;\n}\n\n.devstyle-field input[type=\"text\"].is-invalid {\n    border-color: #dc2626;\n}\n\n.devstyle-swatches {\n    display: flex;\n    flex-wrap: wrap;\n    gap: 5px;\n    margin-top: 7px;\n}\n\n.devstyle-swatches:empty {\n    display: none;\n}\n\n.devstyle-swatch {\n    width: 18px;\n    height: 18px;\n    padding: 0;\n    border: 1px solid rgba(255, 255, 255, 0.18);\n    border-radius: 50%;\n    background: var(--swatch);\n    cursor: pointer;\n}\n\n.devstyle-swatch:hover {\n    transform: scale(1.15);\n    border-color: #ffffff;\n}\n\n/* =====================================================\n   CONTRAST CHECKER\n===================================================== */\n\n.devstyle-contrast {\n    margin: -2px 0 12px;\n    padding: 8px 10px;\n    border: 1px solid #27272a;\n    border-radius: 8px;\n    background: #1f1f23;\n    font-size: 11px;\n}\n\n.devstyle-contrast:empty {\n    display: none;\n}\n\n.devstyle-contrast-row {\n    display: flex;\n    align-items: center;\n    gap: 6px;\n}\n\n.devstyle-contrast-label {\n    color: #a1a1aa;\n}\n\n.devstyle-contrast-ratio {\n    flex: 1;\n    color: #ffffff;\n    font-weight: 700;\n    font-variant-numeric: tabular-nums;\n}\n\n.devstyle-contrast-badge {\n    padding: 2px 6px;\n    border-radius: 999px;\n    font-size: 10px;\n    font-weight: 700;\n}\n\n.devstyle-contrast-badge.is-pass {\n    background: #14532d;\n    color: #86efac;\n}\n\n.devstyle-contrast-badge.is-fail {\n    background: #450a0a;\n    color: #fca5a5;\n}\n\n.devstyle-contrast-note {\n    display: flex;\n    align-items: center;\n    gap: 5px;\n    margin-top: 5px;\n    color: #71717a;\n    font-size: 10px;\n}\n\n.devstyle-contrast-chip {\n    display: inline-block;\n    width: 10px;\n    height: 10px;\n    flex-shrink: 0;\n    border: 1px solid rgba(255, 255, 255, 0.2);\n    border-radius: 3px;\n    background: var(--swatch);\n}\n\n.devstyle-contrast-fix {\n    display: flex;\n    align-items: center;\n    gap: 6px;\n    width: 100%;\n    margin-top: 7px;\n    padding: 6px 8px;\n    border: 1px solid #3f3f46;\n    border-radius: 7px;\n    background: #27272a;\n    color: #e4e4e7;\n    cursor: pointer;\n    font: inherit;\n    font-size: 11px;\n}\n\n.devstyle-contrast-fix:hover {\n    background: #3f3f46;\n}\n\n/* =====================================================\n   SAVED CHANGES BANNER + TOAST\n===================================================== */\n\n#devstyle-saved-banner,\n#devstyle-toast {\n    position: fixed;\n    top: 16px;\n    left: 50%;\n    z-index: 2147483647;\n    transform: translateX(-50%);\n    box-sizing: border-box;\n    max-width: calc(100vw - 32px);\n    border: 1px solid #3f3f46;\n    border-radius: 12px;\n    background: #18181b;\n    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);\n    color: #ffffff;\n    font-family: Arial, sans-serif;\n}\n\n#devstyle-saved-banner {\n    display: flex;\n    align-items: center;\n    gap: 16px;\n    padding: 12px 12px 12px 16px;\n}\n\n.devstyle-saved-text {\n    display: flex;\n    flex-direction: column;\n    gap: 2px;\n    font-size: 13px;\n}\n\n.devstyle-saved-text span {\n    color: #a1a1aa;\n    font-size: 11px;\n}\n\n.devstyle-saved-actions {\n    display: flex;\n    gap: 6px;\n}\n\n.devstyle-saved-actions button {\n    height: 30px;\n    padding: 0 12px;\n    border: 1px solid #3f3f46;\n    border-radius: 7px;\n    background: #27272a;\n    color: #e4e4e7;\n    cursor: pointer;\n    font: inherit;\n    font-size: 12px;\n    font-weight: 600;\n}\n\n.devstyle-saved-actions button.is-primary {\n    border-color: #ffffff;\n    background: #ffffff;\n    color: #18181b;\n}\n\n.devstyle-saved-actions button.is-danger {\n    border-color: #7f1d1d;\n    background: transparent;\n    color: #fca5a5;\n}\n\n#devstyle-toast {\n    padding: 10px 16px;\n    font-size: 12px;\n}\n\n.devstyle-changes-saved {\n    margin-top: 6px;\n    padding: 0 2px;\n    color: #71717a;\n    font-size: 10px;\n}\n\n/* =====================================================\n   FONT PICKER\n===================================================== */\n\n.devstyle-font-picker {\n    position: relative;\n}\n\n.devstyle-font-picker input {\n    width: 100%;\n}\n\n.devstyle-font-list {\n    position: absolute;\n    top: calc(100% + 4px);\n    left: 0;\n    right: 0;\n    z-index: 10;\n    max-height: 260px;\n    overflow-y: auto;\n    padding: 4px;\n    border: 1px solid #3f3f46;\n    border-radius: 8px;\n    background: #18181b;\n    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);\n    scrollbar-color: #3f3f46 transparent;\n    scrollbar-width: thin;\n}\n\n.devstyle-font-list[hidden] {\n    display: none;\n}\n\n.devstyle-font-group {\n    padding: 8px 8px 4px;\n    color: #71717a;\n    font-size: 9px;\n    font-weight: 700;\n    letter-spacing: 0.06em;\n    text-transform: uppercase;\n}\n\n.devstyle-font-option {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 8px;\n    padding: 7px 8px;\n    border-radius: 6px;\n    color: #e4e4e7;\n    cursor: pointer;\n}\n\n.devstyle-font-option:hover,\n.devstyle-font-option.is-active {\n    background: #27272a;\n}\n\n.devstyle-font-name {\n    overflow: hidden;\n    font-size: 15px;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n.devstyle-font-tag {\n    flex-shrink: 0;\n    padding: 1px 6px;\n    border-radius: 999px;\n    background: #27272a;\n    color: #a1a1aa;\n    font-size: 9px;\n}\n\n.devstyle-font-empty {\n    padding: 10px 8px;\n    color: #71717a;\n    font-size: 11px;\n}\n\n.devstyle-font-actions {\n    display: flex;\n    align-items: center;\n    gap: 6px;\n    margin-top: 7px;\n    color: #71717a;\n    font-size: 10px;\n}\n\n.devstyle-font-actions:empty {\n    display: none;\n}\n\n.devstyle-font-actions span {\n    flex: 1;\n}\n\n.devstyle-font-actions button {\n    height: 24px;\n    padding: 0 8px;\n    border: 1px solid #3f3f46;\n    border-radius: 6px;\n    background: #27272a;\n    color: #e4e4e7;\n    cursor: pointer;\n    font: inherit;\n    font-size: 10px;\n}\n\n.devstyle-font-actions button:hover {\n    background: #3f3f46;\n}\n\n.devstyle-font-warning {\n    margin-top: 7px;\n    padding: 6px 8px;\n    border-radius: 6px;\n    background: #422006;\n    color: #fcd34d;\n    font-size: 10px;\n    line-height: 1.4;\n}\n\n.devstyle-font-warning[hidden] {\n    display: none;\n}\n\n.devstyle-font-more {\n    padding: 8px;\n    color: #71717a;\n    font-size: 10px;\n    text-align: center;\n}\n";
 
 // ---- state.js ----
 let inspecting = false;
@@ -225,6 +225,7 @@ function applyStyle(element, styles, mergeKey = null) {
 
     if (changes.length) {
         recordHistory(changes, mergeKey);
+        scheduleSave();
     }
 
     updateChangeUI();
@@ -266,11 +267,16 @@ function recordHistory(changes, mergeKey) {
     redoStack.length = 0;
 }
 
-// Writes several values as one undoable step (used by resets).
-function applyInlineValues(list) {
+// Writes several values as one undoable step (used by resets
+// and by re-applying saved changes, which also needs originals).
+function applyInlineValues(list, { rememberOriginals = false } = {}) {
     const changes = [];
 
     for (const { element, prop, value } of list) {
+        if (rememberOriginals) {
+            rememberOriginal(element, prop);
+        }
+
         const before = readInline(element, prop);
 
         if (before.value === value.value && before.priority === value.priority) {
@@ -284,6 +290,7 @@ function applyInlineValues(list) {
 
     if (changes.length) {
         recordHistory(changes, null);
+        scheduleSave();
     }
 
     return changes.length;
@@ -307,6 +314,8 @@ function undoChange() {
 
     redoStack.push(entry);
 
+    scheduleSave();
+
     afterHistoryJump(entry, "Undone");
 }
 
@@ -326,6 +335,8 @@ function redoChange() {
     entry.mergeKey = null;
 
     undoStack.push(entry);
+
+    scheduleSave();
 
     afterHistoryJump(entry, "Redone");
 }
@@ -511,6 +522,8 @@ function renderChangesList(element) {
     }
 
     if (changed.length || otherElements.length) {
+        html += `<div class="devstyle-changes-saved">Saved on this computer for this page. Reset all to forget them.</div>`;
+
         html += `
             <button type="button" class="devstyle-reset-all" id="devstyle-reset-all">
                 Reset all changes on this page
@@ -555,6 +568,8 @@ function updateChangeUI() {
     if (redoButton) redoButton.disabled = redoStack.length === 0;
     if (resetButton) resetButton.disabled = changedCount === 0;
     if (copyAllButton) copyAllButton.disabled = totalElements === 0;
+
+    updateContrast();
 
     const list = uiById("devstyle-changes-list");
 
@@ -644,6 +659,1741 @@ function refreshEditor() {
         newSearch.value = searchValue;
         newSearch.dispatchEvent(new Event("input"));
     }
+}
+
+// ---- tailwind.js ----
+// =====================================================
+// TAILWIND EXPORT
+//
+// Turns changed CSS declarations into Tailwind classes.
+// A value that matches the default theme exactly gets the
+// named class (p-4, text-red-500, rounded-lg); anything else
+// becomes an arbitrary value (w-[237px], text-[#1a2b3c]),
+// so the output always reproduces the exact same style.
+// Colour names follow the Tailwind v3 default palette.
+// =====================================================
+
+const TW_SHADES = ["50", "100", "200", "300", "400", "500", "600", "700", "800", "900", "950"];
+
+const TW_PALETTE_SOURCE = {
+    slate: "f8fafc f1f5f9 e2e8f0 cbd5e1 94a3b8 64748b 475569 334155 1e293b 0f172a 020617",
+    gray: "f9fafb f3f4f6 e5e7eb d1d5db 9ca3af 6b7280 4b5563 374151 1f2937 111827 030712",
+    zinc: "fafafa f4f4f5 e4e4e7 d4d4d8 a1a1aa 71717a 52525b 3f3f46 27272a 18181b 09090b",
+    neutral: "fafafa f5f5f5 e5e5e5 d4d4d4 a3a3a3 737373 525252 404040 262626 171717 0a0a0a",
+    stone: "fafaf9 f5f5f4 e7e5e4 d6d3d1 a8a29e 78716c 57534e 44403c 292524 1c1917 0c0a09",
+    red: "fef2f2 fee2e2 fecaca fca5a5 f87171 ef4444 dc2626 b91c1c 991b1b 7f1d1d 450a0a",
+    orange: "fff7ed ffedd5 fed7aa fdba74 fb923c f97316 ea580c c2410c 9a3412 7c2d12 431407",
+    amber: "fffbeb fef3c7 fde68a fcd34d fbbf24 f59e0b d97706 b45309 92400e 78350f 451a03",
+    yellow: "fefce8 fef9c3 fef08a fde047 facc15 eab308 ca8a04 a16207 854d0e 713f12 422006",
+    lime: "f7fee7 ecfccb d9f99d bef264 a3e635 84cc16 65a30d 4d7c0f 3f6212 365314 1a2e05",
+    green: "f0fdf4 dcfce7 bbf7d0 86efac 4ade80 22c55e 16a34a 15803d 166534 14532d 052e16",
+    emerald: "ecfdf5 d1fae5 a7f3d0 6ee7b7 34d399 10b981 059669 047857 065f46 064e3b 022c22",
+    teal: "f0fdfa ccfbf1 99f6e4 5eead4 2dd4bf 14b8a6 0d9488 0f766e 115e59 134e4a 042f2e",
+    cyan: "ecfeff cffafe a5f3fc 67e8f9 22d3ee 06b6d4 0891b2 0e7490 155e75 164e63 083344",
+    sky: "f0f9ff e0f2fe bae6fd 7dd3fc 38bdf8 0ea5e9 0284c7 0369a1 075985 0c4a6e 082f49",
+    blue: "eff6ff dbeafe bfdbfe 93c5fd 60a5fa 3b82f6 2563eb 1d4ed8 1e40af 1e3a8a 172554",
+    indigo: "eef2ff e0e7ff c7d2fe a5b4fc 818cf8 6366f1 4f46e5 4338ca 3730a3 312e81 1e1b4b",
+    violet: "f5f3ff ede9fe ddd6fe c4b5fd a78bfa 8b5cf6 7c3aed 6d28d9 5b21b6 4c1d95 2e1065",
+    purple: "faf5ff f3e8ff e9d5ff d8b4fe c084fc a855f7 9333ea 7e22ce 6b21a8 581c87 3b0764",
+    fuchsia: "fdf4ff fae8ff f5d0fe f0abfc e879f9 d946ef c026d3 a21caf 86198b 701a75 4a044e",
+    pink: "fdf2f8 fce7f3 fbcfe8 f9a8d4 f472b6 ec4899 db2777 be185d 9d174d 831843 500724",
+    rose: "fff1f2 ffe4e6 fecdd3 fda4af fb7185 f43f5e e11d48 be123c 9f1239 881337 4c0519",
+};
+
+// "#ef4444" -> "red-500". Where two scales share a hex
+// (zinc/neutral 50), the first one listed wins.
+const TW_COLOR_NAMES = (() => {
+    const map = new Map([
+        ["#ffffff", "white"],
+        ["#000000", "black"],
+    ]);
+
+    for (const [name, hexes] of Object.entries(TW_PALETTE_SOURCE)) {
+        hexes.split(" ").forEach((hex, index) => {
+            const key = `#${hex}`;
+            if (!map.has(key)) map.set(key, `${name}-${TW_SHADES[index]}`);
+        });
+    }
+
+    return map;
+})();
+
+// Spacing scale: px value -> key (4px = 1).
+const TW_SPACING = new Map([
+    [0, "0"],
+    [1, "px"],
+    [2, "0.5"],
+    [4, "1"],
+    [6, "1.5"],
+    [8, "2"],
+    [10, "2.5"],
+    [12, "3"],
+    [14, "3.5"],
+    [16, "4"],
+    [20, "5"],
+    [24, "6"],
+    [28, "7"],
+    [32, "8"],
+    [36, "9"],
+    [40, "10"],
+    [44, "11"],
+    [48, "12"],
+    [56, "14"],
+    [64, "16"],
+    [80, "20"],
+    [96, "24"],
+    [112, "28"],
+    [128, "32"],
+    [144, "36"],
+    [160, "40"],
+    [176, "44"],
+    [192, "48"],
+    [208, "52"],
+    [224, "56"],
+    [240, "60"],
+    [256, "64"],
+    [288, "72"],
+    [320, "80"],
+    [384, "96"],
+]);
+
+const TW_FONT_SIZES = new Map([
+    [12, "xs"],
+    [14, "sm"],
+    [16, "base"],
+    [18, "lg"],
+    [20, "xl"],
+    [24, "2xl"],
+    [30, "3xl"],
+    [36, "4xl"],
+    [48, "5xl"],
+    [60, "6xl"],
+    [72, "7xl"],
+    [96, "8xl"],
+    [128, "9xl"],
+]);
+
+const TW_FONT_WEIGHTS = {
+    100: "thin",
+    200: "extralight",
+    300: "light",
+    400: "normal",
+    500: "medium",
+    600: "semibold",
+    700: "bold",
+    800: "extrabold",
+    900: "black",
+};
+
+const TW_RADIUS = new Map([
+    [0, "none"],
+    [2, "sm"],
+    [4, ""],
+    [6, "md"],
+    [8, "lg"],
+    [12, "xl"],
+    [16, "2xl"],
+    [24, "3xl"],
+]);
+
+const TW_LEADING = new Map([
+    [12, "3"],
+    [16, "4"],
+    [20, "5"],
+    [24, "6"],
+    [28, "7"],
+    [32, "8"],
+    [36, "9"],
+    [40, "10"],
+]);
+
+const TW_KEYWORDS = {
+    display: {
+        block: "block",
+        "inline-block": "inline-block",
+        inline: "inline",
+        flex: "flex",
+        "inline-flex": "inline-flex",
+        grid: "grid",
+        "inline-grid": "inline-grid",
+        none: "hidden",
+        contents: "contents",
+        table: "table",
+    },
+    position: {
+        static: "static",
+        relative: "relative",
+        absolute: "absolute",
+        fixed: "fixed",
+        sticky: "sticky",
+    },
+    "flex-direction": {
+        row: "flex-row",
+        "row-reverse": "flex-row-reverse",
+        column: "flex-col",
+        "column-reverse": "flex-col-reverse",
+    },
+    "flex-wrap": { wrap: "flex-wrap", nowrap: "flex-nowrap", "wrap-reverse": "flex-wrap-reverse" },
+    "justify-content": {
+        "flex-start": "justify-start",
+        start: "justify-start",
+        "flex-end": "justify-end",
+        end: "justify-end",
+        center: "justify-center",
+        "space-between": "justify-between",
+        "space-around": "justify-around",
+        "space-evenly": "justify-evenly",
+        normal: "justify-normal",
+        stretch: "justify-stretch",
+    },
+    "align-items": {
+        "flex-start": "items-start",
+        start: "items-start",
+        "flex-end": "items-end",
+        end: "items-end",
+        center: "items-center",
+        baseline: "items-baseline",
+        stretch: "items-stretch",
+    },
+    "align-content": {
+        "flex-start": "content-start",
+        start: "content-start",
+        "flex-end": "content-end",
+        end: "content-end",
+        center: "content-center",
+        "space-between": "content-between",
+        "space-around": "content-around",
+        "space-evenly": "content-evenly",
+        stretch: "content-stretch",
+        normal: "content-normal",
+    },
+    "justify-items": {
+        start: "justify-items-start",
+        end: "justify-items-end",
+        center: "justify-items-center",
+        stretch: "justify-items-stretch",
+    },
+    "text-align": {
+        left: "text-left",
+        center: "text-center",
+        right: "text-right",
+        justify: "text-justify",
+        start: "text-start",
+        end: "text-end",
+    },
+    "border-style": {
+        solid: "border-solid",
+        dashed: "border-dashed",
+        dotted: "border-dotted",
+        double: "border-double",
+        none: "border-none",
+        hidden: "border-hidden",
+    },
+};
+
+// Utility prefix for each spacing-like property.
+const TW_SPACING_PREFIX = {
+    width: "w",
+    height: "h",
+    "min-width": "min-w",
+    "min-height": "min-h",
+    "max-width": "max-w",
+    "max-height": "max-h",
+    margin: "m",
+    "margin-top": "mt",
+    "margin-right": "mr",
+    "margin-bottom": "mb",
+    "margin-left": "ml",
+    padding: "p",
+    "padding-top": "pt",
+    "padding-right": "pr",
+    "padding-bottom": "pb",
+    "padding-left": "pl",
+    gap: "gap",
+    "row-gap": "gap-y",
+    "column-gap": "gap-x",
+    top: "top",
+    right: "right",
+    bottom: "bottom",
+    left: "left",
+};
+
+// Properties whose spacing scale allows a leading "-".
+const TW_NEGATIVE_OK = /^(margin|top|right|bottom|left)/;
+
+function twArbitrary(value) {
+    return `[${String(value).trim().replace(/\s+/g, "_")}]`;
+}
+
+function twPx(value) {
+    const match = String(value)
+        .trim()
+        .match(/^(-?[\d.]+)(px|rem)$/);
+
+    if (!match) {
+        return null;
+    }
+
+    const number = parseFloat(match[1]);
+
+    return match[2] === "rem" ? number * 16 : number;
+}
+
+function twSpacingClass(prefix, value, prop) {
+    const v = String(value).trim();
+
+    if (v === "auto") return `${prefix}-auto`;
+    if (v === "100%" && /^(w|h|min-w|min-h|max-w|max-h)$/.test(prefix)) return `${prefix}-full`;
+    if (v === "50%" && /^(w|h)$/.test(prefix)) return `${prefix}-1/2`;
+    if (v === "100vw" && prefix === "w") return "w-screen";
+    if (v === "100vh" && prefix === "h") return "h-screen";
+    if (v === "fit-content") return `${prefix}-fit`;
+    if (v === "min-content") return `${prefix}-min`;
+    if (v === "max-content") return `${prefix}-max`;
+
+    const px = twPx(v);
+
+    if (px !== null) {
+        const negative = px < 0;
+        const key = TW_SPACING.get(Math.abs(px));
+
+        if (key !== undefined && (!negative || TW_NEGATIVE_OK.test(prop))) {
+            return `${negative ? "-" : ""}${prefix}-${key}`;
+        }
+    }
+
+    return `${prefix}-${twArbitrary(v)}`;
+}
+
+function twColorClass(prefix, value) {
+    const color = parseColor(value);
+
+    if (!color) {
+        return `${prefix}-${twArbitrary(value)}`;
+    }
+
+    if (color.a === 0) {
+        return `${prefix}-transparent`;
+    }
+
+    const hex = colorToHex(color);
+    const name = TW_COLOR_NAMES.get(hex);
+
+    if (color.a === 1) {
+        return name ? `${prefix}-${name}` : `${prefix}-[${hex}]`;
+    }
+
+    // Tailwind's opacity modifier: bg-red-500/50
+    const percent = Math.round(color.a * 100);
+
+    return name
+        ? `${prefix}-${name}/${percent}`
+        : `${prefix}-[rgba(${color.r},${color.g},${color.b},${+color.a.toFixed(2)})]`;
+}
+
+function twClassFor(prop, value) {
+    const v = String(value).trim();
+
+    if (TW_KEYWORDS[prop]?.[v]) {
+        return TW_KEYWORDS[prop][v];
+    }
+
+    if (TW_SPACING_PREFIX[prop]) {
+        return twSpacingClass(TW_SPACING_PREFIX[prop], v, prop);
+    }
+
+    switch (prop) {
+        case "color":
+            return twColorClass("text", v);
+
+        case "background-color":
+            return twColorClass("bg", v);
+
+        case "border-color":
+            return twColorClass("border", v);
+
+        case "font-size": {
+            const px = twPx(v);
+            const name = px !== null && TW_FONT_SIZES.get(px);
+            return name ? `text-${name}` : `text-${twArbitrary(v)}`;
+        }
+
+        case "font-weight": {
+            const name = TW_FONT_WEIGHTS[v] || (v === "bold" ? "bold" : null);
+            return name ? `font-${name}` : `font-${twArbitrary(v)}`;
+        }
+
+        case "font-family": {
+            // font-['Inter',sans-serif]
+            const families = v.replace(/"/g, "'").replace(/\s*,\s*/g, ",");
+            return `font-${twArbitrary(families)}`;
+        }
+
+        case "line-height": {
+            const px = twPx(v);
+            const key = px !== null && TW_LEADING.get(px);
+            if (key) return `leading-${key}`;
+            if (v === "1") return "leading-none";
+            if (v === "normal") return "leading-normal";
+            return `leading-${twArbitrary(v)}`;
+        }
+
+        case "letter-spacing":
+            return v === "0px" || v === "0" ? "tracking-normal" : `tracking-${twArbitrary(v)}`;
+
+        case "opacity": {
+            const percent = Math.round(parseFloat(v) * 100);
+            return Number.isFinite(percent) && percent % 5 === 0
+                ? `opacity-${percent}`
+                : `opacity-${twArbitrary(v)}`;
+        }
+
+        case "z-index": {
+            const n = Number(v);
+            if (v === "auto") return "z-auto";
+            if ([0, 10, 20, 30, 40, 50].includes(n)) return `z-${n}`;
+            if (Number.isInteger(n) && n < 0) return `-z-[${-n}]`;
+            return `z-${twArbitrary(v)}`;
+        }
+
+        case "border-width": {
+            const px = twPx(v);
+            if (px === 1) return "border";
+            if ([0, 2, 4, 8].includes(px)) return `border-${px}`;
+            return `border-${twArbitrary(v)}`;
+        }
+
+        case "border-radius": {
+            const px = twPx(v);
+            if (px !== null && TW_RADIUS.has(px)) {
+                const key = TW_RADIUS.get(px);
+                return key ? `rounded-${key}` : "rounded";
+            }
+            if (px !== null && px >= 9999) return "rounded-full";
+            if (v === "50%") return "rounded-full";
+            return `rounded-${twArbitrary(v)}`;
+        }
+
+        case "grid-template-columns":
+        case "grid-template-rows": {
+            const prefix = prop === "grid-template-columns" ? "grid-cols" : "grid-rows";
+            const repeat = v.match(/^repeat\((\d+),\s*minmax\(0(px)?,\s*1fr\)\)$/);
+            if (repeat) return `${prefix}-${repeat[1]}`;
+            if (v === "none") return `${prefix}-none`;
+            return `${prefix}-${twArbitrary(v)}`;
+        }
+
+        default:
+            // Arbitrary property, e.g. [cursor:pointer]
+            return `[${prop}:${v.replace(/\s+/g, "_")}]`;
+    }
+}
+
+// declarations: [{ prop, value, priority }] -> "w-[120px] text-red-500"
+function toTailwindClasses(declarations) {
+    return declarations
+        .filter(({ value }) => value)
+        .map(({ prop, value, priority }) => {
+            const className = twClassFor(prop, value);
+            return priority ? `!${className}` : className;
+        })
+        .join(" ");
+}
+
+// ---- color.js ----
+// =====================================================
+// COLOR HELPERS
+// Shared by the color fields, page palette, contrast
+// checker and Tailwind export.
+// =====================================================
+
+let colorCanvasContext = null;
+
+// Parses any CSS color the browser understands (hex, rgb(),
+// hsl(), names, ...) into { r, g, b, a }, or null if invalid.
+function parseColor(value) {
+    if (!value || typeof value !== "string") {
+        return null;
+    }
+
+    const text = value.trim();
+
+    if (text === "transparent") {
+        return { r: 0, g: 0, b: 0, a: 0 };
+    }
+
+    // Computed styles are always rgb()/rgba(), so handle them directly.
+    const rgbMatch = text.match(
+        /^rgba?\(\s*([\d.]+)[\s,]+([\d.]+)[\s,]+([\d.]+)(?:\s*[,/]\s*([\d.]+%?))?\s*\)$/i,
+    );
+
+    if (rgbMatch) {
+        let alpha = rgbMatch[4] === undefined ? 1 : parseFloat(rgbMatch[4]);
+
+        if (rgbMatch[4]?.endsWith("%")) {
+            alpha /= 100;
+        }
+
+        return {
+            r: Math.round(parseFloat(rgbMatch[1])),
+            g: Math.round(parseFloat(rgbMatch[2])),
+            b: Math.round(parseFloat(rgbMatch[3])),
+            a: alpha,
+        };
+    }
+
+    if (!CSS.supports("color", text)) {
+        return null;
+    }
+
+    // Let the canvas normalise names, hsl(), short hex and so on.
+    if (!colorCanvasContext) {
+        colorCanvasContext = document.createElement("canvas").getContext("2d");
+    }
+
+    colorCanvasContext.fillStyle = "#000000";
+    colorCanvasContext.fillStyle = text;
+
+    const normalised = colorCanvasContext.fillStyle;
+
+    if (normalised.startsWith("#")) {
+        return {
+            r: parseInt(normalised.slice(1, 3), 16),
+            g: parseInt(normalised.slice(3, 5), 16),
+            b: parseInt(normalised.slice(5, 7), 16),
+            a: 1,
+        };
+    }
+
+    return parseColor(normalised);
+}
+
+function colorToHex({ r, g, b }) {
+    return "#" + [r, g, b].map((n) => Math.round(n).toString(16).padStart(2, "0")).join("");
+}
+
+// Text to show in a color field for a computed value.
+function formatColorForField(value) {
+    const color = parseColor(value);
+
+    if (!color) {
+        return value || "";
+    }
+
+    if (color.a === 0) {
+        return "transparent";
+    }
+
+    if (color.a < 1) {
+        return `rgba(${color.r}, ${color.g}, ${color.b}, ${+color.a.toFixed(2)})`;
+    }
+
+    return colorToHex(color);
+}
+
+// =====================================================
+// CONTRAST (WCAG 2.x)
+// =====================================================
+
+function relativeLuminance({ r, g, b }) {
+    const channel = (value) => {
+        const c = value / 255;
+        return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+    };
+
+    return 0.2126 * channel(r) + 0.7152 * channel(g) + 0.0722 * channel(b);
+}
+
+function contrastRatio(foreground, background) {
+    const l1 = relativeLuminance(foreground);
+    const l2 = relativeLuminance(background);
+
+    return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+}
+
+// Paints a semi-transparent color over an opaque one.
+function blendColors(top, bottom) {
+    const a = top.a;
+
+    return {
+        r: top.r * a + bottom.r * (1 - a),
+        g: top.g * a + bottom.g * (1 - a),
+        b: top.b * a + bottom.b * (1 - a),
+        a: 1,
+    };
+}
+
+// =====================================================
+// HSL (for contrast fixes)
+// =====================================================
+
+function rgbToHsl({ r, g, b }) {
+    r /= 255;
+    g /= 255;
+    b /= 255;
+
+    const max = Math.max(r, g, b);
+    const min = Math.min(r, g, b);
+    const l = (max + min) / 2;
+
+    if (max === min) {
+        return { h: 0, s: 0, l };
+    }
+
+    const d = max - min;
+    const s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+
+    let h;
+
+    if (max === r) h = (g - b) / d + (g < b ? 6 : 0);
+    else if (max === g) h = (b - r) / d + 2;
+    else h = (r - g) / d + 4;
+
+    return { h: h / 6, s, l };
+}
+
+function hslToRgb({ h, s, l }) {
+    if (s === 0) {
+        const v = Math.round(l * 255);
+        return { r: v, g: v, b: v, a: 1 };
+    }
+
+    const hueToChannel = (p, q, t) => {
+        if (t < 0) t += 1;
+        if (t > 1) t -= 1;
+        if (t < 1 / 6) return p + (q - p) * 6 * t;
+        if (t < 1 / 2) return q;
+        if (t < 2 / 3) return p + (q - p) * (2 / 3 - t) * 6;
+        return p;
+    };
+
+    const q = l < 0.5 ? l * (1 + s) : l + s - l * s;
+    const p = 2 * l - q;
+
+    return {
+        r: Math.round(hueToChannel(p, q, h + 1 / 3) * 255),
+        g: Math.round(hueToChannel(p, q, h) * 255),
+        b: Math.round(hueToChannel(p, q, h - 1 / 3) * 255),
+        a: 1,
+    };
+}
+
+// Closest color to `foreground` (same hue and saturation, only
+// lightness changes) that reaches `target` contrast on `background`.
+function suggestContrastFix(foreground, background, target) {
+    const hsl = rgbToHsl(foreground);
+    const backgroundIsDark = relativeLuminance(background) < 0.18;
+
+    // Try the natural direction first (lighter text on dark
+    // backgrounds, darker on light ones), then the other one.
+    for (const direction of backgroundIsDark ? [1, -1] : [-1, 1]) {
+        for (let step = 1; step <= 100; step++) {
+            const l = hsl.l + (direction * step) / 100;
+
+            if (l < 0 || l > 1) {
+                break;
+            }
+
+            const candidate = hslToRgb({ ...hsl, l });
+
+            if (contrastRatio(candidate, background) >= target) {
+                return candidate;
+            }
+        }
+    }
+
+    return null;
+}
+
+// ---- color-tools.js ----
+// =====================================================
+// COLOR TOOLS
+// - Eyedropper: pick any color on screen
+// - Page palette: swatches of colors this site already uses
+// - Contrast checker: WCAG ratio for the text color, with
+//   AA / AAA badges and a one-click fix
+// =====================================================
+
+const PALETTE_SIZE = 12;
+
+const PALETTE_SCAN_LIMIT = 2500;
+
+const PALETTE_CACHE_MS = 10000;
+
+let paletteCache = null;
+
+const EYEDROPPER_ICON = `
+    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m2 22 1-1h3l9-9"/>
+        <path d="M3 21v-3l9-9"/>
+        <path d="m15 6 3.4-3.4a2.1 2.1 0 1 1 3 3L18 9l.4.4a2.1 2.1 0 1 1-3 3l-3.8-3.8a2.1 2.1 0 1 1 3-3l.4.4Z"/>
+    </svg>
+`;
+
+// =====================================================
+// RENDER
+// =====================================================
+
+function renderColorField(element, property, value) {
+    const hex = colorToHex(parseColor(value) || { r: 0, g: 0, b: 0 });
+
+    const eyedropper = window.EyeDropper
+        ? `<button type="button" class="devstyle-eyedropper" data-eyedropper="${property.property}"
+               title="Pick a color from the screen" aria-label="Pick ${escapeAttribute(property.label)} from the screen">
+               ${EYEDROPPER_ICON}
+           </button>`
+        : "";
+
+    return `
+        <div class="devstyle-field devstyle-color-field" data-property-name="${property.label.toLowerCase()}">
+            <label>${property.label}</label>
+
+            <div class="devstyle-input-row">
+                <input type="color" value="${hex}" data-color-property="${property.property}"
+                    aria-label="${escapeAttribute(property.label)}">
+                <input type="text" value="${escapeAttribute(formatColorForField(value))}"
+                    data-color-text="${property.property}" spellcheck="false"
+                    placeholder="#hex, rgb(), hsl() or name">
+                ${eyedropper}
+            </div>
+
+            <div class="devstyle-swatches" data-swatches="${property.property}"
+                aria-label="Colors used on this page"></div>
+        </div>
+    `;
+}
+
+// =====================================================
+// SETUP (after the panel is rendered)
+// =====================================================
+
+function setupColorTools(element) {
+    panel.querySelectorAll("[data-eyedropper]").forEach((button) => {
+        button.addEventListener("click", () =>
+            pickColorFromScreen(element, button.dataset.eyedropper),
+        );
+    });
+
+    const containers = panel.querySelectorAll("[data-swatches]");
+
+    if (containers.length) {
+        const palette = getPagePalette();
+
+        containers.forEach((container) => renderSwatches(element, container, palette));
+    }
+
+    const colorField = panel.querySelector('[data-color-text="color"]')?.closest(".devstyle-field");
+
+    if (colorField) {
+        const contrast = document.createElement("div");
+
+        contrast.id = "devstyle-contrast";
+        contrast.className = "devstyle-contrast";
+
+        colorField.insertAdjacentElement("afterend", contrast);
+    }
+
+    updateContrast();
+}
+
+// Sets a color from any of the tools and keeps both inputs in sync.
+function applyColor(element, cssProperty, value) {
+    applyStyle(element, { [cssProperty]: value }, `input:${cssProperty}`);
+
+    syncColorField(element, cssProperty);
+}
+
+function syncColorField(element, cssProperty) {
+    const computed = getComputedStyle(element)[cssProperty];
+    const color = parseColor(computed);
+
+    const textInput = panel?.querySelector(`[data-color-text="${cssProperty}"]`);
+    const colorInput = panel?.querySelector(`[data-color-property="${cssProperty}"]`);
+
+    if (textInput && textInput !== uiRoot?.activeElement) {
+        textInput.value = formatColorForField(computed);
+    }
+
+    if (colorInput && color) {
+        colorInput.value = colorToHex(color);
+    }
+}
+
+// =====================================================
+// EYEDROPPER
+// =====================================================
+
+async function pickColorFromScreen(element, cssProperty) {
+    if (!window.EyeDropper) {
+        setStatus("Your browser doesn't support the eyedropper");
+        return;
+    }
+
+    try {
+        const result = await new window.EyeDropper().open();
+
+        applyColor(element, cssProperty, result.sRGBHex);
+
+        setStatus(`Picked ${result.sRGBHex}`);
+    } catch {
+        // Cancelled with Esc.
+    }
+}
+
+// =====================================================
+// PAGE PALETTE
+// =====================================================
+
+function getPagePalette() {
+    if (paletteCache && Date.now() - paletteCache.time < PALETTE_CACHE_MS) {
+        return paletteCache.colors;
+    }
+
+    const counts = new Map();
+
+    const add = (value) => {
+        const color = parseColor(value);
+
+        if (!color || color.a === 0) {
+            return;
+        }
+
+        const key = formatColorForField(value);
+
+        counts.set(key, (counts.get(key) || 0) + 1);
+    };
+
+    const elements = document.body ? document.body.querySelectorAll("*") : [];
+
+    let scanned = 0;
+
+    for (const node of elements) {
+        if (scanned++ >= PALETTE_SCAN_LIMIT) {
+            break;
+        }
+
+        if (isDevStyleUI(node)) {
+            continue;
+        }
+
+        const styles = getComputedStyle(node);
+
+        if (styles.display === "none" || styles.visibility === "hidden") {
+            continue;
+        }
+
+        add(styles.backgroundColor);
+
+        if (hasOwnText(node)) {
+            add(styles.color);
+        }
+
+        if (parseFloat(styles.borderTopWidth) > 0 && styles.borderTopStyle !== "none") {
+            add(styles.borderTopColor);
+        }
+    }
+
+    const colors = [...counts]
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, PALETTE_SIZE)
+        .map(([value, count]) => ({ value, count }));
+
+    paletteCache = { time: Date.now(), colors };
+
+    return colors;
+}
+
+function hasOwnText(node) {
+    for (const child of node.childNodes) {
+        if (child.nodeType === Node.TEXT_NODE && child.textContent.trim()) {
+            return true;
+        }
+    }
+
+    return false;
+}
+
+function renderSwatches(element, container, palette) {
+    const cssProperty = container.dataset.swatches;
+
+    container.innerHTML = palette
+        .map(
+            ({ value, count }) => `
+                <button type="button" class="devstyle-swatch" data-swatch="${escapeAttribute(value)}"
+                    data-swatch-color="${escapeAttribute(value)}"
+                    title="${escapeAttribute(value)} · used ${count} time${count === 1 ? "" : "s"}"
+                    aria-label="Use ${escapeAttribute(value)}"></button>
+            `,
+        )
+        .join("");
+
+    paintSwatches(container);
+
+    container.querySelectorAll("[data-swatch]").forEach((swatch) => {
+        swatch.addEventListener("click", () =>
+            applyColor(element, cssProperty, swatch.dataset.swatch),
+        );
+    });
+}
+
+// =====================================================
+// CONTRAST CHECKER
+// =====================================================
+
+// The color actually behind the element's text: blends the
+// background colors of the element and its ancestors, on top
+// of white (the browser's default canvas).
+function getEffectiveBackground(element) {
+    const layers = [];
+    let hasImage = false;
+    let node = element;
+
+    while (node && node.nodeType === Node.ELEMENT_NODE) {
+        const styles = getComputedStyle(node);
+        const color = parseColor(styles.backgroundColor);
+
+        if (styles.backgroundImage && styles.backgroundImage !== "none") {
+            hasImage = true;
+        }
+
+        if (color && color.a > 0) {
+            layers.push(color);
+
+            if (color.a === 1) {
+                break;
+            }
+        }
+
+        node = node.parentElement;
+    }
+
+    let result = { r: 255, g: 255, b: 255, a: 1 };
+
+    for (const layer of layers.reverse()) {
+        result = blendColors(layer, result);
+    }
+
+    return { color: result, hasImage };
+}
+
+function getContrastInfo(element) {
+    const styles = getComputedStyle(element);
+    const { color: background, hasImage } = getEffectiveBackground(element);
+
+    let foreground = parseColor(styles.color);
+
+    if (!foreground) {
+        return null;
+    }
+
+    if (foreground.a < 1) {
+        foreground = blendColors(foreground, background);
+    }
+
+    const fontSize = parseFloat(styles.fontSize) || 16;
+    const fontWeight = parseInt(styles.fontWeight, 10) || 400;
+
+    // WCAG "large text": 24px, or 18.66px (14pt) when bold.
+    const large = fontSize >= 24 || (fontSize >= 18.66 && fontWeight >= 700);
+
+    return {
+        ratio: contrastRatio(foreground, background),
+        foreground,
+        background,
+        hasImage,
+        large,
+        aa: large ? 3 : 4.5,
+        aaa: large ? 4.5 : 7,
+    };
+}
+
+function updateContrast() {
+    const box = uiById("devstyle-contrast");
+
+    if (!box || !selectedElement) {
+        return;
+    }
+
+    const info = getContrastInfo(selectedElement);
+
+    if (!info) {
+        box.innerHTML = "";
+        return;
+    }
+
+    const passAA = info.ratio >= info.aa;
+    const passAAA = info.ratio >= info.aaa;
+
+    const badge = (label, pass, needed) => `
+        <span class="devstyle-contrast-badge ${pass ? "is-pass" : "is-fail"}"
+            title="${label} needs ${needed}:1 for ${info.large ? "large" : "normal"} text">
+            ${label} ${pass ? "✓" : "✗"}
+        </span>
+    `;
+
+    // Suggest a fix for the first level that fails.
+    const target = !passAA ? info.aa : !passAAA ? info.aaa : null;
+    const fix = target ? suggestContrastFix(info.foreground, info.background, target) : null;
+    const fixHex = fix ? colorToHex(fix) : null;
+
+    box.innerHTML = `
+        <div class="devstyle-contrast-row">
+            <span class="devstyle-contrast-label">Contrast</span>
+            <span class="devstyle-contrast-ratio">${info.ratio.toFixed(2)}:1</span>
+            ${badge("AA", passAA, info.aa)}
+            ${badge("AAA", passAAA, info.aaa)}
+        </div>
+
+        <div class="devstyle-contrast-note">
+            On <span class="devstyle-contrast-chip" data-swatch-color="${colorToHex(info.background)}"></span>
+            ${colorToHex(info.background)} · ${info.large ? "large" : "normal"} text
+            ${info.hasImage ? " · background image: check by eye" : ""}
+        </div>
+
+        ${
+            fixHex
+                ? `<button type="button" class="devstyle-contrast-fix" data-contrast-fix="${fixHex}">
+                       <span class="devstyle-contrast-chip" data-swatch-color="${fixHex}"></span>
+                       Use ${fixHex} to pass ${target === info.aa ? "AA" : "AAA"}
+                   </button>`
+                : ""
+        }
+    `;
+
+    paintSwatches(box);
+
+    box.querySelector("[data-contrast-fix]")?.addEventListener("click", (event) => {
+        const hex = event.currentTarget.dataset.contrastFix;
+
+        applyColor(selectedElement, "color", hex);
+
+        setStatus(`Text color set to ${hex}`);
+    });
+}
+
+// Colors are set through CSSOM rather than style="" attributes in
+// the HTML, which a strict Content-Security-Policy would block.
+function paintSwatches(root) {
+    root.querySelectorAll("[data-swatch-color]").forEach((node) => {
+        node.style.setProperty("--swatch", node.dataset.swatchColor);
+    });
+}
+
+// ---- google-fonts-data.js ----
+// Generated by scripts/update-google-fonts.mjs - do not edit by hand.
+// 1907 Google Fonts families: "Name|category|weights".
+// Data: google-font-metadata (mirror of the Google Fonts Developer API).
+const GOOGLE_FONTS_DATA = "ABeeZee|sans|\nAbel|sans|\nAbhaya Libre|serif|400;500;600;700;800\nAboreto|display|\nAbril Fatface|display|\nAbyssinica SIL|serif|\nAclonica|sans|\nAcme|sans|\nActor|sans|\nAdamina|serif|\nADLaM Display|display|\nAdvent Pro|sans|100..900\nAfacad Flux|sans|100..1000\nAfacad|sans|400..700\nAgbalumo|display|\nAgdasima|sans|400;700\nAgu Display|display|\nAguafina Script|handwriting|\nAkatab|sans|400;500;600;700;800;900\nAkaya Kanadaka|display|\nAkaya Telivigala|display|\nAkronim|display|\nAkshar|sans|300..700\nAladin|display|\nAlan Sans|sans|300..900\nAlata|sans|\nAlatsi|sans|\nAlbert Sans|sans|100..900\nAldrich|sans|\nAlef|sans|400;700\nAlegreya Sans SC|sans|100;300;400;500;700;800;900\nAlegreya Sans|sans|100;300;400;500;700;800;900\nAlegreya SC|serif|400;500;700;800;900\nAlegreya|serif|400..900\nAleo|serif|100..900\nAlex Brush|handwriting|\nAlexandria|sans|100..900\nAlfa Slab One|display|\nAlice|serif|\nAlike Angular|serif|\nAlike|serif|\nAlkalami|serif|\nAlkatra|display|400..700\nAllan|display|400;700\nAllerta Stencil|sans|\nAllerta|sans|\nAllison|handwriting|\nAllura|handwriting|\nAlmarai|sans|300;400;700;800\nAlmendra Display|display|\nAlmendra SC|serif|\nAlmendra|serif|400;700\nAlumni Sans Collegiate One|sans|\nAlumni Sans Inline One|display|\nAlumni Sans Pinstripe|sans|\nAlumni Sans SC|sans|100..900\nAlumni Sans|sans|100..900\nAmarante|display|\nAmaranth|sans|400;700\nAmarna|sans|100;200;300;400;500;600;700\nAmatic SC|handwriting|400;700\nAmethysta|serif|\nAmiko|sans|400;600;700\nAmiri Quran|serif|\nAmiri|serif|400;700\nAmita|handwriting|400;700\nAnaheim|sans|400..800\nAncizar Sans|sans|100..1000\nAncizar Serif|serif|300..900\nAndada Pro|serif|400..840\nAndika|sans|400;700\nAnek Bangla|sans|100..800\nAnek Devanagari|sans|100..800\nAnek Gujarati|sans|100..800\nAnek Gurmukhi|sans|100..800\nAnek Kannada|sans|100..800\nAnek Latin|sans|100..800\nAnek Malayalam|sans|100..800\nAnek Odia|sans|100..800\nAnek Tamil|sans|100..800\nAnek Telugu|sans|100..800\nAngkor|display|\nAnnapurna SIL|serif|400;700\nAnnie Use Your Telescope|handwriting|\nAnonymous Pro|mono|400;700\nAnta|sans|\nAntic Didone|serif|\nAntic Slab|serif|\nAntic|sans|\nAnton SC|sans|\nAnton|sans|\nAntonio|sans|100..700\nAnuphan|sans|100..700\nAnybody|display|100..900\nAoboshi One|serif|\nAR One Sans|sans|400..700\nArapey|serif|\nArbutus Slab|serif|\nArbutus|serif|\nArchitects Daughter|handwriting|\nArchivo Black|sans|\nArchivo Narrow|sans|400..700\nArchivo|sans|100..900\nAre You Serious|handwriting|\nAref Ruqaa Ink|serif|400;700\nAref Ruqaa|serif|400;700\nArima|display|100..700\nArimo|sans|400..700\nArizonia|handwriting|\nArmata|sans|\nArsenal SC|sans|400;700\nArsenal|sans|400;700\nArtifika|serif|\nArvo|serif|400;700\nArya|sans|400;700\nAsap Condensed|sans|200;300;400;500;600;700;800;900\nAsap|sans|100..900\nAsar|serif|\nAsimovian|sans|\nAsset|display|\nAssistant|sans|200..800\nAsta Sans|sans|300..800\nAstloch|display|400;700\nAsul|serif|400;700\nAthiti|sans|200;300;400;500;600;700\nAtkinson Hyperlegible Mono|sans|200..800\nAtkinson Hyperlegible Next|sans|200..800\nAtkinson Hyperlegible|sans|400;700\nAtma|display|300;400;500;600;700\nAtomic Age|display|\nAubrey|display|\nAudiowide|display|\nAutour One|display|\nAverage Sans|sans|\nAverage|serif|\nAveria Gruesa Libre|display|\nAveria Libre|display|300;400;700\nAveria Sans Libre|display|300;400;700\nAveria Serif Libre|display|300;400;700\nAzeret Mono|mono|100..900\nB612 Mono|mono|400;700\nB612|sans|400;700\nBabylonica|handwriting|\nBacasime Antique|serif|\nBad Script|handwriting|\nBadeen Display|display|\nBagel Fat One|display|\nBahiana|display|\nBahianita|display|\nBai Jamjuree|sans|200;300;400;500;600;700\nBakbak One|display|\nBallet|handwriting|\nBaloo 2|display|400..800\nBaloo Bhai 2|display|400..800\nBaloo Bhaijaan 2|display|400..800\nBaloo Bhaina 2|display|400..800\nBaloo Chettan 2|display|400..800\nBaloo Da 2|display|400..800\nBaloo Paaji 2|display|400..800\nBaloo Tamma 2|display|400..800\nBaloo Tammudu 2|display|400..800\nBaloo Thambi 2|display|400..800\nBalsamiq Sans|display|400;700\nBalthazar|serif|\nBangers|display|\nBarlow Condensed|sans|100;200;300;400;500;600;700;800;900\nBarlow Semi Condensed|sans|100;200;300;400;500;600;700;800;900\nBarlow|sans|100;200;300;400;500;600;700;800;900\nBarriecito|display|\nBarrio|display|\nBasic|sans|\nBaskervville SC|serif|400..700\nBaskervville|serif|400..700\nBattambang|display|100;300;400;700;900\nBaumans|display|\nBayon|sans|\nBBH Bartle|sans|\nBBH Bogle|sans|\nBBH Hegarty|sans|\nBe Vietnam Pro|sans|100;200;300;400;500;600;700;800;900\nBeau Rivage|handwriting|\nBebas Neue|sans|\nBeiruti|sans|200..900\nBelanosima|sans|400;600;700\nBelgrano|serif|\nBellefair|serif|\nBelleza|sans|\nBellota Text|display|300;400;700\nBellota|display|300;400;700\nBenchNine|sans|300;400;700\nBenne|serif|\nBentham|serif|\nBerkshire Swash|handwriting|\nBesley|serif|400..900\nBeth Ellen|handwriting|\nBevan|serif|\nBhuTuka Expanded One|serif|\nBig Shoulders Inline|display|100..900\nBig Shoulders Stencil|display|100..900\nBig Shoulders|display|100..900\nBigelow Rules|display|\nBigshot One|display|\nBilbo Swash Caps|handwriting|\nBilbo|handwriting|\nBioRhyme Expanded|serif|200;300;400;700;800\nBioRhyme|serif|200..800\nBirthstone Bounce|handwriting|400;500\nBirthstone|handwriting|\nBiryani|sans|200;300;400;600;700;800;900\nBitcount Grid Double Ink|display|100..900\nBitcount Grid Double|display|100..900\nBitcount Grid Single Ink|display|100..900\nBitcount Grid Single|display|100..900\nBitcount Ink|display|100..900\nBitcount Prop Double Ink|display|100..900\nBitcount Prop Double|display|100..900\nBitcount Prop Single Ink|display|100..900\nBitcount Prop Single|display|100..900\nBitcount Single Ink|display|100..900\nBitcount Single|display|100..900\nBitcount|display|100..900\nBitter|serif|100..900\nBIZ UDGothic|sans|400;700\nBIZ UDMincho|serif|400;700\nBIZ UDPGothic|sans|400;700\nBIZ UDPMincho|serif|400;700\nBlack And White Picture|display|\nBlack Han Sans|sans|\nBlack Ops One|display|\nBlaka Hollow|display|\nBlaka Ink|display|\nBlaka|display|\nBlinker|sans|100;200;300;400;600;700;800;900\nBodoni Moda SC|serif|400..900\nBodoni Moda|serif|400..900\nBokor|display|\nBoldonse|display|\nBona Nova SC|serif|400;700\nBona Nova|serif|400;700\nBonbon|handwriting|\nBonheur Royale|handwriting|\nBoogaloo|display|\nBorel|handwriting|\nBowlby One SC|display|\nBowlby One|display|\nBraah One|sans|\nBrawler|serif|400;700\nBree Serif|serif|\nBricolage Grotesque|sans|200..800\nBruno Ace SC|display|\nBruno Ace|display|\nBrygada 1918|serif|400..700\nBubblegum Sans|display|\nBubbler One|sans|\nBuda|display|300\nBuenard|serif|400..700\nBungee Hairline|display|\nBungee Inline|display|\nBungee Outline|display|\nBungee Shade|display|\nBungee Spice|display|\nBungee Tint|display|\nBungee|display|\nButcherman|display|\nButterfly Kids|handwriting|\nBytesized|sans|\nCabin Condensed|sans|400;500;600;700\nCabin Sketch|display|400;700\nCabin|sans|400..700\nCactus Classical Serif|serif|\nCaesar Dressing|display|\nCagliostro|sans|\nCairo Play|sans|200..1000\nCairo|sans|200..1000\nCal Sans|sans|\nCaladea|serif|400;700\nCalistoga|display|\nCalligraffitti|handwriting|\nCambay|sans|400;700\nCambo|serif|\nCandal|sans|\nCantarell|sans|400;700\nCantata One|serif|\nCantora One|sans|\nCaprasimo|display|\nCapriola|sans|\nCaramel|handwriting|\nCarattere|handwriting|\nCardo|serif|400;700\nCarlito|sans|400;700\nCarme|sans|\nCarrois Gothic SC|sans|\nCarrois Gothic|sans|\nCarter One|display|\nCascadia Code|sans|200..700\nCascadia Mono|sans|200..700\nCastoro Titling|display|\nCastoro|serif|\nCatamaran|sans|100..900\nCaudex|serif|400;700\nCause|handwriting|100;200;300;400;500;600;700;800;900\nCaveat Brush|handwriting|\nCaveat|handwriting|400..700\nCedarville Cursive|handwriting|\nCeviche One|display|\nChakra Petch|sans|300;400;500;600;700\nChanga One|display|\nChanga|sans|200..800\nChango|display|\nCharis SIL|serif|400;700\nCharm|handwriting|400;700\nCharmonman|handwriting|400;700\nChathura|sans|100;300;400;700;800\nChau Philomene One|sans|\nChela One|display|\nChelsea Market|display|\nChenla|display|\nCherish|handwriting|\nCherry Bomb One|display|\nCherry Cream Soda|display|\nCherry Swash|display|400;700\nChewy|display|\nChicle|display|\nChilanka|handwriting|\nChiron GoRound TC|sans|200..900\nChiron Hei HK|sans|200..900\nChiron Sung HK|serif|200..900\nChivo Mono|mono|100..900\nChivo|sans|100..900\nChocolate Classical Sans|sans|\nChokokutai|display|\nChonburi|display|\nCinzel Decorative|display|400;700;900\nCinzel|serif|400..900\nClicker Script|handwriting|\nClimate Crisis|display|\nCoda|display|400;800\nCodystar|display|300;400\nCoiny|display|\nCombo|display|\nComfortaa|display|300..700\nComforter Brush|handwriting|\nComforter|handwriting|\nComic Neue|handwriting|300;400;700\nComic Relief|display|400;700\nComing Soon|handwriting|\nComme|sans|100..900\nCommissioner|sans|100..900\nConcert One|display|\nCondiment|handwriting|\nContent|display|400;700\nContrail One|display|\nConvergence|sans|\nCookie|handwriting|\nCopse|serif|\nCoral Pixels|display|\nCorben|display|400;700\nCorinthia|handwriting|400;700\nCormorant Garamond|serif|300..700\nCormorant Infant|serif|300..700\nCormorant SC|serif|300;400;500;600;700\nCormorant Unicase|serif|300;400;500;600;700\nCormorant Upright|serif|300;400;500;600;700\nCormorant|serif|300..700\nCossette Texte|sans|400;700\nCossette Titre|sans|400;700\nCourgette|handwriting|\nCourier Prime|mono|400;700\nCousine|mono|400;700\nCoustard|serif|400;900\nCovered By Your Grace|handwriting|\nCrafty Girls|handwriting|\nCreepster|display|\nCrete Round|serif|\nCrimson Pro|serif|200..900\nCrimson Text|serif|400;600;700\nCroissant One|display|\nCrushed|display|\nCuprum|sans|400..700\nCute Font|display|\nCutive Mono|mono|\nCutive|serif|\nDai Banna SIL|serif|300;400;500;600;700\nDamion|handwriting|\nDancing Script|handwriting|400..700\nDanfo|serif|\nDangrek|display|\nDarker Grotesque|sans|300..900\nDarumadrop One|display|\nDavid Libre|serif|400;500;700\nDawning of a New Day|handwriting|\nDays One|sans|\nDekko|handwriting|\nDela Gothic One|display|\nDelicious Handrawn|handwriting|\nDelius Swash Caps|handwriting|\nDelius Unicase|handwriting|400;700\nDelius|handwriting|\nDella Respira|serif|\nDenk One|sans|\nDevonshire|handwriting|\nDhurjati|sans|\nDidact Gothic|sans|\nDiphylleia|serif|\nDiplomata SC|display|\nDiplomata|display|\nDM Mono|mono|300;400;500\nDM Sans|sans|100..1000\nDM Serif Display|serif|\nDM Serif Text|serif|\nDo Hyeon|sans|\nDokdo|display|\nDomine|serif|400..700\nDonegal One|serif|\nDongle|sans|300;400;700\nDoppio One|sans|\nDorsa|sans|\nDosis|sans|200..800\nDotGothic16|sans|\nDoto|sans|100..900\nDr Sugiyama|handwriting|\nDuru Sans|sans|\nDynalight|display|\nDynaPuff|display|400..700\nEagle Lake|handwriting|\nEast Sea Dokdo|handwriting|\nEater|display|\nEB Garamond|serif|400..800\nEconomica|sans|400;700\nEczar|serif|400..800\nEdu AU VIC WA NT Arrows|handwriting|400..700\nEdu AU VIC WA NT Dots|handwriting|400..700\nEdu AU VIC WA NT Guides|handwriting|400..700\nEdu AU VIC WA NT Hand|handwriting|400..700\nEdu AU VIC WA NT Pre|handwriting|400..700\nEdu NSW ACT Cursive|handwriting|400..700\nEdu NSW ACT Foundation|handwriting|400..700\nEdu NSW ACT Hand Pre|handwriting|400..700\nEdu QLD Beginner|handwriting|400..700\nEdu QLD Hand|handwriting|400..700\nEdu SA Beginner|handwriting|400..700\nEdu SA Hand|handwriting|400..700\nEdu TAS Beginner|handwriting|400..700\nEdu VIC WA NT Beginner|handwriting|400..700\nEdu VIC WA NT Hand Pre|handwriting|400..700\nEdu VIC WA NT Hand|handwriting|400..700\nEl Messiri|sans|400..700\nElectrolize|sans|\nElms Sans|sans|100;200;300;400;500;600;700;800;900\nElsie Swash Caps|display|400;900\nElsie|display|400;900\nEmblema One|display|\nEmilys Candy|display|\nEncode Sans Condensed|sans|100;200;300;400;500;600;700;800;900\nEncode Sans Expanded|sans|100;200;300;400;500;600;700;800;900\nEncode Sans SC|sans|100..900\nEncode Sans Semi Condensed|sans|100;200;300;400;500;600;700;800;900\nEncode Sans Semi Expanded|sans|100;200;300;400;500;600;700;800;900\nEncode Sans|sans|100..900\nEngagement|handwriting|\nEnglebert|sans|\nEnriqueta|serif|400;500;600;700\nEphesis|handwriting|\nEpilogue|sans|100..900\nEpunda Sans|sans|300..900\nEpunda Slab|serif|300..900\nErica One|display|\nEsteban|serif|\nEstonia|handwriting|\nEuphoria Script|handwriting|\nEwert|display|\nExile|display|\nExo 2|sans|100..900\nExo|sans|100..900\nExpletus Sans|display|400..700\nExplora|handwriting|\nFaculty Glyphic|sans|\nFahkwang|sans|200;300;400;500;600;700\nFamiljen Grotesk|sans|400..700\nFanwood Text|serif|\nFarro|sans|300;400;500;700\nFarsan|display|\nFascinate Inline|display|\nFascinate|display|\nFaster One|display|\nFasthand|display|\nFauna One|serif|\nFaustina|serif|300..800\nFederant|display|\nFedero|sans|\nFelipa|handwriting|\nFenix|serif|\nFestive|handwriting|\nFigtree|sans|300..900\nFinger Paint|display|\nFinlandica|sans|400..700\nFira Code|mono|300..700\nFira Mono|mono|400;500;700\nFira Sans Condensed|sans|100;200;300;400;500;600;700;800;900\nFira Sans Extra Condensed|sans|100;200;300;400;500;600;700;800;900\nFira Sans|sans|100;200;300;400;500;600;700;800;900\nFjalla One|sans|\nFjord One|serif|\nFlamenco|display|300;400\nFlavors|display|\nFleur De Leah|handwriting|\nFlow Block|display|\nFlow Circular|display|\nFlow Rounded|display|\nFoldit|display|100..900\nFondamento|handwriting|\nFontdiner Swanky|display|\nForum|display|\nFragment Mono|mono|\nFrancois One|sans|\nFrank Ruhl Libre|serif|300..900\nFraunces|serif|100..900\nFreckle Face|display|\nFredericka the Great|display|\nFredoka|sans|300..700\nFreehand|display|\nFreeman|display|\nFresca|sans|\nFrijole|display|\nFruktur|display|\nFugaz One|display|\nFuggles|handwriting|\nFunnel Display|display|300..800\nFunnel Sans|sans|300..800\nFustat|sans|200..800\nFuzzy Bubbles|handwriting|400;700\nGa Maamli|display|\nGabarito|display|400..900\nGabriela|serif|\nGaegu|handwriting|300;400;700\nGafata|sans|\nGajraj One|display|\nGalada|display|\nGaldeano|sans|\nGalindo|display|\nGamja Flower|handwriting|\nGantari|sans|100..900\nGasoek One|sans|\nGayathri|sans|100;400;700\nGeist Mono|mono|100..900\nGeist|sans|100..900\nGelasio|serif|400..700\nGemunu Libre|sans|200..800\nGenos|sans|100..900\nGentium Book Plus|serif|400;700\nGentium Plus|serif|400;700\nGeo|sans|\nGeologica|sans|100..900\nGeom|sans|300;400;500;600;700;800;900\nGeorama|sans|100..900\nGeostar Fill|display|\nGeostar|display|\nGermania One|display|\nGFS Didot|serif|\nGFS Neohellenic|sans|400;700\nGideon Roman|display|\nGidole|sans|\nGidugu|sans|\nGilda Display|serif|\nGirassol|display|\nGive You Glory|handwriting|\nGlass Antiqua|display|\nGlegoo|serif|400;700\nGloock|serif|\nGloria Hallelujah|handwriting|\nGlory|sans|100..800\nGluten|display|100..900\nGoblin One|display|\nGochi Hand|handwriting|\nGoldman|display|400;700\nGolos Text|sans|400..900\nGoogle Sans Code|mono|300..800\nGoogle Sans Flex|sans|100;200;300;400;500;600;700;800;900\nGoogle Sans|sans|400;500;600;700\nGorditas|display|400;700\nGothic A1|sans|100;200;300;400;500;600;700;800;900\nGotu|sans|\nGoudy Bookletter 1911|serif|\nGowun Batang|serif|400;700\nGowun Dodum|sans|\nGraduate|serif|\nGrand Hotel|handwriting|\nGrandiflora One|serif|\nGrandstander|display|100..900\nGrape Nuts|handwriting|\nGravitas One|display|\nGreat Vibes|handwriting|\nGrechen Fuemen|handwriting|\nGrenze Gotisch|display|100..900\nGrenze|serif|100;200;300;400;500;600;700;800;900\nGrey Qo|handwriting|\nGriffy|display|\nGruppo|sans|\nGudea|sans|400;700\nGugi|display|\nGulzar|serif|\nGupter|serif|400;500;700\nGurajada|sans|\nGwendolyn|handwriting|400;700\nHabibi|serif|\nHachi Maru Pop|handwriting|\nHahmlet|serif|100..900\nHalant|serif|300;400;500;600;700\nHammersmith One|sans|\nHanalei Fill|display|\nHanalei|display|\nHandjet|display|100..900\nHandlee|handwriting|\nHanken Grotesk|sans|100..900\nHanuman|serif|100..900\nHappy Monkey|display|\nHarmattan|sans|400;500;600;700\nHeadland One|serif|\nHedvig Letters Sans|sans|\nHedvig Letters Serif|serif|\nHeebo|sans|100..900\nHenny Penny|display|\nHepta Slab|serif|1..900\nHerr Von Muellerhoff|handwriting|\nHi Melody|handwriting|\nHina Mincho|serif|\nHind Guntur|sans|300;400;500;600;700\nHind Madurai|sans|300;400;500;600;700\nHind Mysuru|sans|300;400;500;600;700\nHind Siliguri|sans|300;400;500;600;700\nHind Vadodara|sans|300;400;500;600;700\nHind|sans|300;400;500;600;700\nHoltwood One SC|serif|\nHomemade Apple|handwriting|\nHomenaje|sans|\nHonk|display|\nHost Grotesk|sans|300..800\nHubballi|sans|\nHubot Sans|sans|200..900\nHuninn|sans|\nHurricane|handwriting|\nIansui|handwriting|\nIbarra Real Nova|serif|400..700\nIBM Plex Mono|mono|100;200;300;400;500;600;700\nIBM Plex Sans Arabic|sans|100;200;300;400;500;600;700\nIBM Plex Sans Condensed|sans|100;200;300;400;500;600;700\nIBM Plex Sans Devanagari|sans|100;200;300;400;500;600;700\nIBM Plex Sans Hebrew|sans|100;200;300;400;500;600;700\nIBM Plex Sans JP|sans|100;200;300;400;500;600;700\nIBM Plex Sans KR|sans|100;200;300;400;500;600;700\nIBM Plex Sans Thai Looped|sans|100;200;300;400;500;600;700\nIBM Plex Sans Thai|sans|100;200;300;400;500;600;700\nIBM Plex Sans|sans|100..700\nIBM Plex Serif|serif|100;200;300;400;500;600;700\nIceberg|display|\nIceland|display|\nIM Fell Double Pica SC|serif|\nIM Fell Double Pica|serif|\nIM Fell DW Pica SC|serif|\nIM Fell DW Pica|serif|\nIM Fell English SC|serif|\nIM Fell English|serif|\nIM Fell French Canon SC|serif|\nIM Fell French Canon|serif|\nIM Fell Great Primer SC|serif|\nIM Fell Great Primer|serif|\nImbue|serif|100..900\nImperial Script|handwriting|\nImprima|sans|\nInclusive Sans|sans|300..700\nInconsolata|mono|200..900\nInder|sans|\nIndie Flower|handwriting|\nIngrid Darling|handwriting|\nInika|serif|400;700\nInknut Antiqua|serif|300;400;500;600;700;800;900\nInria Sans|sans|300;400;700\nInria Serif|serif|300;400;700\nInspiration|handwriting|\nInstrument Sans|sans|400..700\nInstrument Serif|serif|\nIntel One Mono|mono|300..700\nInter Tight|sans|100..900\nInter|sans|100..900\nIrish Grover|display|\nIsland Moments|handwriting|\nIstok Web|sans|400;700\nItaliana|sans|\nItalianno|handwriting|\nItim|handwriting|\nJacquard 12 Charted|display|\nJacquard 12|display|\nJacquard 24 Charted|display|\nJacquard 24|display|\nJacquarda Bastarda 9 Charted|display|\nJacquarda Bastarda 9|display|\nJacques Francois Shadow|display|\nJacques Francois|serif|\nJaini Purva|display|\nJaini|display|\nJaldi|sans|400;700\nJaro|sans|\nJersey 10 Charted|display|\nJersey 10|display|\nJersey 15 Charted|display|\nJersey 15|display|\nJersey 20 Charted|display|\nJersey 20|display|\nJersey 25 Charted|display|\nJersey 25|display|\nJetBrains Mono|mono|100..800\nJim Nightshade|handwriting|\nJoan|serif|\nJockey One|sans|\nJolly Lodger|display|\nJomhuria|display|\nJomolhari|serif|\nJosefin Sans|sans|100..700\nJosefin Slab|serif|100..700\nJost|sans|100..900\nJoti One|display|\nJua|sans|\nJudson|serif|400;700\nJulee|handwriting|\nJulius Sans One|sans|\nJunge|serif|\nJura|sans|300..700\nJust Another Hand|handwriting|\nJust Me Again Down Here|handwriting|\nK2D|sans|100;200;300;400;500;600;700;800\nKablammo|display|\nKadwa|serif|400;700\nKaisei Decol|serif|400;500;700\nKaisei HarunoUmi|serif|400;500;700\nKaisei Opti|serif|400;500;700\nKaisei Tokumin|serif|400;500;700;800\nKalam|handwriting|300;400;700\nKalnia Glaze|display|100..700\nKalnia|serif|100..700\nKameron|serif|400..700\nKanchenjunga|sans|400;500;600;700\nKanit|sans|100;200;300;400;500;600;700;800;900\nKantumruy Pro|sans|100..700\nKapakana|handwriting|300..400\nKarantina|display|300;400;700\nKarla Tamil Inclined|sans|400;700\nKarla Tamil Upright|sans|400;700\nKarla|sans|200..800\nKarma|serif|300;400;500;600;700\nKatibeh|display|\nKaushan Script|handwriting|\nKavivanar|handwriting|\nKavoon|display|\nKay Pho Du|serif|400;500;600;700\nKdam Thmor Pro|sans|\nKeania One|display|\nKedebideri|sans|400;500;600;700;800;900\nKelly Slab|display|\nKenia|display|\nKhand|sans|300;400;500;600;700\nKhmer|sans|\nKhula|sans|300;400;600;700;800\nKings|handwriting|\nKirang Haerang|display|\nKite One|sans|\nKiwi Maru|serif|300;400;500\nKlee One|handwriting|400;600\nKnewave|display|\nKodchasan|sans|200;300;400;500;600;700\nKode Mono|mono|400..700\nKoh Santepheap|serif|100;300;400;700;900\nKoHo|sans|200;300;400;500;600;700\nKolker Brush|handwriting|\nKonkhmer Sleokchher|display|\nKosugi Maru|sans|\nKosugi|sans|\nKotta One|serif|\nKoulen|display|\nKranky|display|\nKreon|serif|300..700\nKristi|handwriting|\nKrona One|sans|\nKrub|sans|200;300;400;500;600;700\nKufam|sans|400..900\nKulim Park|sans|200;300;400;600;700\nKumar One Outline|display|\nKumar One|display|\nKumbh Sans|sans|100..900\nKurale|serif|\nLa Belle Aurore|handwriting|\nLabrada|serif|100..900\nLacquer|display|\nLaila|serif|300;400;500;600;700\nLakki Reddy|handwriting|\nLalezar|sans|\nLancelot|display|\nLangar|display|\nLateef|serif|200;300;400;500;600;700;800\nLato|sans|100;300;400;700;900\nLavishly Yours|handwriting|\nLeague Gothic|sans|\nLeague Script|handwriting|\nLeague Spartan|sans|100..900\nLeckerli One|handwriting|\nLedger|serif|\nLekton|mono|400;700\nLemon|display|\nLemonada|display|300..700\nLexend Deca|sans|100..900\nLexend Exa|sans|100..900\nLexend Giga|sans|100..900\nLexend Mega|sans|100..900\nLexend Peta|sans|100..900\nLexend Tera|sans|100..900\nLexend Zetta|sans|100..900\nLexend|sans|100..900\nLibertinus Keyboard|display|\nLibertinus Math|display|\nLibertinus Mono|mono|\nLibertinus Sans|sans|400;700\nLibertinus Serif Display|display|\nLibertinus Serif|serif|400;600;700\nLibre Barcode 128 Text|display|\nLibre Barcode 128|display|\nLibre Barcode 39 Extended Text|display|\nLibre Barcode 39 Extended|display|\nLibre Barcode 39 Text|display|\nLibre Barcode 39|display|\nLibre Barcode EAN13 Text|display|\nLibre Baskerville|serif|400;500;600;700\nLibre Bodoni|serif|400..700\nLibre Caslon Display|serif|\nLibre Caslon Text|serif|400;700\nLibre Franklin|sans|100..900\nLicorice|handwriting|\nLife Savers|display|400;700;800\nLilex|mono|100;200;300;400;500;600;700\nLilita One|display|\nLily Script One|display|\nLimelight|display|\nLinden Hill|serif|\nLinefont|display|4..1000\nLisu Bosa|serif|200;300;400;500;600;700;800;900\nLiter|sans|\nLiterata|serif|200..900\nLiu Jian Mao Cao|handwriting|\nLivvic|sans|100;200;300;400;500;600;700;900\nLobster Two|display|400;700\nLobster|display|\nLondrina Outline|display|\nLondrina Shadow|display|\nLondrina Sketch|display|\nLondrina Solid|display|100;300;400;900\nLong Cang|handwriting|\nLora|serif|400..700\nLove Light|handwriting|\nLove Ya Like A Sister|display|\nLoved by the King|handwriting|\nLovers Quarrel|handwriting|\nLuckiest Guy|display|\nLugrasimo|handwriting|\nLumanosimo|handwriting|\nLunasima|sans|400;700\nLusitana|serif|400;700\nLustria|serif|\nLuxurious Roman|display|\nLuxurious Script|handwriting|\nLXGW Marker Gothic|sans|\nLXGW WenKai Mono TC|mono|300;400;700\nLXGW WenKai TC|handwriting|300;400;700\nM PLUS 1 Code|mono|100..700\nM PLUS 1|sans|100..900\nM PLUS 1p|sans|100;300;400;500;700;800;900\nM PLUS 2|sans|100..900\nM PLUS Code Latin|sans|100..700\nM PLUS Rounded 1c|sans|100;300;400;500;700;800;900\nMa Shan Zheng|handwriting|\nMacondo Swash Caps|display|\nMacondo|display|\nMada|sans|200..900\nMadimi One|sans|\nMagra|sans|400;700\nMaiden Orange|serif|\nMaitree|serif|200;300;400;500;600;700\nMajor Mono Display|mono|\nMako|sans|\nMali|handwriting|200;300;400;500;600;700\nMallanna|sans|\nManame|serif|\nMandali|sans|\nManjari|sans|100;400;700\nManrope|sans|200..800\nMansalva|handwriting|\nManuale|serif|300..800\nManufacturing Consent|display|\nMarcellus SC|serif|\nMarcellus|serif|\nMarck Script|handwriting|\nMargarine|display|\nMarhey|display|300..700\nMarkazi Text|serif|400..700\nMarko One|serif|\nMarmelad|sans|\nMartel Sans|sans|200;300;400;600;700;800;900\nMartel|serif|200;300;400;600;700;800;900\nMartian Mono|mono|100..800\nMarvel|sans|400;700\nMatangi|sans|300..900\nMate SC|serif|\nMate|serif|\nMatemasie|sans|\nMaven Pro|sans|400..900\nMcLaren|display|\nMea Culpa|handwriting|\nMeddon|handwriting|\nMedievalSharp|display|\nMedula One|display|\nMeera Inimai|sans|\nMegrim|display|\nMeie Script|handwriting|\nMenbere|sans|100..700\nMeow Script|handwriting|\nMerienda|handwriting|300..900\nMerriweather Sans|sans|300..800\nMerriweather|serif|300..900\nMetal Mania|display|\nMetal|display|\nMetamorphous|display|\nMetrophobic|sans|\nMichroma|sans|\nMicro 5 Charted|display|\nMicro 5|display|\nMilonga|display|\nMiltonian Tattoo|display|\nMiltonian|display|\nMina|sans|400;700\nMingzat|sans|\nMiniver|display|\nMiriam Libre|sans|400..700\nMirza|serif|400;500;600;700\nMiss Fajardose|handwriting|\nMitr|sans|200;300;400;500;600;700\nMochiy Pop One|sans|\nMochiy Pop P One|sans|\nModak|display|\nModern Antiqua|display|\nModerustic|sans|300..800\nMogra|display|\nMohave|sans|300..700\nMoirai One|display|\nMolengo|sans|\nMolle|handwriting|\nMomo Signature|sans|\nMomo Trust Display|sans|\nMomo Trust Sans|sans|200;300;400;500;600;700;800\nMona Sans|sans|200..900\nMonda|sans|400..700\nMonofett|mono|\nMonomakh|display|\nMonomaniac One|sans|\nMonoton|display|\nMonsieur La Doulaise|handwriting|\nMontaga|serif|\nMontagu Slab|serif|100..700\nMonteCarlo|handwriting|\nMontez|handwriting|\nMontserrat Alternates|sans|100;200;300;400;500;600;700;800;900\nMontserrat Underline|sans|100..900\nMontserrat|sans|100..900\nMoo Lah Lah|display|\nMooli|sans|\nMoon Dance|handwriting|\nMoul|display|\nMoulpali|sans|\nMountains of Christmas|display|400;700\nMouse Memoirs|sans|\nMozilla Headline|sans|200..700\nMozilla Text|sans|200..700\nMr Bedfort|handwriting|\nMr Dafoe|handwriting|\nMr De Haviland|handwriting|\nMrs Saint Delafield|handwriting|\nMrs Sheppards|handwriting|\nMs Madi|handwriting|\nMukta Mahee|sans|200;300;400;500;600;700;800\nMukta Malar|sans|200;300;400;500;600;700;800\nMukta Vaani|sans|200;300;400;500;600;700;800\nMukta|sans|200;300;400;500;600;700;800\nMulish|sans|200..1000\nMurecho|sans|100..900\nMuseoModerno|display|100..900\nMy Soul|handwriting|\nMynerve|handwriting|\nMystery Quest|display|\nNabla|display|\nNamdhinggo|serif|400;500;600;700;800\nNanum Brush Script|handwriting|\nNanum Gothic Coding|handwriting|400;700\nNanum Gothic|sans|400;700;800\nNanum Myeongjo|serif|400;700;800\nNanum Pen Script|handwriting|\nNarnoor|sans|400;500;600;700;800\nNata Sans|sans|100..900\nNational Park|sans|200..800\nNeonderthaw|handwriting|\nNerko One|handwriting|\nNeucha|handwriting|\nNeuton|serif|200;300;400;700;800\nNew Amsterdam|sans|\nNew Rocker|display|\nNew Tegomin|serif|\nNews Cycle|sans|400;700\nNewsreader|serif|200..800\nNiconne|handwriting|\nNiramit|sans|200;300;400;500;600;700\nNixie One|display|\nNobile|sans|400;500;700\nNokora|sans|100..900\nNorican|handwriting|\nNosifer|display|\nNotable|sans|\nNothing You Could Do|handwriting|\nNoticia Text|serif|400;700\nNoto Color Emoji|sans|\nNoto Emoji|sans|300..700\nNoto Kufi Arabic|sans|100..900\nNoto Music|sans|\nNoto Naskh Arabic|serif|400..700\nNoto Nastaliq Urdu|serif|400..700\nNoto Rashi Hebrew|serif|100..900\nNoto Sans Adlam Unjoined|sans|400..700\nNoto Sans Adlam|sans|400..700\nNoto Sans Anatolian Hieroglyphs|sans|\nNoto Sans Arabic|sans|100..900\nNoto Sans Armenian|sans|100..900\nNoto Sans Avestan|sans|\nNoto Sans Balinese|sans|400..700\nNoto Sans Bamum|sans|400..700\nNoto Sans Bassa Vah|sans|400..700\nNoto Sans Batak|sans|\nNoto Sans Bengali|sans|100..900\nNoto Sans Bhaiksuki|sans|\nNoto Sans Brahmi|sans|\nNoto Sans Buginese|sans|\nNoto Sans Buhid|sans|\nNoto Sans Canadian Aboriginal|sans|100..900\nNoto Sans Carian|sans|\nNoto Sans Caucasian Albanian|sans|\nNoto Sans Chakma|sans|\nNoto Sans Cham|sans|100..900\nNoto Sans Cherokee|sans|100..900\nNoto Sans Chorasmian|sans|\nNoto Sans Coptic|sans|\nNoto Sans Cuneiform|sans|\nNoto Sans Cypriot|sans|\nNoto Sans Cypro Minoan|sans|\nNoto Sans Deseret|sans|\nNoto Sans Devanagari|sans|100..900\nNoto Sans Display|sans|100..900\nNoto Sans Duployan|sans|400;700\nNoto Sans Egyptian Hieroglyphs|sans|\nNoto Sans Elbasan|sans|\nNoto Sans Elymaic|sans|\nNoto Sans Ethiopic|sans|100..900\nNoto Sans Georgian|sans|100..900\nNoto Sans Glagolitic|sans|\nNoto Sans Gothic|sans|\nNoto Sans Grantha|sans|\nNoto Sans Gujarati|sans|100..900\nNoto Sans Gunjala Gondi|sans|400..700\nNoto Sans Gurmukhi|sans|100..900\nNoto Sans Hanifi Rohingya|sans|400..700\nNoto Sans Hanunoo|sans|\nNoto Sans Hatran|sans|\nNoto Sans Hebrew|sans|100..900\nNoto Sans HK|sans|100..900\nNoto Sans Imperial Aramaic|sans|\nNoto Sans Indic Siyaq Numbers|sans|\nNoto Sans Inscriptional Pahlavi|sans|\nNoto Sans Inscriptional Parthian|sans|\nNoto Sans Javanese|sans|400..700\nNoto Sans JP|sans|100..900\nNoto Sans Kaithi|sans|\nNoto Sans Kannada|sans|100..900\nNoto Sans Kawi|sans|400..700\nNoto Sans Kayah Li|sans|400..700\nNoto Sans Kharoshthi|sans|\nNoto Sans Khmer|sans|100..900\nNoto Sans Khojki|sans|\nNoto Sans Khudawadi|sans|\nNoto Sans KR|sans|100..900\nNoto Sans Lao Looped|sans|100..900\nNoto Sans Lao|sans|100..900\nNoto Sans Lepcha|sans|\nNoto Sans Limbu|sans|\nNoto Sans Linear A|sans|\nNoto Sans Linear B|sans|\nNoto Sans Lisu|sans|400..700\nNoto Sans Lycian|sans|\nNoto Sans Lydian|sans|\nNoto Sans Mahajani|sans|\nNoto Sans Malayalam|sans|100..900\nNoto Sans Mandaic|sans|\nNoto Sans Manichaean|sans|\nNoto Sans Marchen|sans|\nNoto Sans Masaram Gondi|sans|\nNoto Sans Math|sans|\nNoto Sans Mayan Numerals|sans|\nNoto Sans Medefaidrin|sans|400..700\nNoto Sans Meetei Mayek|sans|100..900\nNoto Sans Mende Kikakui|sans|\nNoto Sans Meroitic|sans|\nNoto Sans Miao|sans|\nNoto Sans Modi|sans|\nNoto Sans Mongolian|sans|\nNoto Sans Mono|sans|100..900\nNoto Sans Mro|sans|\nNoto Sans Multani|sans|\nNoto Sans Myanmar|sans|100;200;300;400;500;600;700;800;900\nNoto Sans Nabataean|sans|\nNoto Sans Nag Mundari|sans|400..700\nNoto Sans Nandinagari|sans|\nNoto Sans New Tai Lue|sans|400..700\nNoto Sans Newa|sans|\nNoto Sans NKo Unjoined|sans|400..700\nNoto Sans NKo|sans|\nNoto Sans Nushu|sans|\nNoto Sans Ogham|sans|\nNoto Sans Ol Chiki|sans|400..700\nNoto Sans Old Hungarian|sans|\nNoto Sans Old Italic|sans|\nNoto Sans Old North Arabian|sans|\nNoto Sans Old Permic|sans|\nNoto Sans Old Persian|sans|\nNoto Sans Old Sogdian|sans|\nNoto Sans Old South Arabian|sans|\nNoto Sans Old Turkic|sans|\nNoto Sans Oriya|sans|100..900\nNoto Sans Osage|sans|\nNoto Sans Osmanya|sans|\nNoto Sans Pahawh Hmong|sans|\nNoto Sans Palmyrene|sans|\nNoto Sans Pau Cin Hau|sans|\nNoto Sans PhagsPa|sans|\nNoto Sans Phoenician|sans|\nNoto Sans Psalter Pahlavi|sans|\nNoto Sans Rejang|sans|\nNoto Sans Runic|sans|\nNoto Sans Samaritan|sans|\nNoto Sans Saurashtra|sans|\nNoto Sans SC|sans|100..900\nNoto Sans Sharada|sans|\nNoto Sans Shavian|sans|\nNoto Sans Siddham|sans|\nNoto Sans SignWriting|sans|\nNoto Sans Sinhala|sans|100..900\nNoto Sans Sogdian|sans|\nNoto Sans Sora Sompeng|sans|400..700\nNoto Sans Soyombo|sans|\nNoto Sans Sundanese|sans|400..700\nNoto Sans Sunuwar|sans|\nNoto Sans Syloti Nagri|sans|\nNoto Sans Symbols 2|sans|\nNoto Sans Symbols|sans|100..900\nNoto Sans Syriac Eastern|sans|100..900\nNoto Sans Syriac Western|sans|100;200;300;400;500;600;700;800;900\nNoto Sans Syriac|sans|100..900\nNoto Sans Tagalog|sans|\nNoto Sans Tagbanwa|sans|\nNoto Sans Tai Le|sans|\nNoto Sans Tai Tham|sans|400..700\nNoto Sans Tai Viet|sans|\nNoto Sans Takri|sans|\nNoto Sans Tamil Supplement|sans|\nNoto Sans Tamil|sans|100..900\nNoto Sans Tangsa|sans|400..700\nNoto Sans TC|sans|100..900\nNoto Sans Telugu|sans|100..900\nNoto Sans Thaana|sans|100..900\nNoto Sans Thai Looped|sans|100..900\nNoto Sans Thai|sans|100..900\nNoto Sans Tifinagh|sans|\nNoto Sans Tirhuta|sans|\nNoto Sans Ugaritic|sans|\nNoto Sans Vai|sans|\nNoto Sans Vithkuqi|sans|400..700\nNoto Sans Wancho|sans|\nNoto Sans Warang Citi|sans|\nNoto Sans Yi|sans|\nNoto Sans Zanabazar Square|sans|\nNoto Sans|sans|100..900\nNoto Serif Ahom|serif|\nNoto Serif Armenian|serif|100..900\nNoto Serif Balinese|serif|\nNoto Serif Bengali|serif|100..900\nNoto Serif Devanagari|serif|100..900\nNoto Serif Display|serif|100..900\nNoto Serif Dives Akuru|serif|\nNoto Serif Dogra|serif|\nNoto Serif Ethiopic|serif|100..900\nNoto Serif Georgian|serif|100..900\nNoto Serif Grantha|serif|\nNoto Serif Gujarati|serif|100..900\nNoto Serif Gurmukhi|serif|100..900\nNoto Serif Hebrew|serif|100..900\nNoto Serif Hentaigana|serif|200..900\nNoto Serif HK|serif|200..900\nNoto Serif JP|serif|200..900\nNoto Serif Kannada|serif|100..900\nNoto Serif Khitan Small Script|serif|\nNoto Serif Khmer|serif|100..900\nNoto Serif Khojki|serif|400..700\nNoto Serif KR|serif|200..900\nNoto Serif Lao|serif|100..900\nNoto Serif Makasar|serif|\nNoto Serif Malayalam|serif|100..900\nNoto Serif Myanmar|serif|100;200;300;400;500;600;700;800;900\nNoto Serif NP Hmong|serif|400..700\nNoto Serif Old Uyghur|serif|\nNoto Serif Oriya|serif|400..700\nNoto Serif Ottoman Siyaq|serif|\nNoto Serif SC|serif|200..900\nNoto Serif Sinhala|serif|100..900\nNoto Serif Tamil|serif|100..900\nNoto Serif Tangut|serif|\nNoto Serif TC|serif|200..900\nNoto Serif Telugu|serif|100..900\nNoto Serif Thai|serif|100..900\nNoto Serif Tibetan|serif|100..900\nNoto Serif Todhri|serif|\nNoto Serif Toto|serif|400..700\nNoto Serif Vithkuqi|serif|400..700\nNoto Serif Yezidi|serif|400..700\nNoto Serif|serif|100..900\nNoto Traditional Nushu|sans|300..700\nNoto Znamenny Musical Notation|sans|\nNova Cut|display|\nNova Flat|display|\nNova Mono|mono|\nNova Oval|display|\nNova Round|display|\nNova Script|display|\nNova Slim|display|\nNova Square|display|\nNTR|sans|\nNumans|sans|\nNunito Sans|sans|200..1000\nNunito|sans|200..1000\nNuosu SIL|sans|\nOdibee Sans|display|\nOdor Mean Chey|serif|\nOffside|display|\nOi|display|\nOjuju|sans|200..800\nOld Standard TT|serif|400;700\nOldenburg|display|\nOle|handwriting|\nOleo Script Swash Caps|display|400;700\nOleo Script|display|400;700\nOnest|sans|100..900\nOooh Baby|handwriting|\nOpen Sans|sans|300..800\nOranienbaum|serif|\nOrbit|sans|\nOrbitron|sans|400..900\nOregano|display|\nOrelega One|display|\nOrienta|sans|\nOriginal Surfer|display|\nOswald|sans|200..700\nOutfit|sans|100..900\nOver the Rainbow|handwriting|\nOverlock SC|display|\nOverlock|display|400;700;900\nOverpass Mono|mono|300..700\nOverpass|sans|100..900\nOvo|serif|\nOxanium|display|200..800\nOxygen Mono|mono|\nOxygen|sans|300;400;700\nPacifico|handwriting|\nPadauk|sans|400;700\nPadyakke Expanded One|serif|\nPalanquin Dark|sans|400;500;600;700\nPalanquin|sans|100;200;300;400;500;600;700\nPalette Mosaic|display|\nPangolin|handwriting|\nPaprika|display|\nParastoo|serif|400..700\nParisienne|handwriting|\nParkinsans|sans|300..800\nPassero One|display|\nPassion One|display|400;700;900\nPassions Conflict|handwriting|\nPathway Extreme|sans|100..900\nPathway Gothic One|sans|\nPatrick Hand SC|handwriting|\nPatrick Hand|handwriting|\nPattaya|sans|\nPatua One|display|\nPavanam|sans|\nPaytone One|sans|\nPeddana|serif|\nPeralta|serif|\nPermanent Marker|handwriting|\nPetemoss|handwriting|\nPetit Formal Script|handwriting|\nPetrona|serif|100..900\nPhetsarath|sans|400;700\nPhilosopher|sans|400;700\nPhudu|display|300..900\nPiazzolla|serif|100..900\nPiedra|display|\nPinyon Script|handwriting|\nPirata One|display|\nPixelify Sans|display|400..700\nPlaster|display|\nPlatypi|serif|300..800\nPlay|sans|400;700\nPlayball|display|\nPlayfair Display SC|serif|400;700;900\nPlayfair Display|serif|400..900\nPlayfair|serif|300..900\nPlaypen Sans Arabic|handwriting|100..800\nPlaypen Sans Deva|handwriting|100..800\nPlaypen Sans Hebrew|handwriting|100..800\nPlaypen Sans Thai|handwriting|100..800\nPlaypen Sans|handwriting|100..800\nPlaywrite AR Guides|handwriting|\nPlaywrite AR|handwriting|100..400\nPlaywrite AT Guides|handwriting|\nPlaywrite AT|handwriting|100..400\nPlaywrite AU NSW Guides|handwriting|\nPlaywrite AU NSW|handwriting|100..400\nPlaywrite AU QLD Guides|handwriting|\nPlaywrite AU QLD|handwriting|100..400\nPlaywrite AU SA Guides|handwriting|\nPlaywrite AU SA|handwriting|100..400\nPlaywrite AU TAS Guides|handwriting|\nPlaywrite AU TAS|handwriting|100..400\nPlaywrite AU VIC Guides|handwriting|\nPlaywrite AU VIC|handwriting|100..400\nPlaywrite BE VLG Guides|handwriting|\nPlaywrite BE VLG|handwriting|100..400\nPlaywrite BE WAL Guides|handwriting|\nPlaywrite BE WAL|handwriting|100..400\nPlaywrite BR Guides|handwriting|\nPlaywrite BR|handwriting|100..400\nPlaywrite CA Guides|handwriting|\nPlaywrite CA|handwriting|100..400\nPlaywrite CL Guides|handwriting|\nPlaywrite CL|handwriting|100..400\nPlaywrite CO Guides|handwriting|\nPlaywrite CO|handwriting|100..400\nPlaywrite CU Guides|handwriting|\nPlaywrite CU|handwriting|100..400\nPlaywrite CZ Guides|handwriting|\nPlaywrite CZ|handwriting|100..400\nPlaywrite DE Grund Guides|handwriting|\nPlaywrite DE Grund|handwriting|100..400\nPlaywrite DE LA Guides|handwriting|\nPlaywrite DE LA|handwriting|100..400\nPlaywrite DE SAS Guides|handwriting|\nPlaywrite DE SAS|handwriting|100..400\nPlaywrite DE VA Guides|handwriting|\nPlaywrite DE VA|handwriting|100..400\nPlaywrite DK Loopet Guides|handwriting|\nPlaywrite DK Loopet|handwriting|100..400\nPlaywrite DK Uloopet Guides|handwriting|\nPlaywrite DK Uloopet|handwriting|100..400\nPlaywrite ES Deco Guides|handwriting|\nPlaywrite ES Deco|handwriting|100..400\nPlaywrite ES Guides|handwriting|\nPlaywrite ES|handwriting|100..400\nPlaywrite FR Moderne Guides|handwriting|\nPlaywrite FR Moderne|handwriting|100..400\nPlaywrite FR Trad Guides|handwriting|\nPlaywrite FR Trad|handwriting|100..400\nPlaywrite GB J Guides|handwriting|\nPlaywrite GB J|handwriting|100..400\nPlaywrite GB S Guides|handwriting|\nPlaywrite GB S|handwriting|100..400\nPlaywrite HR Guides|handwriting|\nPlaywrite HR Lijeva Guides|handwriting|\nPlaywrite HR Lijeva|handwriting|100..400\nPlaywrite HR|handwriting|100..400\nPlaywrite HU Guides|handwriting|\nPlaywrite HU|handwriting|100..400\nPlaywrite ID Guides|handwriting|\nPlaywrite ID|handwriting|100..400\nPlaywrite IE Guides|handwriting|\nPlaywrite IE|handwriting|100..400\nPlaywrite IN Guides|handwriting|\nPlaywrite IN|handwriting|100..400\nPlaywrite IS Guides|handwriting|\nPlaywrite IS|handwriting|100..400\nPlaywrite IT Moderna Guides|handwriting|\nPlaywrite IT Moderna|handwriting|100..400\nPlaywrite IT Trad Guides|handwriting|\nPlaywrite IT Trad|handwriting|100..400\nPlaywrite MX Guides|handwriting|\nPlaywrite MX|handwriting|100..400\nPlaywrite NG Modern Guides|handwriting|\nPlaywrite NG Modern|handwriting|100..400\nPlaywrite NL Guides|handwriting|\nPlaywrite NL|handwriting|100..400\nPlaywrite NO Guides|handwriting|\nPlaywrite NO|handwriting|100..400\nPlaywrite NZ Guides|handwriting|\nPlaywrite NZ|handwriting|100..400\nPlaywrite PE Guides|handwriting|\nPlaywrite PE|handwriting|100..400\nPlaywrite PL Guides|handwriting|\nPlaywrite PL|handwriting|100..400\nPlaywrite PT Guides|handwriting|\nPlaywrite PT|handwriting|100..400\nPlaywrite RO Guides|handwriting|\nPlaywrite RO|handwriting|100..400\nPlaywrite SK Guides|handwriting|\nPlaywrite SK|handwriting|100..400\nPlaywrite TZ Guides|handwriting|\nPlaywrite TZ|handwriting|100..400\nPlaywrite US Modern Guides|handwriting|\nPlaywrite US Modern|handwriting|100..400\nPlaywrite US Trad Guides|handwriting|\nPlaywrite US Trad|handwriting|100..400\nPlaywrite VN Guides|handwriting|\nPlaywrite VN|handwriting|100..400\nPlaywrite ZA Guides|handwriting|\nPlaywrite ZA|handwriting|100..400\nPlus Jakarta Sans|sans|200..800\nPochaevsk|display|\nPodkova|serif|400..800\nPoetsen One|display|\nPoiret One|display|\nPoller One|display|\nPoltawski Nowy|serif|400..700\nPoly|serif|\nPompiere|display|\nPonnala|display|\nPonomar|display|\nPontano Sans|sans|300..700\nPoor Story|display|\nPoppins|sans|100;200;300;400;500;600;700;800;900\nPort Lligat Sans|sans|\nPort Lligat Slab|serif|\nPotta One|display|\nPragati Narrow|sans|400;700\nPraise|handwriting|\nPrata|serif|\nPreahvihear|sans|\nPress Start 2P|display|\nPridi|serif|200;300;400;500;600;700\nPrincess Sofia|handwriting|\nProciono|serif|\nPrompt|sans|100;200;300;400;500;600;700;800;900\nProsto One|display|\nProtest Guerrilla|display|\nProtest Revolution|display|\nProtest Riot|display|\nProtest Strike|display|\nProza Libre|sans|400;500;600;700;800\nPT Mono|mono|\nPT Sans Caption|sans|400;700\nPT Sans Narrow|sans|400;700\nPT Sans|sans|400;700\nPT Serif Caption|serif|\nPT Serif|serif|400;700\nPublic Sans|sans|100..900\nPuppies Play|handwriting|\nPuritan|sans|400;700\nPurple Purse|display|\nQahiri|sans|\nQuando|serif|\nQuantico|sans|400;700\nQuattrocento Sans|sans|400;700\nQuattrocento|serif|400;700\nQuestrial|sans|\nQuicksand|sans|300..700\nQuintessential|handwriting|\nQwigley|handwriting|\nQwitcher Grypen|handwriting|400;700\nRacing Sans One|display|\nRadio Canada Big|sans|400..700\nRadio Canada|sans|300..700\nRadley|serif|\nRajdhani|sans|300;400;500;600;700\nRakkas|display|\nRaleway Dots|display|\nRaleway|sans|100..900\nRamabhadra|sans|\nRamaraja|serif|\nRambla|sans|400;700\nRammetto One|display|\nRampart One|display|\nRanchers|display|\nRancho|handwriting|\nRanga|display|400;700\nRasa|serif|300..700\nRationale|sans|\nRavi Prakash|display|\nReadex Pro|sans|160..700\nRecursive|sans|300..1000\nRed Hat Display|sans|300..900\nRed Hat Mono|mono|300..700\nRed Hat Text|sans|300..700\nRed Rose|display|300..700\nRedacted Script|display|300;400;700\nRedacted|display|\nReddit Mono|mono|200..900\nReddit Sans Condensed|sans|200..900\nReddit Sans|sans|200..900\nRedressed|handwriting|\nReem Kufi Fun|sans|400..700\nReem Kufi Ink|sans|\nReem Kufi|sans|400..700\nReenie Beanie|handwriting|\nReggae One|display|\nREM|sans|100..900\nRethink Sans|sans|400..800\nRevalia|display|\nRhodium Libre|serif|\nRibeye Marrow|display|\nRibeye|display|\nRighteous|display|\nRisque|display|\nRoad Rage|display|\nRoboto Condensed|sans|100..900\nRoboto Flex|sans|100..1000\nRoboto Mono|mono|100..700\nRoboto Serif|serif|100..900\nRoboto Slab|serif|100..900\nRoboto|sans|100..900\nRochester|handwriting|\nRock 3D|display|\nRock Salt|handwriting|\nRocknRoll One|sans|\nRokkitt|serif|100..900\nRomanesco|handwriting|\nRopa Sans|sans|\nRosario|sans|300..700\nRosarivo|serif|\nRouge Script|handwriting|\nRowdies|display|300;400;700\nRozha One|serif|\nRubik 80s Fade|display|\nRubik Beastly|display|\nRubik Broken Fax|display|\nRubik Bubbles|display|\nRubik Burned|display|\nRubik Dirt|display|\nRubik Distressed|display|\nRubik Doodle Shadow|display|\nRubik Doodle Triangles|display|\nRubik Gemstones|display|\nRubik Glitch Pop|display|\nRubik Glitch|display|\nRubik Iso|display|\nRubik Lines|display|\nRubik Maps|display|\nRubik Marker Hatch|display|\nRubik Maze|display|\nRubik Microbe|display|\nRubik Mono One|sans|\nRubik Moonrocks|display|\nRubik Pixels|display|\nRubik Puddles|display|\nRubik Scribble|display|\nRubik Spray Paint|display|\nRubik Storm|display|\nRubik Vinyl|display|\nRubik Wet Paint|display|\nRubik|sans|300..900\nRuda|sans|400..900\nRufina|serif|400;700\nRuge Boogie|handwriting|\nRuluko|sans|\nRum Raisin|sans|\nRuslan Display|display|\nRusso One|sans|\nRuthie|handwriting|\nRuwudu|serif|400;500;600;700\nRye|display|\nSacramento|handwriting|\nSahitya|serif|400;700\nSail|display|\nSaira Condensed|sans|100;200;300;400;500;600;700;800;900\nSaira Extra Condensed|sans|100;200;300;400;500;600;700;800;900\nSaira Semi Condensed|sans|100;200;300;400;500;600;700;800;900\nSaira Stencil One|display|\nSaira|sans|100..900\nSalsa|display|\nSanchez|serif|\nSancreek|display|\nSankofa Display|sans|\nSansation|sans|300;400;700\nSansita Swashed|display|300..900\nSansita|sans|400;700;800;900\nSarabun|sans|100;200;300;400;500;600;700;800\nSarala|sans|400;700\nSarina|display|\nSarpanch|sans|400;500;600;700;800;900\nSassy Frass|handwriting|\nSatisfy|handwriting|\nSavate|sans|200..900\nSawarabi Gothic|sans|\nSawarabi Mincho|serif|\nScada|sans|400;700\nScheherazade New|serif|400;500;600;700\nSchibsted Grotesk|sans|400..900\nSchoolbell|handwriting|\nScience Gothic|sans|100;200;300;400;500;600;700;800;900\nScope One|serif|\nSeaweed Script|display|\nSecular One|sans|\nSedan SC|serif|\nSedan|serif|\nSedgwick Ave Display|handwriting|\nSedgwick Ave|handwriting|\nSekuya|display|\nSen|sans|400..800\nSend Flowers|handwriting|\nSevillana|display|\nSeymour One|sans|\nShadows Into Light Two|handwriting|\nShadows Into Light|handwriting|\nShafarik|display|\nShalimar|handwriting|\nShantell Sans|display|300..800\nShanti|sans|\nShare Tech Mono|mono|\nShare Tech|sans|\nShare|sans|400;700\nShippori Antique B1|sans|\nShippori Antique|sans|\nShippori Mincho B1|serif|400;500;600;700;800\nShippori Mincho|serif|400;500;600;700;800\nShizuru|display|\nShojumaru|display|\nShort Stack|handwriting|\nShrikhand|display|\nSiemreap|sans|\nSigmar One|display|\nSigmar|display|\nSignika Negative|sans|300..700\nSignika|sans|300..700\nSilkscreen|display|400;700\nSimonetta|display|400;900\nSingle Day|display|\nSintony|sans|400;700\nSirin Stencil|display|\nSirivennela|sans|\nSix Caps|sans|\nSixtyfour Convergence|mono|\nSixtyfour|mono|\nSkranji|display|400;700\nSlabo 13px|serif|\nSlabo 27px|serif|\nSlackey|display|\nSlackside One|handwriting|\nSmokum|display|\nSmooch Sans|sans|100..900\nSmooch|handwriting|\nSmythe|display|\nSniglet|display|400;800\nSnippet|sans|\nSnowburst One|display|\nSofadi One|display|\nSofia Sans Condensed|sans|1..1000\nSofia Sans Extra Condensed|sans|1..1000\nSofia Sans Semi Condensed|sans|1..1000\nSofia Sans|sans|1..1000\nSofia|handwriting|\nSolitreo|handwriting|\nSolway|serif|300;400;500;700;800\nSometype Mono|mono|400..700\nSong Myung|serif|\nSono|sans|200..800\nSonsie One|display|\nSora|sans|100..800\nSorts Mill Goudy|serif|\nSour Gummy|sans|100..900\nSource Code Pro|mono|200..900\nSource Sans 3|sans|200..900\nSource Serif 4|serif|200..900\nSpace Grotesk|sans|300..700\nSpace Mono|mono|400;700\nSpecial Elite|display|\nSpecial Gothic Condensed One|sans|\nSpecial Gothic Expanded One|sans|\nSpecial Gothic|sans|400..700\nSpectral SC|serif|200;300;400;500;600;700;800\nSpectral|serif|200;300;400;500;600;700;800\nSpicy Rice|display|\nSpinnaker|sans|\nSpirax|display|\nSplash|handwriting|\nSpline Sans Mono|mono|300..700\nSpline Sans|sans|300..700\nSquada One|display|\nSquare Peg|handwriting|\nSree Krushnadevaraya|serif|\nSriracha|handwriting|\nSrisakdi|display|400;700\nStaatliches|display|\nStack Sans Headline|sans|200;300;400;500;600;700\nStack Sans Notch|sans|200;300;400;500;600;700\nStack Sans Text|sans|200;300;400;500;600;700\nStalemate|handwriting|\nStalinist One|display|\nStardos Stencil|display|400;700\nStick No Bills|sans|200..800\nStick|sans|\nStint Ultra Condensed|serif|\nStint Ultra Expanded|serif|\nSTIX Two Text|serif|400..700\nStoke|serif|300;400\nStory Script|sans|\nStrait|sans|\nStyle Script|handwriting|\nStylish|sans|\nSue Ellen Francisco|handwriting|\nSuez One|serif|\nSulphur Point|sans|300;400;700\nSumana|serif|400;700\nSunflower|sans|300;500;700\nSunshiney|handwriting|\nSupermercado One|display|\nSura|serif|400;700\nSuranna|serif|\nSuravaram|serif|\nSUSE Mono|sans|100..800\nSUSE|sans|100..900\nSuwannaphum|serif|100;300;400;700;900\nSwanky and Moo Moo|handwriting|\nSyncopate|sans|400;700\nSyne Mono|mono|\nSyne Tactile|display|\nSyne|sans|400..800\nTac One|sans|\nTagesschrift|display|\nTai Heritage Pro|serif|400;700\nTajawal|sans|200;300;400;500;700;800;900\nTangerine|handwriting|400;700\nTapestry|handwriting|\nTaprom|display|\nTASA Explorer|sans|400..800\nTASA Orbiter|sans|400..800\nTauri|sans|\nTaviraj|serif|100;200;300;400;500;600;700;800;900\nTeachers|sans|400..800\nTeko|sans|300..700\nTektur|display|400..900\nTelex|sans|\nTenali Ramakrishna|sans|\nTenor Sans|sans|\nText Me One|sans|\nTexturina|serif|100..900\nThasadith|sans|400;700\nThe Girl Next Door|handwriting|\nThe Nautigal|handwriting|400;700\nTienne|serif|400;700;900\nTikTok Sans|sans|300..900\nTillana|display|400;500;600;700;800\nTilt Neon|display|\nTilt Prism|display|\nTilt Warp|display|\nTimmana|sans|\nTinos|serif|400;700\nTiny5|sans|\nTiro Bangla|serif|\nTiro Devanagari Hindi|serif|\nTiro Devanagari Marathi|serif|\nTiro Devanagari Sanskrit|serif|\nTiro Gurmukhi|serif|\nTiro Kannada|serif|\nTiro Tamil|serif|\nTiro Telugu|serif|\nTirra|sans|400;500;600;700;800;900\nTitan One|display|\nTitillium Web|sans|200;300;400;600;700;900\nTomorrow|sans|100;200;300;400;500;600;700;800;900\nTourney|display|100..900\nTrade Winds|display|\nTrain One|display|\nTriodion|display|\nTrirong|serif|100;200;300;400;500;600;700;800;900\nTrispace|sans|100..800\nTrocchi|serif|\nTrochut|display|400;700\nTruculenta|sans|100..900\nTrykker|serif|\nTsukimi Rounded|sans|300;400;500;600;700\nTuffy|sans|400;700\nTulpen One|display|\nTurret Road|display|200;300;400;500;700;800\nTwinkle Star|handwriting|\nUbuntu Condensed|sans|\nUbuntu Mono|mono|400;700\nUbuntu Sans Mono|mono|400..700\nUbuntu Sans|sans|100..800\nUbuntu|sans|300;400;500;700\nUchen|serif|\nUltra|serif|\nUnbounded|sans|200..900\nUncial Antiqua|display|\nUnderdog|display|\nUnica One|display|\nUnifrakturCook|display|700\nUnifrakturMaguntia|display|\nUnkempt|display|400;700\nUnlock|display|\nUnna|serif|400;700\nUoqMunThenKhung|serif|\nUpdock|handwriting|\nUrbanist|sans|100..900\nVampiro One|display|\nVarela Round|sans|\nVarela|sans|\nVarta|sans|300..700\nVast Shadow|serif|\nVazirmatn|sans|100..900\nVend Sans|sans|300..700\nVesper Libre|serif|400;500;700;900\nViaoda Libre|display|\nVibes|display|\nVibur|handwriting|\nVictor Mono|mono|100..700\nVidaloka|serif|\nViga|sans|\nVina Sans|display|\nVoces|sans|\nVolkhov|serif|400;700\nVollkorn SC|serif|400;600;700;900\nVollkorn|serif|400..900\nVoltaire|sans|\nVT323|mono|\nVujahday Script|handwriting|\nWaiting for the Sunrise|handwriting|\nWallpoet|display|\nWalter Turncoat|handwriting|\nWarnes|display|\nWater Brush|handwriting|\nWaterfall|handwriting|\nWavefont|display|4..1000\nWDXL Lubrifont JP N|sans|\nWDXL Lubrifont SC|sans|\nWDXL Lubrifont TC|sans|\nWellfleet|serif|\nWendy One|sans|\nWhisper|handwriting|\nWindSong|handwriting|400;500\nWinky Rough|sans|300..900\nWinky Sans|sans|300..900\nWire One|sans|\nWittgenstein|serif|400..900\nWix Madefor Display|sans|400..800\nWix Madefor Text|sans|400..800\nWork Sans|sans|100..900\nWorkbench|mono|\nXanh Mono|mono|\nYaldevi|sans|200..700\nYanone Kaffeesatz|sans|200..700\nYantramanav|sans|100;300;400;500;700;900\nYarndings 12 Charted|display|\nYarndings 12|display|\nYarndings 20 Charted|display|\nYarndings 20|display|\nYatra One|display|\nYellowtail|handwriting|\nYeon Sung|display|\nYeseva One|display|\nYesteryear|handwriting|\nYomogi|handwriting|\nYoung Serif|serif|\nYrsa|serif|300..700\nYsabeau Infant|sans|1..1000\nYsabeau Office|sans|1..1000\nYsabeau SC|sans|1..1000\nYsabeau|sans|1..1000\nYuji Boku|serif|\nYuji Hentaigana Akari|handwriting|\nYuji Hentaigana Akebono|handwriting|\nYuji Mai|serif|\nYuji Syuku|serif|\nYusei Magic|sans|\nZain|sans|200;300;400;700;800;900\nZalando Sans Expanded|sans|200..900\nZalando Sans SemiExpanded|sans|200..900\nZalando Sans|sans|200..900\nZCOOL KuaiLe|sans|\nZCOOL QingKe HuangYou|sans|\nZCOOL XiaoWei|sans|\nZen Antique Soft|serif|\nZen Antique|serif|\nZen Dots|display|\nZen Kaku Gothic Antique|sans|300;400;500;700;900\nZen Kaku Gothic New|sans|300;400;500;700;900\nZen Kurenaido|sans|\nZen Loop|display|\nZen Maru Gothic|sans|300;400;500;700;900\nZen Old Mincho|serif|400;500;600;700;900\nZen Tokyo Zoo|display|\nZeyada|handwriting|\nZhi Mang Xing|handwriting|\nZilla Slab Highlight|serif|400;700\nZilla Slab|serif|300;400;500;600;700";
+
+// ---- fonts.js ----
+// =====================================================
+// FONT PICKER
+//
+// Searchable font list for Font Family:
+// - fonts this page already uses
+// - a curated list of popular Google Fonts (loaded on demand)
+// - common system fonts
+// Each name is previewed in its own font. Picking a Google
+// Font loads it into the page, and Copy CSS adds its
+// @import line.
+// =====================================================
+
+// Shown first, in this order, when the search box is empty.
+// The full catalog (google-fonts-data.js) follows alphabetically.
+const POPULAR_FONTS = [
+    "Inter",
+    "Roboto",
+    "Open Sans",
+    "Poppins",
+    "Montserrat",
+    "Lato",
+    "Raleway",
+    "Nunito",
+    "Work Sans",
+    "DM Sans",
+    "Manrope",
+    "Plus Jakarta Sans",
+    "Outfit",
+    "Rubik",
+    "Mulish",
+    "Figtree",
+    "Urbanist",
+    "Lexend",
+    "Sora",
+    "Space Grotesk",
+    "Karla",
+    "Source Sans 3",
+    "Noto Sans",
+    "Heebo",
+    "Archivo",
+    "Libre Franklin",
+    "Josefin Sans",
+    "Quicksand",
+    "Cabin",
+    "Exo 2",
+    "Assistant",
+    "IBM Plex Sans",
+    "Ubuntu",
+    "PT Sans",
+    "Barlow",
+    "Titillium Web",
+    "Mukta",
+    "Hind",
+    "Kanit",
+    "Oswald",
+    "Bebas Neue",
+    "Anton",
+    "Teko",
+    "Righteous",
+    "Comfortaa",
+    "Abril Fatface",
+    "Lobster",
+    "Cinzel",
+    "Playfair Display",
+    "Lora",
+    "Merriweather",
+    "Roboto Slab",
+    "EB Garamond",
+    "Libre Baskerville",
+    "Crimson Text",
+    "Cormorant Garamond",
+    "Source Serif 4",
+    "Noto Serif",
+    "Bitter",
+    "Fraunces",
+    "Alegreya",
+    "Domine",
+    "Arvo",
+    "Zilla Slab",
+    "IBM Plex Serif",
+    "JetBrains Mono",
+    "Fira Code",
+    "Roboto Mono",
+    "Source Code Pro",
+    "Inconsolata",
+    "Space Mono",
+    "IBM Plex Mono",
+    "Dancing Script",
+    "Caveat",
+    "Pacifico",
+    "Satisfy",
+    "Great Vibes",
+    "Permanent Marker",
+    "Indie Flower",
+    "Shadows Into Light",
+];
+
+const GOOGLE_FONT_BY_NAME = new Map(
+    GOOGLE_FONTS_DATA.split("\n").map((line) => {
+        const [name, category, weights] = line.split("|");
+        return [name.toLowerCase(), { name, category, weights }];
+    }),
+);
+
+// Popular fonts first, then everything else A-Z.
+const GOOGLE_FONTS = (() => {
+    const popular = POPULAR_FONTS.map((name) => GOOGLE_FONT_BY_NAME.get(name.toLowerCase())).filter(
+        Boolean,
+    );
+    const popularSet = new Set(popular);
+
+    return [...popular, ...[...GOOGLE_FONT_BY_NAME.values()].filter((f) => !popularSet.has(f))];
+})();
+
+// Rows rendered at once; the rest appear as you type.
+const FONT_LIST_LIMIT = 80;
+
+const SYSTEM_FONTS = [
+    ["system-ui", "sans"],
+    ["Arial", "sans"],
+    ["Helvetica", "sans"],
+    ["Verdana", "sans"],
+    ["Tahoma", "sans"],
+    ["Trebuchet MS", "sans"],
+    ["Segoe UI", "sans"],
+    ["Georgia", "serif"],
+    ["Times New Roman", "serif"],
+    ["Courier New", "mono"],
+    ["ui-monospace", "mono"],
+    ["sans-serif", "sans"],
+    ["serif", "serif"],
+    ["monospace", "mono"],
+];
+
+const FONT_CATEGORY_LABEL = {
+    sans: "Sans",
+    serif: "Serif",
+    mono: "Mono",
+    display: "Display",
+    handwriting: "Script",
+};
+
+const FONT_FALLBACK = {
+    sans: "sans-serif",
+    serif: "serif",
+    mono: "monospace",
+    display: "sans-serif",
+    handwriting: "cursive",
+};
+
+const GENERIC_FAMILIES = new Set([
+    "serif",
+    "sans-serif",
+    "monospace",
+    "cursive",
+    "fantasy",
+    "system-ui",
+    "ui-monospace",
+    "ui-serif",
+    "ui-sans-serif",
+]);
+
+const loadedFontLinks = new Map();
+
+
+// =====================================================
+// GOOGLE FONTS URLS + LOADING
+// =====================================================
+
+function googleFontFamilyParam(font) {
+    const family = font.name.replace(/ /g, "+");
+
+    if (!font.weights) {
+        return family;
+    }
+
+    return `${family}:wght@${font.weights}`;
+}
+
+function googleFontUrl(fonts) {
+    const families = fonts.map((font) => `family=${googleFontFamilyParam(font)}`).join("&");
+
+    return `https://fonts.googleapis.com/css2?${families}&display=swap`;
+}
+
+// Fonts newer than the built-in catalog, found by asking Google.
+const discoveredGoogleFonts = new Map();
+
+function getGoogleFont(name) {
+    const key = String(name).trim().toLowerCase();
+
+    return GOOGLE_FONT_BY_NAME.get(key) || discoveredGoogleFonts.get(key) || null;
+}
+
+// First family in a font-family value: '"Inter", sans-serif' -> 'Inter'
+function getPrimaryFamily(value) {
+    return String(value || "")
+        .split(",")[0]
+        .trim()
+        .replace(/^["']|["']$/g, "");
+}
+
+function formatFontFamily(name, category) {
+    const quoted = GENERIC_FAMILIES.has(name) ? name : `"${name}"`;
+    const fallback = FONT_FALLBACK[category];
+
+    return fallback && fallback !== name ? `${quoted}, ${fallback}` : quoted;
+}
+
+// Fonts must be loaded into the page document (not the shadow
+// root) so that page elements can use them.
+function ensureGoogleFontLoaded(font) {
+    if (loadedFontLinks.has(font.name)) {
+        return loadedFontLinks.get(font.name);
+    }
+
+    const promise = (async () => {
+        if (await addFontStylesheet(googleFontUrl([font]), font.name)) {
+            return true;
+        }
+
+        // If the weight list is ever out of date, Google rejects the
+        // whole request; fall back to the regular weight.
+        if (font.weights) {
+            return addFontStylesheet(googleFontUrl([{ ...font, weights: "" }]), font.name);
+        }
+
+        return false;
+    })();
+
+    loadedFontLinks.set(font.name, promise);
+
+    return promise;
+}
+
+function addFontStylesheet(href, name) {
+    return new Promise((resolve) => {
+        const link = document.createElement("link");
+
+        link.rel = "stylesheet";
+        link.href = href;
+        link.dataset.devstyleFont = name;
+
+        link.addEventListener("load", () => resolve(true), { once: true });
+        link.addEventListener(
+            "error",
+            () => {
+                link.remove();
+                resolve(false);
+            },
+            { once: true },
+        );
+
+        (document.head || document.documentElement).appendChild(link);
+    });
+}
+
+// Previews load only for rows on screen, in small batches. The
+// `text=` parameter limits each font to the letters of its name,
+// so a batch of 20 previews is a few kilobytes.
+const previewedFonts = new Set();
+
+let pendingPreviews = new Set();
+
+let previewTimer = null;
+
+function requestFontPreviews(names) {
+    for (const name of names) {
+        if (!previewedFonts.has(name) && GOOGLE_FONT_BY_NAME.has(name.toLowerCase())) {
+            pendingPreviews.add(name);
+        }
+    }
+
+    clearTimeout(previewTimer);
+    previewTimer = setTimeout(flushFontPreviews, 150);
+}
+
+function flushFontPreviews() {
+    const names = [...pendingPreviews];
+
+    pendingPreviews = new Set();
+
+    for (let i = 0; i < names.length; i += 20) {
+        const batch = names.slice(i, i + 20);
+
+        batch.forEach((name) => previewedFonts.add(name));
+
+        const letters = [...new Set(batch.join(""))].join("");
+        const families = batch.map((name) => `family=${name.replace(/ /g, "+")}`).join("&");
+
+        const link = document.createElement("link");
+
+        link.rel = "stylesheet";
+        link.href = `https://fonts.googleapis.com/css2?${families}&text=${encodeURIComponent(letters)}&display=swap`;
+        link.dataset.devstyleFont = "preview";
+
+        (document.head || document.documentElement).appendChild(link);
+    }
+}
+
+async function discoverGoogleFont(name) {
+    const font = { name: name.trim(), category: "", weights: "" };
+
+    if (!/^[\w\s-]+$/.test(font.name)) {
+        return null;
+    }
+
+    const ok = await addFontStylesheet(googleFontUrl([font]), font.name);
+
+    if (!ok) {
+        return null;
+    }
+
+    discoveredGoogleFonts.set(font.name.toLowerCase(), font);
+    loadedFontLinks.set(font.name, Promise.resolve(true));
+
+    return font;
+}
+
+// After saved changes are re-applied, load any Google Fonts they use.
+function loadFontsForValues(values) {
+    for (const value of values) {
+        const font = getGoogleFont(getPrimaryFamily(value));
+
+        if (font) {
+            ensureGoogleFontLoaded(font);
+        }
+    }
+}
+
+// Google Fonts used by these elements' changed font-family values.
+function getGoogleFontsInChanges(elements) {
+    const fonts = new Map();
+
+    for (const element of elements) {
+        for (const { prop, value } of getChangedProperties(element)) {
+            if (prop !== "font-family" || !value) continue;
+
+            const font = getGoogleFont(getPrimaryFamily(value));
+
+            if (font) fonts.set(font.name, font);
+        }
+    }
+
+    return [...fonts.values()];
+}
+
+// =====================================================
+// FONTS USED ON THIS PAGE
+// =====================================================
+
+function getPageFonts() {
+    const counts = new Map();
+    const elements = document.body ? document.body.querySelectorAll("*") : [];
+
+    let scanned = 0;
+
+    for (const node of elements) {
+        if (scanned++ >= 2000) break;
+        if (isDevStyleUI(node) || !hasOwnText(node)) continue;
+
+        const family = getPrimaryFamily(getComputedStyle(node).fontFamily);
+
+        if (family) counts.set(family, (counts.get(family) || 0) + 1);
+    }
+
+    return [...counts].sort((a, b) => b[1] - a[1]).map(([name]) => name);
+}
+
+// =====================================================
+// RENDER
+// =====================================================
+
+function renderFontField(element, property, value) {
+    const current = getPrimaryFamily(value);
+
+    return `
+        <div class="devstyle-field devstyle-font-field"
+            data-property-name="font family typeface google fonts">
+            <label for="devstyle-font-search">${property.label}</label>
+
+            <div class="devstyle-font-picker">
+                <input id="devstyle-font-search" type="text" autocomplete="off" spellcheck="false"
+                    role="combobox" aria-expanded="false" aria-controls="devstyle-font-list"
+                    aria-autocomplete="list" placeholder="Search fonts…"
+                    value="${escapeAttribute(current)}" data-current-font="${escapeAttribute(current)}">
+
+                <div id="devstyle-font-list" class="devstyle-font-list" role="listbox" hidden></div>
+            </div>
+
+            <div class="devstyle-font-actions" id="devstyle-font-actions"></div>
+            <div class="devstyle-font-warning" id="devstyle-font-warning" hidden></div>
+        </div>
+    `;
+}
+
+// =====================================================
+// SETUP
+// =====================================================
+
+function setupFontPicker(element) {
+    const input = uiById("devstyle-font-search");
+    const list = uiById("devstyle-font-list");
+
+    if (!input || !list) {
+        return;
+    }
+
+    let pageFonts = null;
+    let options = [];
+    let activeIndex = -1;
+
+    const open = () => {
+        // Give the list room inside the panel's scroll area.
+        if (list.hidden) {
+            input.closest(".devstyle-field")?.scrollIntoView({ block: "start" });
+        }
+
+        pageFonts ??= getPageFonts();
+        render();
+        list.hidden = false;
+        input.setAttribute("aria-expanded", "true");
+    };
+
+    const close = () => {
+        list.hidden = true;
+        input.setAttribute("aria-expanded", "false");
+        activeIndex = -1;
+    };
+
+    const matches = (name, category, q) =>
+        !q ||
+        name.toLowerCase().includes(q) ||
+        FONT_CATEGORY_LABEL[category]?.toLowerCase() === q ||
+        (q === "sans-serif" && category === "sans") ||
+        (q === "monospace" && category === "mono") ||
+        (q === "handwriting" && category === "handwriting");
+
+    let hiddenGoogleCount = 0;
+
+    const buildOptions = (query) => {
+        const q = query.trim().toLowerCase();
+        const seen = new Set();
+        const result = [];
+
+        const add = (name, category, group) => {
+            const key = name.toLowerCase();
+            if (seen.has(key) || !matches(name, category, q)) return false;
+            seen.add(key);
+            result.push({ name, category, group, google: Boolean(getGoogleFont(name)) });
+            return true;
+        };
+
+        for (const name of pageFonts) {
+            add(name, getGoogleFont(name)?.category || "", "On this page");
+        }
+
+        // Names that start with the search come first, then other
+        // matches; popular fonts lead within each.
+        let googleMatches = GOOGLE_FONTS.filter(
+            (font) => !seen.has(font.name.toLowerCase()) && matches(font.name, font.category, q),
+        );
+
+        if (q) {
+            const starts = googleMatches.filter((f) => f.name.toLowerCase().startsWith(q));
+            const rest = googleMatches.filter((f) => !f.name.toLowerCase().startsWith(q));
+            googleMatches = [...starts, ...rest];
+        }
+
+        hiddenGoogleCount = Math.max(0, googleMatches.length - FONT_LIST_LIMIT);
+
+        for (const font of googleMatches.slice(0, FONT_LIST_LIMIT)) {
+            add(font.name, font.category, "Google Fonts");
+        }
+
+        for (const [name, category] of SYSTEM_FONTS) {
+            add(name, category, "System");
+        }
+
+        // Anything typed can still be used as a font name. If it's a
+        // Google font newer than the built-in list, picking it checks
+        // with Google and loads it.
+        const typed = query.trim();
+
+        if (typed && !seen.has(typed.toLowerCase())) {
+            result.push({
+                name: typed,
+                category: "",
+                group: "Custom",
+                google: false,
+                custom: true,
+            });
+        }
+
+        return result;
+    };
+
+    const render = () => {
+        const query = input.value === input.dataset.currentFont ? "" : input.value;
+
+        options = buildOptions(query);
+        activeIndex = Math.min(activeIndex, options.length - 1);
+
+        let lastGroup = null;
+
+        list.innerHTML = options
+            .map((option, index) => {
+                const header =
+                    option.group !== lastGroup
+                        ? `<div class="devstyle-font-group" role="presentation" data-font-group="${option.group}">${option.group}</div>`
+                        : "";
+
+                lastGroup = option.group;
+
+                const label = option.custom
+                    ? `Use “${escapeHTML(option.name)}”`
+                    : escapeHTML(option.name);
+
+                return `
+                    ${header}
+                    <div class="devstyle-font-option ${index === activeIndex ? "is-active" : ""}"
+                        role="option" id="devstyle-font-option-${index}" data-font-index="${index}"
+                        aria-selected="${index === activeIndex}"
+                        data-font-preview="${escapeAttribute(option.name)}">
+                        <span class="devstyle-font-name">${label}</span>
+                        ${option.category ? `<span class="devstyle-font-tag">${FONT_CATEGORY_LABEL[option.category]}</span>` : ""}
+                    </div>
+                `;
+            })
+            .join("");
+
+        if (hiddenGoogleCount) {
+            const firstSystem = list.querySelector('[data-font-group="System"]');
+            const note = `<div class="devstyle-font-more" role="presentation">+ ${hiddenGoogleCount.toLocaleString()} more Google Fonts. Keep typing to find them.</div>`;
+
+            if (firstSystem) {
+                firstSystem.insertAdjacentHTML("beforebegin", note);
+            } else {
+                list.insertAdjacentHTML("beforeend", note);
+            }
+        }
+
+        if (!options.length) {
+            list.innerHTML = `<div class="devstyle-font-empty">No fonts found</div>`;
+        }
+
+        requestFontPreviews(options.filter((o) => o.google).map((o) => o.name));
+
+        // Preview each name in its own font (set through CSSOM: CSP-safe).
+        list.querySelectorAll("[data-font-preview]").forEach((node) => {
+            node.querySelector(".devstyle-font-name").style.fontFamily = formatFontFamily(
+                node.dataset.fontPreview,
+                "sans",
+            );
+        });
+
+        if (activeIndex >= 0) {
+            input.setAttribute("aria-activedescendant", `devstyle-font-option-${activeIndex}`);
+            list.querySelector(".is-active")?.scrollIntoView({ block: "nearest" });
+        } else {
+            input.removeAttribute("aria-activedescendant");
+        }
+    };
+
+    const choose = (option) => {
+        applyFont(element, option);
+        input.value = option.name;
+        input.dataset.currentFont = option.name;
+        close();
+    };
+
+    input.addEventListener("focus", () => {
+        input.select();
+        open();
+    });
+
+    input.addEventListener("input", () => {
+        activeIndex = 0;
+        open();
+    });
+
+    input.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+            event.preventDefault();
+            if (list.hidden) open();
+            const step = event.key === "ArrowDown" ? 1 : -1;
+            activeIndex = Math.max(0, Math.min(options.length - 1, activeIndex + step));
+            render();
+        } else if (event.key === "Enter") {
+            event.preventDefault();
+            const option = options[activeIndex >= 0 ? activeIndex : 0];
+            if (option) choose(option);
+        } else if (event.key === "Escape") {
+            event.preventDefault();
+            input.value = input.dataset.currentFont;
+            close();
+            input.blur();
+        }
+    });
+
+    // mousedown (not click) so it fires before the input loses focus.
+    list.addEventListener("mousedown", (event) => {
+        const row = event.target.closest("[data-font-index]");
+        if (!row) return;
+        event.preventDefault();
+        choose(options[Number(row.dataset.fontIndex)]);
+    });
+
+    input.addEventListener("blur", () => {
+        setTimeout(() => {
+            if (uiRoot?.activeElement !== input) {
+                input.value = input.dataset.currentFont;
+                close();
+            }
+        }, 120);
+    });
+
+    updateFontActions(element);
+}
+
+async function applyFont(element, option) {
+    let google = getGoogleFont(option.name);
+    const category = google?.category || SYSTEM_FONTS.find(([name]) => name === option.name)?.[1];
+
+    applyStyle(element, { fontFamily: formatFontFamily(option.name, category) });
+
+    updateFontActions(element);
+
+    // A typed name that isn't in the catalog may be a Google font
+    // released after this version of DevStyle: ask Google.
+    if (!google && option.custom) {
+        setStatus(`Checking Google Fonts for ${option.name}…`, 4000);
+
+        google = await discoverGoogleFont(option.name);
+
+        if (google) {
+            updateFontActions(element);
+        }
+    }
+
+    if (!google) {
+        setStatus(`Font: ${option.name}`);
+        return;
+    }
+
+    setStatus(`Loading ${google.name}…`, 4000);
+
+    const ok = await ensureGoogleFontLoaded(google);
+
+    // The stylesheet can load while the font files are still blocked
+    // (font-src), so ask the browser whether the font is usable.
+    let usable = ok;
+
+    if (ok) {
+        try {
+            const faces = await document.fonts.load(`16px "${google.name}"`);
+            usable = faces.length > 0;
+        } catch {
+            usable = false;
+        }
+    }
+
+    const warning = uiById("devstyle-font-warning");
+
+    if (warning) {
+        warning.hidden = usable;
+        warning.textContent = usable
+            ? ""
+            : `This site blocks Google Fonts, so ${google.name} can't be shown here. The CSS you copy will still load it on your own site.`;
+    }
+
+    setStatus(usable ? `Font: ${google.name}` : `${google.name} is blocked on this site`);
+}
+
+// "Copy <link>" / "Copy @import" for the current Google Font.
+function updateFontActions(element) {
+    const box = uiById("devstyle-font-actions");
+
+    if (!box) {
+        return;
+    }
+
+    // Prefer the inline value: a site's `font-family: ... !important`
+    // can hide the edit in the computed style.
+    const family = element.style.fontFamily || getComputedStyle(element).fontFamily;
+    const font = getGoogleFont(getPrimaryFamily(family));
+
+    if (!font) {
+        box.innerHTML = "";
+        return;
+    }
+
+    const url = googleFontUrl([font]);
+
+    box.innerHTML = `
+        <span>Google Font</span>
+        <button type="button" data-font-copy="link">Copy &lt;link&gt;</button>
+        <button type="button" data-font-copy="import">Copy @import</button>
+    `;
+
+    box.querySelector('[data-font-copy="link"]').addEventListener("click", () =>
+        copyText(`<link href="${url}" rel="stylesheet">`, "Font <link> copied!"),
+    );
+
+    box.querySelector('[data-font-copy="import"]').addEventListener("click", () =>
+        copyText(`@import url("${url}");`, "Font @import copied!"),
+    );
 }
 
 // ---- shortcuts.js ----
@@ -1115,9 +2865,19 @@ const categories = [
 // IMPORTANT: ONLY ONE LISTENER
 // =====================================================
 
+let exportFormatLoaded = false;
+
 chrome.runtime.onMessage.addListener((message) => {
     if (message.type === "START_INSPECT") {
+        if (!exportFormatLoaded) {
+            exportFormatLoaded = true;
+            loadExportFormat();
+        }
+
         startInspector();
+
+        // Once per page load: offer to re-apply saved changes.
+        offerSavedChanges();
     }
 });
 
@@ -1374,6 +3134,12 @@ function showEditor(element) {
                 <button id="devstyle-reset-element" class="devstyle-text-button" title="Undo every change on this element" type="button">Reset element</button>
             </div>
 
+            <div class="devstyle-export-formats" role="group" aria-label="Copy format">
+                <button type="button" data-export-format="css">CSS</button>
+                <button type="button" data-export-format="tailwind">Tailwind</button>
+                <button type="button" data-export-format="react">React</button>
+            </div>
+
             <div class="devstyle-copy-row">
                 <button id="devstyle-copy" class="devstyle-copy" type="button" title="Copy this element's changes as a CSS rule">
                     Copy CSS
@@ -1606,36 +3372,7 @@ function renderProperty(element, property) {
     // =========================================
 
     if (property.type === "color") {
-        const hex = rgbToHex(value);
-
-        return `
-            <div
-                class="devstyle-field"
-                data-property-name="${searchText}"
-            >
-
-                <label>
-                    ${property.label}
-                </label>
-
-                <div class="devstyle-input-row">
-
-                    <input
-                        type="color"
-                        value="${hex}"
-                        data-color-property="${property.property}"
-                    >
-
-                    <input
-                        type="text"
-                        value="${hex}"
-                        data-color-text="${property.property}"
-                    >
-
-                </div>
-
-            </div>
-        `;
+        return renderColorField(element, property, value);
     }
 
     // =========================================
@@ -1643,58 +3380,7 @@ function renderProperty(element, property) {
     // =========================================
 
     if (property.type === "font") {
-        const fonts = [
-            "Arial",
-            "Inter",
-            "Roboto",
-            "Poppins",
-            "Verdana",
-            "Helvetica",
-            "Georgia",
-            "Times New Roman",
-            "Courier New",
-            "sans-serif",
-            "serif",
-            "monospace",
-        ];
-
-        const currentFont = value.split(",")[0].replace(/"/g, "").trim();
-
-        return `
-            <div
-                class="devstyle-field"
-                data-property-name="${searchText}"
-            >
-
-                <label>
-                    ${property.label}
-                </label>
-
-                <select
-                    data-property="${property.property}"
-                >
-
-                    ${fonts
-                        .map(
-                            (font) => `
-                            <option
-                                value="${font}"
-                                ${
-                                    currentFont.toLowerCase() === font.toLowerCase()
-                                        ? "selected"
-                                        : ""
-                                }
-                            >
-                                ${font}
-                            </option>
-                        `,
-                        )
-                        .join("")}
-
-                </select>
-
-            </div>
-        `;
+        return renderFontField(element, property, value);
     }
 
     // =========================================
@@ -2755,7 +4441,6 @@ function renderUniversalLayoutTree(element, depth = 0, maxDepth = 6) {
             class="devstyle-layout-tree-node"
             data-layout-element="true"
             data-layout-depth="${depth}"
-            style="margin-left:${depth * 8}px"
         >
 
 
@@ -2944,53 +4629,6 @@ function getLayoutElementName(element) {
 }
 
 // =====================================================
-// SELECTOR
-// =====================================================
-
-function getLayoutSelector(element) {
-    let selector = element.tagName.toLowerCase();
-
-    if (element.id) {
-        selector += `#${element.id}`;
-    } else if (typeof element.className === "string" && element.className.trim()) {
-        selector += "." + element.className.trim().split(/\s+/).slice(0, 3).join(".");
-    }
-
-    return selector;
-}
-
-// =====================================================
-// BOX VALUES
-// =====================================================
-
-function formatBoxValues(styles, type) {
-    return [
-        styles[`${type}Top`],
-
-        styles[`${type}Right`],
-
-        styles[`${type}Bottom`],
-
-        styles[`${type}Left`],
-    ].join("  ");
-}
-
-// =====================================================
-// BORDER VALUES
-// =====================================================
-
-function formatBorderValues(styles) {
-    return [
-        styles.borderTopWidth,
-
-        styles.borderRightWidth,
-
-        styles.borderBottomWidth,
-
-        styles.borderLeftWidth,
-    ].join("  ");
-}
-// =====================================================
 // BOOTSTRAP GUTTER OPTIONS
 // =====================================================
 // =====================================================
@@ -3077,8 +4715,6 @@ function renderUniversalOverlayNode(element, depth, maxDepth) {
     }
 
     const rect = element.getBoundingClientRect();
-
-    const styles = getComputedStyle(element);
 
     const box = document.createElement("div");
 
@@ -3338,6 +4974,12 @@ function setupPanel(element) {
 
     setupHistoryControls(element);
 
+    setupExportFormat();
+
+    setupColorTools(element);
+
+    setupFontPicker(element);
+
     const resizeButton = uiById("devstyle-resize-button");
 
     if (resizeButton) {
@@ -3519,13 +5161,17 @@ function setupPropertyInputs(element) {
             textInput.value = value;
         });
 
+        // Accepts any CSS color: #hex, rgb(), hsl(), names, transparent.
         textInput.addEventListener("input", () => {
-            const value = textInput.value;
+            const value = textInput.value.trim();
+            const color = parseColor(value);
 
-            if (/^#[0-9A-F]{6}$/i.test(value)) {
+            textInput.classList.toggle("is-invalid", Boolean(value) && !color);
+
+            if (color) {
                 applyStyle(element, { [property]: value }, `input:${property}`);
 
-                colorInput.value = value;
+                colorInput.value = colorToHex(color);
             }
         });
     });
@@ -3817,29 +5463,192 @@ function setupMinimize() {
 // just that element.
 // =====================================================
 
-async function copyChangedCSS(element) {
-    const rule = buildCSSRule(element);
+// "css" | "tailwind" | "react". Remembered across pages.
+let exportFormat = "css";
 
-    if (!rule) {
-        setStatus("No changes to copy yet");
+const EXPORT_FORMATS = {
+    css: { label: "CSS", button: "Copy CSS" },
+    tailwind: { label: "Tailwind", button: "Copy Tailwind" },
+    react: { label: "React", button: "Copy React style" },
+};
+
+async function loadExportFormat() {
+    try {
+        const stored = await chrome.storage.local.get("devstyle:exportFormat");
+        const format = stored["devstyle:exportFormat"];
+
+        if (EXPORT_FORMATS[format]) {
+            exportFormat = format;
+        }
+    } catch {
+        // Storage unavailable: keep the default.
+    }
+}
+
+function setExportFormat(format) {
+    if (!EXPORT_FORMATS[format]) {
         return;
     }
 
-    await copyText(rule, "CSS copied!");
+    exportFormat = format;
+
+    chrome.storage.local.set({ "devstyle:exportFormat": format }).catch(() => {});
+
+    updateExportFormatUI();
 }
 
-async function copyAllChangedCSS() {
-    const rules = getChangedElements().map(buildCSSRule).filter(Boolean);
+function updateExportFormatUI() {
+    panel?.querySelectorAll("[data-export-format]").forEach((button) => {
+        const active = button.dataset.exportFormat === exportFormat;
 
-    if (!rules.length) {
+        button.classList.toggle("is-active", active);
+        button.setAttribute("aria-pressed", String(active));
+    });
+
+    const copyButton = uiById("devstyle-copy");
+
+    if (copyButton) {
+        copyButton.textContent = EXPORT_FORMATS[exportFormat].button;
+    }
+}
+
+function setupExportFormat() {
+    panel.querySelectorAll("[data-export-format]").forEach((button) => {
+        button.addEventListener("click", () => setExportFormat(button.dataset.exportFormat));
+    });
+
+    updateExportFormatUI();
+}
+
+async function copyChangedCSS(element) {
+    const output = buildExport(element, exportFormat, false);
+
+    if (!output) {
         setStatus("No changes to copy yet");
         return;
     }
 
     await copyText(
-        rules.join("\n\n"),
-        `Copied ${rules.length} rule${rules.length === 1 ? "" : "s"}!`,
+        withFontImports(output, [element]),
+        `${EXPORT_FORMATS[exportFormat].label} copied!${fontHint([element])}`,
     );
+}
+
+// CSS exports start with the @import for any Google Fonts used.
+// Tailwind and React output can't hold one, so the status line
+// points to the font's own Copy buttons instead.
+function withFontImports(output, elements) {
+    if (exportFormat !== "css") {
+        return output;
+    }
+
+    const fonts = getGoogleFontsInChanges(elements);
+
+    if (!fonts.length) {
+        return output;
+    }
+
+    return `@import url("${googleFontUrl(fonts)}");\n\n${output}`;
+}
+
+function fontHint(elements) {
+    if (exportFormat === "css" || !getGoogleFontsInChanges(elements).length) {
+        return "";
+    }
+
+    return " Copy the font link from Typography.";
+}
+
+async function copyAllChangedCSS() {
+    const blocks = getChangedElements()
+        .map((element) => buildExport(element, exportFormat, true))
+        .filter(Boolean);
+
+    if (!blocks.length) {
+        setStatus("No changes to copy yet");
+        return;
+    }
+
+    const label = EXPORT_FORMATS[exportFormat].label;
+
+    const elements = getChangedElements();
+
+    await copyText(
+        withFontImports(blocks.join("\n\n"), elements),
+        `Copied ${blocks.length} ${label} ${blocks.length === 1 ? "rule" : "rules"}!${fontHint(elements)}`,
+    );
+}
+
+// withContext: include the selector (used by "Copy all", where
+// several elements are exported together).
+function buildExport(element, format, withContext) {
+    if (format === "tailwind") {
+        return buildTailwindExport(element, withContext);
+    }
+
+    if (format === "react") {
+        return buildReactExport(element, withContext);
+    }
+
+    return buildCSSRule(element);
+}
+
+function buildTailwindExport(element, withContext) {
+    const changed = getChangedProperties(element);
+    const classes = toTailwindClasses(changed);
+
+    if (!classes) {
+        return "";
+    }
+
+    if (!withContext) {
+        return classes;
+    }
+
+    return `/* ${getUniqueSelector(element)} */\n${classes}`;
+}
+
+const REACT_UNITLESS = new Set([
+    "opacity",
+    "z-index",
+    "font-weight",
+    "flex-grow",
+    "flex-shrink",
+    "order",
+    "line-height",
+]);
+
+function toReactKey(prop) {
+    if (prop.startsWith("--")) {
+        return JSON.stringify(prop);
+    }
+
+    return prop.replace(/-([a-z])/g, (_, letter) => letter.toUpperCase());
+}
+
+function toReactValue(prop, value) {
+    if (REACT_UNITLESS.has(prop) && /^-?\d+(\.\d+)?$/.test(value)) {
+        return value;
+    }
+
+    return JSON.stringify(value);
+}
+
+function buildReactExport(element, withContext) {
+    const changed = getChangedProperties(element).filter(({ value }) => value);
+
+    if (!changed.length) {
+        return "";
+    }
+
+    const lines = changed.map(({ prop, value, priority }) => {
+        const note = priority ? " // was !important (not supported inline)" : "";
+        return `    ${toReactKey(prop)}: ${toReactValue(prop, value)},${note}`;
+    });
+
+    const body = ["style={{", ...lines, "}}"].join("\n");
+
+    return withContext ? `// ${getUniqueSelector(element)}\n${body}` : body;
 }
 
 function buildCSSRule(element) {
@@ -3860,7 +5669,6 @@ function buildCSSRule(element) {
         }
     }
 
-    // getElementName returns escaped HTML; the comment needs plain text.
     const label = getElementLabel(element).replace(/\*\//g, "* /");
 
     return [
@@ -4039,6 +5847,215 @@ function copyWithTextarea(text) {
     }
 }
 
+// ---- persist.js ----
+// =====================================================
+// SAVED CHANGES
+//
+// Changes are saved per page (origin + path) in
+// chrome.storage.local, on this computer only. Next time
+// DevStyle starts on that page it offers to re-apply them.
+// Re-applied changes are normal changes: undo, reset and
+// copy all work on them.
+// =====================================================
+
+const SAVE_DELAY_MS = 400;
+
+let saveTimer = null;
+
+let savedChangesChecked = false;
+
+function getPageStorageKey() {
+    return `devstyle:page:${location.origin}${location.pathname}`;
+}
+
+// Called after every change, undo, redo and reset.
+function scheduleSave() {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(saveChanges, SAVE_DELAY_MS);
+}
+
+async function saveChanges() {
+    const elements = getChangedElements();
+
+    const entries = elements.map((element) => ({
+        selector: getUniqueSelector(element),
+        label: getElementLabel(element),
+        styles: Object.fromEntries(
+            getChangedProperties(element).map(({ prop, value, priority }) => [
+                prop,
+                { value, priority },
+            ]),
+        ),
+    }));
+
+    const key = getPageStorageKey();
+
+    try {
+        if (entries.length) {
+            await chrome.storage.local.set({
+                [key]: { savedAt: Date.now(), title: document.title, entries },
+            });
+        } else {
+            await chrome.storage.local.remove(key);
+        }
+    } catch (error) {
+        console.warn("DevStyle could not save changes:", error);
+    }
+}
+
+async function loadSavedChanges() {
+    try {
+        const key = getPageStorageKey();
+        const stored = await chrome.storage.local.get(key);
+        return stored[key] || null;
+    } catch {
+        return null;
+    }
+}
+
+async function clearSavedChanges() {
+    try {
+        await chrome.storage.local.remove(getPageStorageKey());
+    } catch {
+        // Nothing to clear.
+    }
+}
+
+// Applies saved entries as one undo step.
+// Returns { applied, missing } counts (properties / elements).
+function reapplySavedChanges(saved) {
+    const list = [];
+    let missing = 0;
+
+    for (const entry of saved.entries) {
+        let element = null;
+
+        try {
+            element = document.querySelector(entry.selector);
+        } catch {
+            element = null;
+        }
+
+        if (!element) {
+            missing++;
+            continue;
+        }
+
+        for (const [prop, value] of Object.entries(entry.styles)) {
+            list.push({ element, prop, value });
+        }
+    }
+
+    const applied = applyInlineValues(list, { rememberOriginals: true });
+
+    loadFontsForValues(
+        list.filter(({ prop }) => prop === "font-family").map(({ value }) => value.value),
+    );
+
+    updateChangeUI();
+
+    return { applied, missing };
+}
+
+// =====================================================
+// RE-APPLY BANNER
+// Shown once per page load, when DevStyle starts and
+// there are saved changes but nothing edited yet.
+// =====================================================
+
+async function offerSavedChanges() {
+    if (savedChangesChecked) {
+        return;
+    }
+
+    savedChangesChecked = true;
+
+    if (getChangedElements().length) {
+        return;
+    }
+
+    const saved = await loadSavedChanges();
+
+    if (!saved?.entries?.length) {
+        return;
+    }
+
+    const count = saved.entries.reduce(
+        (total, entry) => total + Object.keys(entry.styles).length,
+        0,
+    );
+
+    showSavedBanner(saved, count);
+}
+
+function showSavedBanner(saved, count) {
+    uiById("devstyle-saved-banner")?.remove();
+
+    const banner = document.createElement("div");
+
+    banner.id = "devstyle-saved-banner";
+    banner.setAttribute("role", "dialog");
+    banner.setAttribute("aria-label", "Saved DevStyle changes");
+
+    const when = new Date(saved.savedAt).toLocaleString();
+
+    banner.innerHTML = `
+        <div class="devstyle-saved-text">
+            <strong>${count} saved change${count === 1 ? "" : "s"} on this page</strong>
+            <span>${saved.entries.length} element${saved.entries.length === 1 ? "" : "s"} · ${escapeHTML(when)}</span>
+        </div>
+        <div class="devstyle-saved-actions">
+            <button type="button" data-saved-action="apply" class="is-primary">Re-apply</button>
+            <button type="button" data-saved-action="dismiss">Not now</button>
+            <button type="button" data-saved-action="clear" class="is-danger">Delete</button>
+        </div>
+    `;
+
+    mountUI(banner);
+
+    banner.addEventListener("click", async (event) => {
+        const action = event.target.closest("[data-saved-action]")?.dataset.savedAction;
+
+        if (!action) {
+            return;
+        }
+
+        banner.remove();
+
+        if (action === "apply") {
+            const { applied, missing } = reapplySavedChanges(saved);
+
+            showToast(
+                missing
+                    ? `Re-applied ${applied} changes · ${missing} element${missing === 1 ? "" : "s"} not found on this page`
+                    : `Re-applied ${applied} change${applied === 1 ? "" : "s"}`,
+            );
+        }
+
+        if (action === "clear") {
+            await clearSavedChanges();
+            showToast("Saved changes deleted");
+        }
+    });
+}
+
+function showToast(message) {
+    uiById("devstyle-toast")?.remove();
+
+    const toast = document.createElement("div");
+
+    toast.id = "devstyle-toast";
+    toast.setAttribute("role", "status");
+    toast.textContent = message;
+
+    mountUI(toast);
+
+    // Also mirror it in the panel status line, if open.
+    setStatus(message, 3000);
+
+    setTimeout(() => toast.remove(), 3000);
+}
+
 // ---- remove-panel.js ----
 // =====================================================
 // REMOVE PANEL
@@ -4141,30 +6158,6 @@ function removePanel() {
 
 // ---- utils.js ----
 // =====================================================
-// RGB TO HEX
-// =====================================================
-
-function rgbToHex(rgb) {
-    if (!rgb || rgb === "transparent") {
-        return "#000000";
-    }
-
-    const values = rgb.match(/\d+/g);
-
-    if (!values || values.length < 3) {
-        return "#000000";
-    }
-
-    return (
-        "#" +
-        values
-            .slice(0, 3)
-            .map((value) => Number(value).toString(16).padStart(2, "0"))
-            .join("")
-    );
-}
-
-// =====================================================
 // ESCAPE HTML
 // =====================================================
 
@@ -4189,47 +6182,6 @@ function escapeAttribute(value) {
 }
 
 // ---- category-tracking.js ----
-function setupActiveCategoryTracking() {
-    const content = uiById("devstyle-content");
-
-    if (!content) {
-        return;
-    }
-
-    const openCategories = content.querySelectorAll(".devstyle-category.is-open");
-
-    function updateActiveCategory() {
-        let activeCategory = null;
-
-        let closestDistance = Infinity;
-
-        openCategories.forEach((category) => {
-            const rect = category.getBoundingClientRect();
-
-            const contentRect = content.getBoundingClientRect();
-
-            const distance = Math.abs(rect.top - contentRect.top);
-
-            if (rect.bottom > contentRect.top && distance < closestDistance) {
-                closestDistance = distance;
-
-                activeCategory = category;
-            }
-        });
-
-        openCategories.forEach((category) => {
-            category.classList.remove("active-sticky");
-        });
-
-        if (activeCategory) {
-            activeCategory.classList.add("active-sticky");
-        }
-    }
-
-    content.addEventListener("scroll", updateActiveCategory);
-
-    updateActiveCategory();
-}
 function setupResponsiveStickyCategory() {
     if (!panel) {
         return;
@@ -4792,7 +6744,7 @@ function finishPointerDrag(event) {
     if (moveOverlay) {
         try {
             moveOverlay.releasePointerCapture(event.pointerId);
-        } catch (error) {
+        } catch {
             // Pointer may already be released.
         }
 
@@ -5060,7 +7012,7 @@ function finishResizeDrag(event) {
 
     try {
         handle.releasePointerCapture(event.pointerId);
-    } catch (error) {
+    } catch {
         // Already released.
     }
 
