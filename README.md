@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-2.4.1-4f46e5" alt="Version 2.4.1">
+  <img src="https://img.shields.io/badge/version-2.4.2-4f46e5" alt="Version 2.4.2">
   <img src="https://img.shields.io/badge/Chrome%20%26%20Edge-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white" alt="Chrome and Edge">
   <img src="https://img.shields.io/badge/price-free-22c55e" alt="Free">
 </p>
@@ -135,7 +135,8 @@ Every version is its own commit and tag. Download any of them, then install it t
 
 | Version | Download | Browse |
 |---|---|---|
-| **2.4.1** (latest) | [Download ZIP](https://github.com/Yashraj-sunilyadav/devstyle-extension/archive/refs/tags/v2.4.1.zip) | [Files](https://github.com/Yashraj-sunilyadav/devstyle-extension/tree/v2.4.1) |
+| **2.4.2** (latest) | [Download ZIP](https://github.com/Yashraj-sunilyadav/devstyle-extension/archive/refs/tags/v2.4.2.zip) | [Files](https://github.com/Yashraj-sunilyadav/devstyle-extension/tree/v2.4.2) |
+| **2.4.1** | [Download ZIP](https://github.com/Yashraj-sunilyadav/devstyle-extension/archive/refs/tags/v2.4.1.zip) | [Files](https://github.com/Yashraj-sunilyadav/devstyle-extension/tree/v2.4.1) |
 | **2.4.0** | [Download ZIP](https://github.com/Yashraj-sunilyadav/devstyle-extension/archive/refs/tags/v2.4.0.zip) | [Files](https://github.com/Yashraj-sunilyadav/devstyle-extension/tree/v2.4.0) |
 | **2.3.0** | [Download ZIP](https://github.com/Yashraj-sunilyadav/devstyle-extension/archive/refs/tags/v2.3.0.zip) | [Files](https://github.com/Yashraj-sunilyadav/devstyle-extension/tree/v2.3.0) |
 | **2.2.0** | [Download ZIP](https://github.com/Yashraj-sunilyadav/devstyle-extension/archive/refs/tags/v2.2.0.zip) | [Files](https://github.com/Yashraj-sunilyadav/devstyle-extension/tree/v2.2.0) |
